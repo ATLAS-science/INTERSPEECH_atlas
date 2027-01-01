@@ -1,0 +1,5 @@
+# IWSR 2015, held with INTERSPEECH 2015
+# source: http://iwsr2015.org/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Michael Brady {Michael Brady Dblpcgxjcda} [organizer]; Hideyuki Sawada {Hideyuki Sawada Dblpchxgcjc} [organizer]; Matthias Scheutz {Matthias Scheutz Dblpaaxcbjh} [organizer]

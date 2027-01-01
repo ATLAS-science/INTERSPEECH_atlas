@@ -1,0 +1,58 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Tutorials,,,,clarity2021.txt
+1,2021,paper,Tutorial: Hearing loss and hearing-aid signal processing,Karolina Smeds,Tutorials,,clarity2021.txt
+1,2021,paper,Tutorial: Objective intelligibility and quality measures of hearing-aid processed speech,James M. Kates,Tutorials,,clarity2021.txt
+1,2021,session,Invited Talks,,,,clarity2021.txt
+1,2021,invited,An acoustician’s experience of using a hearing aid,Barry M. Gibbs,Invited Talks,,clarity2021.txt
+1,2021,invited,Machine listening in dynamic environments,Christine Evers,Invited Talks,,clarity2021.txt
+1,2021,session,Oral Session 1,,,,clarity2021.txt
+1,2021,paper,ELO-SPHERES consortium system description for the first Clarity challenge,Alastair H. Moore; Sina Hafezi; Rebecca Vos; Mike Brookes; Patrick A. Naylor; Mark Huckvale; Stuart Rosen; Tim Green; Gaston Hilkhuysen,Oral Session 1,,clarity2021.txt
+1,2021,paper,BUT system for the first Clarity enhancement challenge,"Kateřina Žmolíková; Jan ""Honza"" Cernocky",Oral Session 1,,clarity2021.txt
+1,2021,paper,Listening with Googlears: Low-latency neural multiframe beamforming and equalization for hearing aids,Samuel Yang; Scott Wisdom; Chet Gnegy; Richard F. Lyon; Sagar Savia,Oral Session 1,,clarity2021.txt
+1,2021,paper,Combining binaural LCMP beamforming and deep multi-frame filtering for joint dereverberation and interferer reduction in the Clarity-2021 challenge,Marvin Tammen; Henri Gode; Hendrik Kayser; Eike Nustede; Nils L. Westhausen; Jörn Anemüller; Simon Doclo,Oral Session 1,,clarity2021.txt
+1,2021,session,Oral Session 2,,,,clarity2021.txt
+1,2021,paper,A two-stage end-to-end system for speech-in-noise hearing aid processing,Zehai Tu; Jisi Zhang; Ning Ma; Jon Barker,Oral Session 2,,clarity2021.txt
+1,2021,paper,A cascaded speech enhancement for hearing aids in noisy-reverberant conditions,Xi Chen; Yupeng Shi; Wei Xiao; Meng Wang; Tingzhao Wu; Shi-dong Shang; Nengheng Zheng; Qinglin Meng,Oral Session 2,,clarity2021.txt
+1,2021,paper,Binaural speech enhancement based on deep attention layers,Tom Gajecki; Waldo Nogueira,Oral Session 2,,clarity2021.txt
+1,2021,paper,Hearing aid speech enhancement using U-Net convolutional neural networks,Paul Kendrick,Oral Session 2,,clarity2021.txt
+1,2021,paper,Towards intelligibility oriented audio-visual speech enhancement,Tassadaq Hussain; Mandar Gogate; Kia K. Dashtipour; Amir Hussain,Oral Session 2,,clarity2021.txt
+1,2021,session,Organizers,,,,clarity2021.txt
+1,2021,talk,Organizing committee,Michael Akeroyd (organizer); Jon Barker (organizer); Trevor Cox (organizer); John Culling (organizer); Simone Graetzer (organizer); Graham Naylor (organizer); Eszter Porter (organizer); Rhoddy Viveros Muñoz (organizer),Organizers,,clarity2021.txt
+2,2023,session,Keynote 1 - Fei Chen,,,,clarity2023.txt
+2,2023,keynote,Objective speech intelligibility prediction: Insights from human speech perception,Fei Chen,Keynote 1 - Fei Chen,,clarity2023.txt
+2,2023,session,Oral Session,,,,clarity2023.txt
+2,2023,paper,A Non-Intrusive Speech Intelligibility Prediction Using Binaural Cues and Time-Series Model with One-Hot Listener Embedding,Candy Olivia Mawalim; Xiajie Zhou; Shogo Okada; Masashi Unoki,Oral Session,,clarity2023.txt
+2,2023,paper,Deep Learning-based Speech Intelligibility Prediction Model by Incorporating Whisper for Hearing Aids,Ryandhimas E Zezario; Chiou-Shann Fuh; Hsin-Min Wang; Yu Tsao,Oral Session,,clarity2023.txt
+2,2023,paper,Prediction of Behavioral Speech Intelligibility using a Computational Model of the Auditory System,Nursadul Mamun; Sabbir Ahmed; John H.L. Hansen,Oral Session,,clarity2023.txt
+2,2023,paper,"Combining Acoustic, Phonetic, Linguistic and Audiometric data in an Intrusive Intelligibility Metric for Hearing-Impaired Listeners",Mark Huckvale; Gaston Hilkhuysen,Oral Session,,clarity2023.txt
+2,2023,paper,A Non-intrusive Binaural Speech Intelligibility Prediction for Clarity-2023,Katsuhiko Yamamoto,Oral Session,,clarity2023.txt
+2,2023,paper,Pre-Trained Intermediate ASR Features and Human Memory Simulation for Non-Intrusive Speech Intelligibility Prediction in the Clarity Prediction Challenge 2,Rhiannon Mogridge; George Close; Robert Sutherland; Stefan Goetze; Anton Ragni,Oral Session,,clarity2023.txt
+2,2023,paper,Temporal-hierarchical features from noise-robust speech foundation models for non-intrusive intelligibility prediction,Santiago Cuervo; Ricard Marxer,Oral Session,,clarity2023.txt
+2,2023,session,Keynote 2 - DeLiang Wang,,,,clarity2023.txt
+2,2023,keynote,Neural Spectrospatial Filtering,DeLiang Wang,Keynote 2 - DeLiang Wang,,clarity2023.txt
+2,2023,session,Organizers,,,,clarity2023.txt
+2,2023,talk,Organizing committee,Michael Akeroyd (organizer); Will Bailey (organizer); Jon Barker (organizer); Fei Chen (organizer); Trevor Cox (organizer); John Culling (organizer); Simone Graetzer (organizer); Andrew Hines (organizer); Graham Naylor (organizer),Organizers,,clarity2023.txt
+3,2025,session,Keynote:Bernd T. Meyer,,,,clarity2025.txt
+3,2025,keynote,Machine learning for computational audiology: Prediction of auditory perception and improvement of speech signals based on deep learning,Bernd T. Meyer; Jana Roßbach; Dirk E. Hoffner; Nils L. Westhausen; Hartmut Schoon; Simon Weihe; Hendrik Kayser; Swati Vivekananthan; Kirsten Wagener; Thomas Brand; Jan Rennies-Hochmuth; Rainer Huber,Keynote:Bernd T. Meyer,,clarity2025.txt
+3,2025,session,Oral Session 1,,,,clarity2025.txt
+3,2025,paper,The 3rd Clarity Prediction Challenge: A machine learning challenge for hearing aid intelligibility prediction,Jon Barker; Michael Akeroyd; Trevor Cox; John Culling; Jennifer Firth; Simone Graetzer; Graham Naylor,Oral Session 1,,clarity2025.txt
+3,2025,paper,Lightweight Speech Intelligibility Prediction with Spectro-Temporal Modulation for Hearing-Impaired Listeners,Xiajie Zhou; Candy Olivia Mawalim; Huy Quoc Nguyen; Masashi Unoki,Oral Session 1,,clarity2025.txt
+3,2025,paper,Intrusive Intelligibility Prediction with ASR Encoders,Hanlin Yu; Haoshuai Zhou; Boxuan Cao; Changgeng Mo; Linkai Li; Shan Xiang Wang,Oral Session 1,,clarity2025.txt
+3,2025,paper,Towards individualized models of hearing-impaired speech perception,Mark R. Saddler; Torsten Dau; Josh H. McDermott,Oral Session 1,,clarity2025.txt
+3,2025,session,Poster Session,,,,clarity2025.txt
+3,2025,paper,Non-Intrusive Multi-Branch Speech Intelligibility Prediction using Multi-Stage Training,Ryandhimas E Zezario; Szu-Wei Fu; Dyah A.M.G. Wisnu; Hsin-Min Wang; Yu Tsao,Poster Session,,clarity2025.txt
+3,2025,paper,Domain-Adapted Automatic Speech Recognition with Deep Neural Networks for Enhanced Speech Intelligibility Prediction,Haeseung Jeon; Jiwoo Hong; Saeyeon Hong; Hosung Kang; Bona Kim; Se Eun Oh; Noori Kim,Poster Session,,clarity2025.txt
+3,2025,paper,Non-Intrusive Speech Intelligibility Prediction Using Whisper ASR and Wavelet Scattering Embeddings for Hearing-Impaired Individuals,Rantu Buragohain; Jejariya Ajaybhai; Aashish Kumar Singh; Karan Nathwani; Sunil Kumar Kopparapu,Poster Session,,clarity2025.txt
+3,2025,paper,Integrating Linguistic and Acoustic Cues for Machine Learning-Based Speech Intelligibility Prediction in Hearing Impairment,Candy Olivia Mawalim; Xiajie Zhou; Huy Quoc Nguyen; Masashi Unoki,Poster Session,,clarity2025.txt
+3,2025,paper,OSQA-SI: A Lightweight Non-Intrusive Analysis Model for Speech Intelligibility Prediction,Hsing-Ting Chen; Po-Hsun Sung,Poster Session,,clarity2025.txt
+3,2025,paper,Non-intrusive Speech Intelligibility Prediction Model for Hearing Aids using Multi-domain Fused Features,Guojian Lin; Fei Chen,Poster Session,,clarity2025.txt
+3,2025,paper,Word-level intelligibility model for the third Clarity Prediction Challenge,Mark Huckvale,Poster Session,,clarity2025.txt
+3,2025,paper,A Chorus of Whispers: Modeling Speech Intelligibility via Heterogeneous Whisper Decomposition,Longbin Jin; Donghun Min; Eun Yi Kim,Poster Session,,clarity2025.txt
+3,2025,paper,Speech intelligibility prediction based on syllable tokenizer,Szymon Drgas,Poster Session,,clarity2025.txt
+3,2025,session,Oral Session 2,,,,clarity2025.txt
+3,2025,paper,The Dawn of Psychoacoustic Reverse Correlation: A Data-Driven Methodology for Determining Fine Grained Perceptual Cues of Speech Clarity,Paige Tuttösí; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier; Angelica Lim,Oral Session 2,,clarity2025.txt
+3,2025,paper,TF-MLPNet: Tiny Real-Time Neural Speech Separation,Malek Itani; Tuochao Chen; Shyamnath Gollakota,Oral Session 2,,clarity2025.txt
+3,2025,paper,Controllable joint noise reduction and hearing loss compensation using a differentiable auditory model,Philippe Gonzalez; Torsten Dau; Tobias May,Oral Session 2,,clarity2025.txt
+3,2025,paper,Say Who You Want to Hear: Leveraging TTS Style Embeddings for Text-Guided Speech Extraction,Akam Rahimi; Triantafyllos Afouras; Andrew Zisserman,Oral Session 2,,clarity2025.txt
+3,2025,session,Organizers,,,,clarity2025.txt
+3,2025,talk,Organizing committee,Jon Barker (organizer); Fei Chen (organizer); Jennifer Firth (organizer); Simone Graetzer (organizer); Michael Akeroyd (organizer); Trevor Cox (organizer); John Culling (organizer); Graham Naylor (organizer); Jordi de Vries (organizer),Organizers,,clarity2025.txt

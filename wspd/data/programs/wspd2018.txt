@@ -1,0 +1,5 @@
+# WSPD 2018, held with INTERSPEECH 2018
+# source: http://wspd.co.in/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Ajish K. Abraham {Ajish K. Abraham Dblpccgxbihi} [organizer]; S. R. Mahadeva Prasanna {S. R. Mahadeva Prasanna Dblpdcxfgeh} [organizer]; Rainer Martin {Rainer Martin Dblpbixeege} [organizer]; Yannis Stylianou {Yannis Stylianou Dblpbexbcaj} [organizer]; K. T. Deepak {K. T. Deepak Dblpbcexjbhe} [organizer]

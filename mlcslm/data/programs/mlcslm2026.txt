@@ -1,0 +1,18 @@
+# MLC-SLM 2026, held with INTERSPEECH 2026
+# source: https://www.isca-archive.org/mlcslm_2026/ (read 2027-01-01)
+# source: https://www.isca-archive.org/mlcslm_2026/ (read 2027-01-01)
+@session Oral Session |
+The MOSS Systems for the MLC-SLM Challenge 2026 | Hanfu Chen {Hanfu Chen Dblpebjxedid}; Chen Yang {Chen Yang Dblpabxcehi}; Zhengyuan Lin; Donghua Yu {Donghua Yu Dblpcahxeegc}
+Transsion’s Speaker-Attributed Multilingual ASR System for the MLC-SLM 2026 Challenge | Zhecheng Ren {Zhecheng Ren Dblpeegxjijj}; Xuanji He {Xuanji He Dblpccgxjegf}; Xiaoxiao Li {Xiaoxiao Li Dblphbxiaec}; Zhichen Han {Zhichen Han Dblpddgxidea}; Gaoyang Dong {Gaoyang Dong Dblpdjgxdgca}; Gaosheng Zhang {Gaosheng Zhang Dblpbjexjdbc}; Minchuan Chen {Minchuan Chen Dblpcgdxfagg}; Fengjie Zhu {Fengjie Zhu Dblpdfaxdjjb}
+A Data-Centric LoRA Recipe for Multilingual Conversational Speech Recognition | Thuc Tran Huu; Nhat-Minh Nguyen; Huan Ho Kha Viet
+HINTT Submission to the 2nd MLC-SLM Challenge: Comparing Cascaded and Unified Approaches to Diarization and ASR | Takanori Ashihara {Takanori Ashihara Dblpcgaxefcc}; Kohei Matsuura {Kohei Matsuura Dblpcfjxajea}; Masato Mimura {Masato Mimura Dblpafxiafg}
+SEAR: Segment-Evidence-Aware Routing for Weak-to-Strong Multilingual Speech MCQ | Huy Hoang Le; Long-Bao Nguyen {Long-Bao Nguyen Dblpeeaxafcb}; Minh Tri Dao {Minh Tri Dao Dblpeehxafci}
+@session Poster Session |
+Leading-Silence Augmentation and Multi-Stage Synthetic Supervision for the Second MLC-SLM Challenge | Kexin Shi {Kexin Shi Dblpbhfxfdhh}; Renhe Sun {Renhe Sun Dblpecfxadhh}; Yuge Huang {Yuge Huang Dblpcddxdghi}; Ximeng Wang {Ximeng Wang Dblpbjjxfhcc}; Jiayi Zhou {Jiayi Zhou Dblpeaxcgd}; Jian Liu; Malu Zhang {Malu Zhang Dblpbfgxhiic}
+Diarization-Guided Qwen-ASR Adaptation for Multilingual Two-Speaker Conversational Speech | Hao Wu; RongQi Han {RongQi Han Dblpeecxhfag}; Zhen Wang; Wei Liang {Wei Liang Dblpccxiejyi}; Wei Xu
+The Bairong System for MLC-SLM 2026: Dynamic Question-Aware Evidence Routing for Multilingual Conversational Speech Understanding | Shangkun Huang {Shangkun Huang Dblpdiexejih}; Junchao Hu {Junchao Hu Dblpdbhxgedb}; Huan Shen {Huan Shen Dblpiixheid}; Guoji Wang {Guoji Wang Dblpedjxgeha}; Yingao Wang {Yingao Wang Dblpebjxefii}; Shaosai Li {Shaosai Li Dblpedfxachh}; Wei Zou {Wei Zou Dblpbaxdci}; Yunzhang Chen {Yunzhang Chen Dblpeddxbdfh}
+The SMIIP System for Multi-Speaker Automatic Speech Recognition in the 2nd MLC-SLM Challenge | Li Li {Li Li Dblpfdxcbijygd}; Ze Li {Ze Li Dblphcxgchbyd}; Jincheng Wang {Jincheng Wang Dblpifxfjhd}; Ming Li {Ming Li Dblplxminglicg}
+An Omnilingual-ASR-Based Speech-LLM System for the 2nd MLC-SLM Challenge | Shuming Fang {Shuming Fang Dblpdfdxadii}; Shuifei Zeng {Shuifei Zeng Dblpeecxiaii}
+The Eloquence submission for Task 2 of the Interspeech 2026 MLC-SLM challenge | Jordi Luque {Jordi Luque Dblpedxcdbi}; Lorenzo Concina {Lorenzo Concina Dblpdfixdhjb}; Marco Matassoni {Marco Matassoni Dblpbgxgjfd}; Alessio Brutti {Alessio Brutti Dblphhxgdhj}; Filippo Vella {Filippo Vella Dblpdaxghga}
+@session Organizers |
+@talk Organizing committee | Lei Xie {Lei Xie Dblphaxbhebyb} [organizer]; Bingshen Mu {Bingshen Mu Dblpdehxifcd} [organizer]

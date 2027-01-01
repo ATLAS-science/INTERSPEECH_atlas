@@ -1,0 +1,38 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Keynote 1,,,,syndata4genai2024.txt
+1,2024,keynote,Language Technology for All: Leveraging Foundational Speech Models to Empower Low-Resource Languages,Sakriani Sakti,Keynote 1,,syndata4genai2024.txt
+1,2024,session,Keynote 2,,,,syndata4genai2024.txt
+1,2024,keynote,End-to-End Speech Recognition: The Journey from Research to Production,Tara Sainath,Keynote 2,,syndata4genai2024.txt
+1,2024,session,Keynote 3,,,,syndata4genai2024.txt
+1,2024,keynote,From synthetic data to multimodal foundation models,Andrew Rosenberg,Keynote 3,,syndata4genai2024.txt
+1,2024,session,Morning Poster Session,,,,syndata4genai2024.txt
+1,2024,paper,Improving Text-To-Audio Models with Synthetic Captions,Zhifeng Kong; Sang-gil Lee; Deepanway Ghosal; Navonil Majumder; Ambuj Mehrish; Rafael Valle; Soujanya Poria; Bryan Catanzaro,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,Generating Data with Text-to-Speech and Large-Language Models for Conversational Speech Recognition,Samuele Cornell; Jordan Darefsky; Zhiyao Duan; Shinji Watanabe,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,Synth4Kws: Synthesized Speech for User Defined Keyword Spotting in Low Resource Environments,Pai Zhu; Dhruuv Agarwal; Jacob W Bartel; Kurt Partridge; Hyun Jin Park; Quan Wang,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,Utilizing TTS Synthesized Data for Efficient Development of Keyword Spotting Model,Hyun Jin Park; Dhruuv Agarwal; Neng Chen; Rentao Sun; Kurt Partridge; Justin Chen; Harry Zhang; Pai Zhu; Jacob W Bartel; Kyle Kastner; Yuan Wang; Andrew Rosenberg; Quan Wang,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,On the Problem of Text-To-Speech Model Selection for Synthetic Data Generation in Automatic Speech Recognition,Nick Rossenbach; Sakriani Sakti; Ralf Schlüter,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,Leveraging LLM for Augmenting Textual Data in Code-Switching ASR: Arabic as an Example,Sadeen Alharbi; Reem Binmuqbil; Ahmed Ali; Raghad Aloraini; Saiful Bari; Areeb Alowisheq; Yaser Alonaizan,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,SynesLM: A Unified Approach for Audio-visual Speech Recognition and Translation via Language Model and Synthetic Data,Yichen Lu; Jiaqi Song; Xuankai Chang; Hengwei Bian; Soumi Maiti; Shinji Watanabe,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,Using Voicebox-based Synthetic Speech for ASR Adaptation,Hira Dhamyal; Leda Sari; Vimal Manohar; Nayan Singhal; Chunyang Wu; Jay Mahadeokar; Matt Le; Apoorv Vyas; Bowen Shi; Wei-Ning Hsu; Suyoun Kim; Ozlem Kalinli,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,SpeechCaps: Advancing Instruction-Based Universal Speech Models with Multi-Talker Speaking Style Captioning,Chien-yu Huang; Min-Han Shih; Ke-Han Lu; Chi-Yuan Hsiao; Hung-yi Lee,Morning Poster Session,,syndata4genai2024.txt
+1,2024,paper,On the Effect of Purely Synthetic Training Data for Different Automatic Speech Recognition Architectures,Benedikt Hilmes; Nick Rossenbach; Ralf Schlüter,Morning Poster Session,,syndata4genai2024.txt
+1,2024,session,Keynote 4,,,,syndata4genai2024.txt
+1,2024,keynote,Multimodal synthesis – an opportunity for synthetic data,Gustav Enje Efter,Keynote 4,,syndata4genai2024.txt
+1,2024,session,Afternoon Poster Session,,,,syndata4genai2024.txt
+1,2024,paper,Accent conversion using discrete units with parallel data synthesized from controllable accented TTS,Tuan-Nam Nguyen; Quan Pham; Alexander Waibel,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Beyond Silence: Bias Analysis through Loss and Asymmetric Approach in Audio Anti-Spoofing,Hye-jin Shim; Md Sahidullah; Jee-weon Jung; Shinji Watanabe; Tomi Kinnunen,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Audio Dialogues: Dialogues dataset for audio and music understanding,Arushi Goel; Zhifeng Kong; Rafael Valle; Bryan Catanzaro,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Evaluating Speech Synthesis by Training Recognizers on Synthetic Speech,Dareen Alharthi; Roshan S Sharma; Hira Dhamyal; Soumi Maiti; Bhiksha Raj; Rita Singh,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Improving Spoken Semantic Parsing using Synthetic Data from Large Generative Models,Roshan S Sharma; Suyoun Kim; Trang Le; Daniel A Lazar; Akshat Shrivastava; Kwanghoon An; Piyush Kansal; Leda Sari; Ozlem Kalinli; Mike Seltzer,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Exploring synthetic data for cross-speaker style transfer in style representation based TTS,Lucas H Ueda; Leonardo Marques; Flávio Simões; Mário Uliani Neto; Fernando Runstein; Bianca Dal Bó; Paula D P Costa,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Investigating the Use of Synthetic Speech Data for the Analysis of Spanish-Accented English Pronunciation Patterns in ASR,Margot Masson; Julie Carson-Berndsen,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Adversarial training of Keyword Spotting to Minimize TTS Data Overfitting,Hyun Jin Park; Dhruuv Agarwal; Neng Chen; Rentao Sun; Kurt Partridge; Justin Chen; Harry Zhang; Pai Zhu; Jacob W Bartel; Kyle Kastner; Yuan Wang; Andrew Rosenberg; Quan Wang,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,"Navigating the United States Legislative Landscape on Voice Privacy: Existing Laws, Proposed Bills, Protection for Children, and Synthetic Data for AI",Satwik Dutta; John H Hansen,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Psychoacoustic Challenges Of Speech Enhancement On VoIP Platforms,Joseph Konan; Shikhar Agnihotri; Ojas Bhargave; Shuo Han; Bhiksha Raj; Ankit Parag Shah; Yunyang Zeng,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,paper,Naturalness and the Utility of Synthetic Speech in Model Pre-training,Diptasree Debnath; Asad Ullah; Helard Becerra; Andrew Hines,Afternoon Poster Session,,syndata4genai2024.txt
+1,2024,session,Keynote 5,,,,syndata4genai2024.txt
+1,2024,keynote,Machine Speech Chain,Andros Tjandra,Keynote 5,,syndata4genai2024.txt
+1,2024,session,Keynote 6,,,,syndata4genai2024.txt
+1,2024,keynote,"Can we 'generate' large, privacy-aware, unbiased, and fair datasets with speech-generative models?",Junichi Yamagishi,Keynote 6,,syndata4genai2024.txt
+1,2024,session,Organizers,,,,syndata4genai2024.txt
+1,2024,talk,Organizing committee,Pedro Moreno Mengibar (organizer); Bhuvana Ramabhadran (organizer); Shinji Watanabe (organizer); Ahmed Ali (organizer),Organizers,,syndata4genai2024.txt

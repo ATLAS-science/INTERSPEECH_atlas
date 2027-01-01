@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Keynote 1: Shinji Watanabe,,,,mlcslm2025.txt
+1,2025,keynote,Scaling Multilingual Speech Recognition: From a Handful to Thousands of Languages,Shinji Watanabe,Keynote 1: Shinji Watanabe,,mlcslm2025.txt
+1,2025,session,Challenge Summary,,,,mlcslm2025.txt
+1,2025,paper,Multilingual Conversational Speech Language Model (MLC-SLM) Challenge Summary,Bingshen Mu,Challenge Summary,,mlcslm2025.txt
+1,2025,session,Oral Session 1,,,,mlcslm2025.txt
+1,2025,paper,Seewo’s Submission to MLC-SLM: Lessons learned from Speech Reasoning Language Models,Bo Li; Chengben Xu; Wufeng Zhang,Oral Session 1,,mlcslm2025.txt
+1,2025,paper,Transsion Multilingual Speech Recognition System for MLC-SLM 2025 Challenge,Xiaoxiao Li; An Zhu; Youhai Jiang; Fengjie Zhu,Oral Session 1,,mlcslm2025.txt
+1,2025,paper,Triple X: A LLM-Based Multilingual Speech Recognition System for the INTERSPEECH2025 MLC-SLM Challenge,Miaomiao Gao; Xiaoxiao Xiang; Yiwen Guo,Oral Session 1,,mlcslm2025.txt
+1,2025,paper,The TEA-ASLP System for Multilingual Conversational Speech Recognition and Speech Diarization in MLC-SLM 2025 Challenge,Hongfei Xue; Kaixun Huang; Zhikai Zhou; Shen Huang; Shidong Shang; Lei Xie,Oral Session 1,,mlcslm2025.txt
+1,2025,session,Oral Session 2,,,,mlcslm2025.txt
+1,2025,paper,ILT: Iterative LoRA Training through Focus–Feedback–Fix for Multilingual Speech Recognition,Qingliang Meng; Hao Wu; Wei Liang; Wei Xu; Qing Zhao,Oral Session 2,,mlcslm2025.txt
+1,2025,paper,BUT System for the MLC-SLM Challenge,Alexander Polok; Jiangyu Han; Dominik Klement; Samuele Cornell; Jan Černocký; Lukáš Burget,Oral Session 2,,mlcslm2025.txt
+1,2025,session,Keynote 2: Hung-yi Lee,,,,mlcslm2025.txt
+1,2025,keynote,Advancements in Spoken Language Models,Hung-yi Lee,Keynote 2: Hung-yi Lee,,mlcslm2025.txt
+1,2025,session,Invited talk 1: Ming Li,,,,mlcslm2025.txt
+1,2025,invited,Sequence-to-Sequence Neural Diarization under Online and Multi-modal Scenarios,Ming Li,Invited talk 1: Ming Li,,mlcslm2025.txt
+1,2025,session,Invited talk 2: Shuai Wang,,,,mlcslm2025.txt
+1,2025,invited,One Embedding Doesn't Fit All: Rethinking Speaker Modeling for Various Speech Applications,Shuai Wang,Invited talk 2: Shuai Wang,,mlcslm2025.txt
+1,2025,session,Invited talk 3: Pan Pan,,,,mlcslm2025.txt
+1,2025,invited,Beyond Data Scarcity: Engineering Quality-First Data Pipelines in Different Training Stage,Pan Pan,Invited talk 3: Pan Pan,,mlcslm2025.txt
+1,2025,session,Poster Session,,,,mlcslm2025.txt
+1,2025,paper,NTU Speechlab LLM-Based Multilingual ASR System for Interspeech MLC-SLM Challenge 2025,Yizhou Peng; Bin Wang; Yi-Wen Chao; Ziyang Ma; Haoyang Zhang; Hexin Liu; Xie Chen; Eng Siong Chng,Poster Session,,mlcslm2025.txt
+1,2025,paper,Bi-directional Context-Enhanced Speech Large Language Models for Multilingual Conversational ASR,Yizhou Peng; Hexin Liu; Eng Siong Chng,Poster Session,,mlcslm2025.txt
+1,2025,paper,SHNU Multilingual Conversational Speech Recognition System for INTERSPEECH 2025 MLC-SLM Challenge,Yuxiang Mei; Yuang Zheng; Dongxing Xu; Yanhua Long,Poster Session,,mlcslm2025.txt
+1,2025,paper,Qwen vs. Gemma Integration with Whisper: A Comparative Study in Multilingual SpeechLLM Systems,Tuan Nguyen; Long-Vu Hoang; Huy-Dat Tran,Poster Session,,mlcslm2025.txt
+1,2025,paper,The DKU System for Multi-Speaker Automatic Speech Recognition in MLC-SLM Challenge,Yuke Lin; Ming Cheng; Ze Li; Ming Li,Poster Session,,mlcslm2025.txt
+1,2025,paper,The Eloquence team submission for task 1 of MLC-SLM challenge,Lorenzo Concina; Jordi Luque; Alessio Brutti; Marco Matassoni; Yuchen Zhang,Poster Session,,mlcslm2025.txt
+1,2025,paper,RAG-Boost: Retrieval-Augmented Generation Enhanced LLM-based Speech Recognition,Pengcheng Wang; Sheng Li; Takahiro Shinozaki,Poster Session,,mlcslm2025.txt
+1,2025,paper,A Unified Speech LLM for Diarization and Speech Recognition in Multilingual Conversations,Phurich Saengthong; Boonnithi Jiaramaneepinit; Sheng Li; Manabu Okumura; Takahiro Shinozaki,Poster Session,,mlcslm2025.txt
+1,2025,session,Organizers,,,,mlcslm2025.txt
+1,2025,talk,Organizing committee,Lei Xie (organizer),Organizers,,mlcslm2025.txt
+2,2026,session,Oral Session,,,,mlcslm2026.txt
+2,2026,paper,The MOSS Systems for the MLC-SLM Challenge 2026,Hanfu Chen; Chen Yang; Zhengyuan Lin; Donghua Yu,Oral Session,,mlcslm2026.txt
+2,2026,paper,Transsion’s Speaker-Attributed Multilingual ASR System for the MLC-SLM 2026 Challenge,Zhecheng Ren; Xuanji He; Xiaoxiao Li; Zhichen Han; Gaoyang Dong; Gaosheng Zhang; Minchuan Chen; Fengjie Zhu,Oral Session,,mlcslm2026.txt
+2,2026,paper,A Data-Centric LoRA Recipe for Multilingual Conversational Speech Recognition,Thuc Tran Huu; Nhat-Minh Nguyen; Huan Ho Kha Viet,Oral Session,,mlcslm2026.txt
+2,2026,paper,HINTT Submission to the 2nd MLC-SLM Challenge: Comparing Cascaded and Unified Approaches to Diarization and ASR,Takanori Ashihara; Kohei Matsuura; Masato Mimura,Oral Session,,mlcslm2026.txt
+2,2026,paper,SEAR: Segment-Evidence-Aware Routing for Weak-to-Strong Multilingual Speech MCQ,Huy Hoang Le; Long-Bao Nguyen; Minh Tri Dao,Oral Session,,mlcslm2026.txt
+2,2026,session,Poster Session,,,,mlcslm2026.txt
+2,2026,paper,Leading-Silence Augmentation and Multi-Stage Synthetic Supervision for the Second MLC-SLM Challenge,Kexin Shi; Renhe Sun; Yuge Huang; Ximeng Wang; Jiayi Zhou; Jian Liu; Malu Zhang,Poster Session,,mlcslm2026.txt
+2,2026,paper,Diarization-Guided Qwen-ASR Adaptation for Multilingual Two-Speaker Conversational Speech,Hao Wu; RongQi Han; Zhen Wang; Wei Liang; Wei Xu,Poster Session,,mlcslm2026.txt
+2,2026,paper,The Bairong System for MLC-SLM 2026: Dynamic Question-Aware Evidence Routing for Multilingual Conversational Speech Understanding,Shangkun Huang; Junchao Hu; Huan Shen; Guoji Wang; Yingao Wang; Shaosai Li; Wei Zou; Yunzhang Chen,Poster Session,,mlcslm2026.txt
+2,2026,paper,The SMIIP System for Multi-Speaker Automatic Speech Recognition in the 2nd MLC-SLM Challenge,Li Li; Ze Li; Jincheng Wang; Ming Li,Poster Session,,mlcslm2026.txt
+2,2026,paper,An Omnilingual-ASR-Based Speech-LLM System for the 2nd MLC-SLM Challenge,Shuming Fang; Shuifei Zeng,Poster Session,,mlcslm2026.txt
+2,2026,paper,The Eloquence submission for Task 2 of the Interspeech 2026 MLC-SLM challenge,Jordi Luque; Lorenzo Concina; Marco Matassoni; Alessio Brutti; Filippo Vella,Poster Session,,mlcslm2026.txt
+2,2026,session,Organizers,,,,mlcslm2026.txt
+2,2026,talk,Organizing committee,Lei Xie (organizer); Bingshen Mu (organizer),Organizers,,mlcslm2026.txt

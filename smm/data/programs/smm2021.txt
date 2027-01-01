@@ -1,0 +1,17 @@
+# SMM 2021, held with INTERSPEECH 2021
+# source: https://www.isca-archive.org/smm_2021/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2021/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote speech A |
+@keynote My Music and I: The interplay between music and individual differences | Vinoo Alluri {Vinoo Alluri Dblpejxbahee}
+@session Session A: Influencing mental states |
+How Much do Lyrics Matter? Analysing Lyrical Simplicity Preferences for Individuals At Risk of Depression | Jaidev Shriram {Jaidev Shriram Dblpdacxbafb}; Sreeharsha Paruchuri {Sreeharsha Paruchuri Dblpdacxbbgg}; Vinoo Alluri {Vinoo Alluri Dblpejxbahee}
+Distance Metrics to Aid Rāga-selection in Subjective Studies | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac}; Arpan Pal {Arpan Pal Dblpbdxbgaf}; R. Aravind {R. Aravind Dblpaexcdge}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}
+@session Keynote speech B |
+@keynote Music of Speech, and Speech of Depression | Sageev Oore {Sageev Oore Dblpghxejia}
+@session Session B: Detecting mental states |
+Sine-Wave Speech and Privacy-Preserving Depression Detection | Sri Harsha Dumpala {Sri Harsha Dumpala Dblpbeixjifb}; Rudolf Uher {Rudolf Uher Dblpcbexegeb}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}; Michael Kiefte {Michael Kiefte Dblpdexbeje}; Sageev Oore {Sageev Oore Dblpghxejia}
+Contribution of F0 Contour Level, F0 Contour Shape and Durations Towards Perception of Lombard Speech | Kishore Kumar Botsa {Kishore Kumar Botsa Dblpcggxaiag}; Gangamohan Paidi {P. Gangamohan Dblphaxbbcjh}; Suryakanth V. Gangashetty {Suryakanth V. Gangashetty Dblpjcxeebj}
+Analysis of Glottal Activity of High Arousal and Falsetto Voice | P. Gangamohan {P. Gangamohan Dblphaxbbcjh}; Kishore Kumar Botsa {Kishore Kumar Botsa Dblpcggxaiag}; Suryakanth V. Gangashetty {Suryakanth V. Gangashetty Dblpjcxeebj}
+@session Organizers |
+@talk Organizing committee | Meghna A Pandharipande {Meghna A Pandharipande Dblpdbxjceg} [organizer]; Pavel Matejka {Pavel Matejka Dblpdexdfia} [organizer]; Venkata S Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]; João P Cabral {João P Cabral Dblpfjxjcdf} [organizer]; Alexander Schindler {Alexander Schindler Dblpgixbahad} [organizer]

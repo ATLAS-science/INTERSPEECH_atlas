@@ -1,0 +1,382 @@
+# INTERSPEECH (Eurospeech, ICSLP) 1990
+# source: https://dblp.org/db/conf/interspeech/ (dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# source: https://www.isca-archive.org/icslp_1990/ (the ISCA Archive, read 2027-01-01)
+# GAP: no session chairs.
+@session Temporal Control in the Spoken Language |
+The nature of timing control in language | Morio Kohno {Morio Kohno Dblpcexjdfe}; Tomoko Tanioka {Tomoko Tanioka Dblpegxjeaf}
+Stress shift, stress clash, and polysyllabic shortening in a prosodically annotated discourse | Mary E. Beckman {Mary E. Beckman Dblpaixhbff}; Maria G. Swora {Maria G. Swora Dblpfexjeaf}; Jane Rauschenberg {Jane Rauschenberg Dblpeaxjeae}; Kenneth de Jong {Kenneth de Jong Dblpbecxhjhh}
+Evidence for a syllable-based model of speech timing | W. Nick Campbell {Nick Campbell Dblpecxih}
+The use of relative duration in syntactic disambiguation | Patti Price {Patti Price Dblpfdxcece}; Colin W. Wightman {Colin W. Wightman Dblpcixjdbc}; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}; John Bear {John Bear Dblphdxbccj}
+Statistical analysis for segmental duration rules in Japanese speech synthesis | Nobuyoshi Kaiki {Nobuyoshi Kaiki Dblpbbxjdjh}; Kazuya Takeda {Kazuya Takeda Dblpdixdeid}; Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}
+Spectro-temporal reduction and expansion in spontaneous speech and read text: the role of focus words | Florien J. Koopmans-van Beinum {Florien J. Koopmans-van Beinum Dblpcixhbgd}
+Perception of mora in the three dialects of Japanese | Yasuko Nagano-Madsen {Yasuko Nagano-Madsen Dblpaixjddg}
+@session Speech Analysis |
+Performance of nonlinear prediction of speech | Shihua Wang {Shihua Wang Dblpgixfeei}; Erdal Paksoy {Erdal Paksoy Dblpgfxjdjh}; Allen Gersho {Allen Gersho Dblpfjxgjfj}
+A method for robust GARMA analysis of speech | Ren-Hua Wang {Ren-Hua Wang Dblpccxbife}; Quan fen Guan {Quan fen Guan Dblpjcxjeae}; Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}
+Generalized cepstral analysis of speech - unified approach to LPC and cepstral method | Keiichi Tokuda {Keiichi Tokuda Dblpcfxdgj}; Takao Kobayashi {Takao Kobayashi Dblpiixbgei}; Satoshi Imai {Satoshi Imai Dblpihxeac}
+A geometrical argument for imposing an additional constraint on temporal decomposition | Paul J. Dix {Paul J. Dix Dblpfexjeab}; Gerrit Bloothooft {Gerrit Bloothooft Dblpfbxibfg}; E. J. M. van Mierlo {E. J. M. van Mierlo Dblpdfxjeaf}
+A speech analysis method based on a glottal source model | Keiichi Funaki {Keiichi Funaki Dblpgixchhc}; Yukio Mitome {Yukio Mitome Dblphexjdfc}
+An improved method for multipulse speech analysis | Ki Yong Lee {Ki Yong Lee Dblpijxgee}; Inhyok Cha {Inhyok Cha Dblpcfxbfeg}; Eckho Song {Eckho Song Dblpacxjeae}; Souguil Ann {Souguil Ann Dblphfxefjj}
+New results on theory of hidden Markov models | Lu Chang {Lu Chang Dblpbhxjeae}; M. M. Bayoumi {M. M. Bayoumi Dblpgdxjeae}
+@session Voice Source Dynamics; Facts and Models |
+Laryngeal modeling: translaryngeal pressure for a model with many glottal shapes | Ronald C. Scherer {Ronald C. Scherer Dblpegxjeae}; Chwen-geng Guo {Chwen-geng Guo Dblphdxjeaf}
+Vocal cord vibration and voice source characteristics - observations by a high-speed digital image recording - | Shigeru Kiritani {Shigeru Kiritani Dblpcjxhbgg}; Hiroshi Imagawa {Hiroshi Imagawa Dblpccxhbgh}; Hajime Hirose {Hajime Hirose Dblpjbxhbgg}
+Interpretation of EGG and glottal flow by means of a parametrical glottal geometry model | Bert Cranen {Bert Cranen Dblpbfxgfhc}
+Voice source dynamics for female speakers | Inger Karlsson {Inger Karlsson Dblphaxdjhe}
+A novel model of pathological vocal cords and its application to the diagnosis of vocal cord polyp | Takuya Koizumi {Takuya Koizumi Dblpcbxbgba}; Shuji Taniguchi {Shuji Taniguchi Dblpbdxhjgc}
+Glottal flow analysis based on a finite element simulation of a two-dimensional unsteady viscous fluid | Hirohisa Iijima {Hirohisa Iijima Dblphhxjead}; Nobuhiro Miki {Nobuhiro Miki Dblpeaxggbj}; Nobuo Nagai {Nobuo Nagai Dblpdixbhfa}
+A voice source model for synthesizing speech with various voice quality variations | Hideki Kasuya {Hideki Kasuya Dblpjfxjai}; Yuji Ando {Yuji Ando Dblpgjxdhga}; Jinlin Lu {Jinlin Lu Dblpfjxjcjf}; Osamu Komuro {Osamu Komuro Dblpigxjeae}
+Linguistic and paralinguistic variation in the voice source | Ailbhe Ní Chasaide {Ailbhe Ní Chasaide Dblpggxifc}; Christer Gobl {Christer Gobl Dblpaaxegfh}
+@session Speech Coding and Transmission |
+Glottal-LPC based coding of telephone band vowels with simple all-pole excitation | Paavo Alku {Paavo Alku Dblpjjxchcg}
+Sine wave excited linear predictive coding of speech | Suat Yeldener {Suat Yeldener Dblpiaxjeaf}; Ahmet M. Kondoz {Ahmet M. Kondoz Dblpijxgdja}; Barry G. Evans {Barry G. Evans Dblpiexccdb}
+Improvement on 8 kb/s CELP using learned codebook: LCELP | Toshiki Miyano {Toshiki Miyano Dblpaaxjdgc}; Kazunori Ozawa {Kazunori Ozawa Dblpchxhbji}
+Optimal scalar quantization of the LSP and the LAR for speech coding | Samir Saoudi {Samir Saoudi Dblpjcxgibh}; Jean-Marc Boucher {Jean-Marc Boucher Dblpefxbdeg}; Alain Le Guyader {Alain Le Guyader Dblpdcxhbgh}
+4.8 kbps speech coding using frame synchronous time domain compression (FS-TDC) | Shinya Takahashi {Shinya Takahashi Dblpbhxggbc}; Kunio Nakajima {Kunio Nakajima Dblpddxgadc}
+Time-domain flexible matrix quantization for very-low-rate speech coding | Hirohisa Tasaki {Hirohisa Tasaki Dblphaxggji}; Kunio Nakajima {Kunio Nakajima Dblpddxgadc}
+Multi-vector pitch-orthogonal LPC: quality speech with low complexity at rates between 4 and 8 kbps | Tomohiko Taniguchi {Tomohiko Taniguchi Dblpbjxgihi}; Mark Johnson {Mark Johnson Dblphfxggdc}; Yasuji Ohta {Yasuji Ohta Dblpiaxjdjh}
+Low-delay code-excited linear-predictive coding of wideband speech at 32 kbps | Yair Shoham {Yair Shoham Dblphcxgbcg}; Erik Ordentlich {Erik Ordentlich Dblpcfxefbb}
+11.2 kb/s LCELP speech codec for digital cellular radio | Yoshihiro Unno {Yoshihiro Unno Dblpbixjeae}; Makio Nakamura {Makio Nakamura Dblpgaxjeaf}; Toshifumi Sato {Toshifumi Sato Dblpaexjeaf}; Toshiki Miyano {Toshiki Miyano Dblpaaxjdgc}; Kazunori Ozawa {Kazunori Ozawa Dblpchxhbji}
+Revised TC-WVQ speech coder for mobile communication system | Tomoyuki Ohya {Tomoyuki Ohya Dblpjjxgh}; Hirohito Suda {Hirohito Suda Dblpgcxbfbf}; Toshio Miki {Toshio Miki Dblphaxjcif}; Shinji Uebayashi {Shinji Uebayashi Dblpdgxcjh}; Takehiro Moriya {Takehiro Moriya Dblpdexdbhg}
+@session Extraction and Processing of Voice Individuality |
+Extraction of phoneme-dependent individuality using HMM-based segmentation for text-independent speaker recognition | Hideki Noda {Hideki Noda Dblpagxbeag}; Masuzo Yanagida {Masuzo Yanagida Dblpdfxcgii}
+Automatically focusing on good discriminating speech segments in speaker recognition | Julian P. Eatock {Julian P. Eatock Dblpifxjdji}; John S. D. Mason {John S. Mason Dblpbixdgfh}
+Text-independent speaker recognition using vocal tract and pitch information | Tomoko Matsui {Tomoko Matsui Dblpadxdfbb}; Sadaoki Furui {Sadaoki Furui Dblphjxeag}
+Experiments in automatic talker verification using sub-word unit hidden Markov models | Aaron E. Rosenberg {Aaron E. Rosenberg Dblpchxhbfg}; Chin-Hui Lee {Chin-Hui Lee Dblpgaxicg}; Frank K. Soong {Frank K. Soong Dblpiexgeja}; Maureen A. McGee {Maureen A. McGee Dblpfcxhbgc}
+A comparative study of speaker adaptation methods for HMM-based speech recognition | Myoung-Wan Koo {Myoung-Wan Koo Dblpbdxdeei}; Chong Kwan Un {Chong Kwan Un Dblpdgxfeff}; Hwang Soo Lee {Hwang Soo Lee Dblpfexdidf}; Jun Mo Koo {Jun Mo Koo Dblpjgxeajc}; H. R. Kim {H. R. Kim Dblpiaxjeae}
+Speaker weighted training of HMM using multiple reference speakers | Hiroaki Hattori {Hiroaki Hattori Dblpcexhfi}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Improved speaker adaptation using multiple reference speakers | Francis Kubala {Francis Kubala Dblpfixgbhj}; Richard M. Schwartz {Richard M. Schwartz Dblpfhxbgfi}
+Statistical study on voice individuality conversion across different languages | Masanobu Abe {Masanobu Abe Dblpchxcd}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+A minimum distortion spectral mapping applied to voice quality conversion | Hiroshi Matsumoto {Hiroshi Matsumoto Dblpgaxchjc}; Hirowo Inoue {Hirowo Inoue Dblphbxjeae}
+@session Voice Source Characteristics and Synthesis |
+Airflow measurement in a dynamic mechanical model of the vocal folds | Anna M. Barney {Anna M. Barney Dblpfjxjeae}; Christine H. Shadle {Christine H. Shadle Dblpgjxdhi}; David W. Thomas {David W. Thomas Dblpjcxbhhb}
+A study on respiratory and glottal controls in six western singing qualities: airflow and intensity measurement of professional singing | Jo Estill {Jo Estill Dblphcxjeae}; Noriko Kobayashi {Noriko Kobayashi Dblpbcxjcia}; Kiyoshi Honda {Kiyoshi Honda Dblphcxcdac}; Yuki Kakita {Yuki Kakita Dblpggxjdfd}
+A model of dynamic characteristics of the voice source and formant trajectories | Satoshi Imaizumi {Satoshi Imaizumi Dblpebxcibh}; Hiroshi Imagawa {Hiroshi Imagawa Dblpccxhbgh}; Shigeru Kiritani {Shigeru Kiritani Dblpcjxhbgg}
+Pole-zero structure based on two-source vocal tract model, PSE inspection of continuous speech vowel part | Takayuki Nakajima {Takayuki Nakajima Dblpfixjeae}; Hiroshi Ohmura {Hiroshi Ohmura Dblpjexjdbb}
+Evaluation of speech synthesis using an ARMA estimation and excitation sources | Gang Wang {Gang Wang Dblphbxecjc}; Nobuhiro Miki {Nobuhiro Miki Dblpeaxggbj}; Nobuo Nagai {Nobuo Nagai Dblpdixbhfa}
+A rule-based speech synthesizer using pitch controlled residual wave excitation method | Kazuhiko Iwata {Kazuhiko Iwata Dblpehxjdfd}; Yukio Mitome {Yukio Mitome Dblphexjdfc}; Jun Kametani {Jun Kametani Dblpgbxjeaf}; Minoru Akamatsu {Minoru Akamatsu Dblpfbxjeae}; Seimitsu Tomotake {Seimitsu Tomotake Dblphhxjeae}; Kazunori Ozawa {Kazunori Ozawa Dblpchxhbji}; Takao Watanabe {Takao Watanabe Dblpaexcabb}
+Phoneme segment concatenation and excitation control based on spectral distortion criterion for speech synthesis | Kenzo Itoh {Kenzo Itoh Dblpeexffgh}; Hideyuki Mizuno {Hideyuki Mizuno Dblpdbxhbgh}; Tetsuya Nomura {Tetsuya Nomura Dblpgfxjeae}; Hirokazu Sato {Hirokazu Sato Dblpbcxfdee}
+Text-to-speech synthesis using a natural voice source | Stephen D. Pearson {Stephen D. Pearson Dblpibxjeae}; Hector R. Javkin {Hector R. Javkin Dblpbbxjeae}; Kenji Matsui {Kenji Matsui Dblpgbxjdba}; Takahiro Kamai {Takahiro Kamai Dblpffxjcdf}
+A comparison of egg and a new automatic inverse filtering method in phonation change from breathy to normal | Paavo Alku {Paavo Alku Dblpjjxchcg}; Erkki Vilkman {Erkki Vilkman Dblpddxhbfe}; Unto K. Laine {Unto K. Laine Dblpdixgidi}
+@session Speech Recognition and Enhancement |
+Enhanced parametric representation using binarized spectrum | Ki Chul Kim {Ki Chul Kim Dblpjexjead}; Hyunsoo Yoon {Hyunsoo Yoon Dblpiixcdba}; Jung Wan Cho {Jung Wan Cho Dblphcxchhe}
+Voiced-unvoiced classification using weighted distance measures | Kiyoshi Asai {Kiyoshi Asai Dblphaxdaef}; Shigeru Chiba {Shigeru Chiba Dblpcxshigeruchiba}
+Phoneme recognition using a hierarchical time spectrum pattern | Kei Miki {Kei Miki Dblpabxjdjh}
+Recognition of plosive using mixed features by fisher's linear discriminant | Susumu Sato {Susumu Sato Dblpgcxhaia}; Takeshi Fukabayashi {Takeshi Fukabayashi Dblpbgxchc}
+Clustering algorithms to minimize recognition error function and their applications to the vowel template learninig | Akio Ando {Akio Ando Dblpdaxfbej}; Kazuhiko Ozeki {Kazuhiko Ozeki Dblpbixcbbi}
+Chinese four tone recognition based on the model for process of generating F0 contours of sentences | Changfu Wang {Changfu Wang Dblpchxdhgh}; Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+Generalized training of hidden Markov model parameters for speech recognition | Nam Soo Kim {Nam Soo Kim Dblpccxhjc}; Chong Kwan Un {Chong Kwan Un Dblpdgxfeff}
+Phoneme recognition by combining Bayesian linear discriminations of selected pairs of classes | Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}; Toru Ogawa {Toru Ogawa Dblpfixjeaf}; Shigeyoshi Kitazawa {Shigeyoshi Kitazawa Dblpcexccig}; Shuji Doshita {Shuji Doshita Dblpifxbgfe}
+WAL - a speech recognition programming language | S. Atkins {S. Atkins Dblpfexjeac}; P. E. Kenne {P. E. Kenne Dblpdixjdde}; D. Landy {D. Landy Dblpejxjeac}; S. Nulsen {S. Nulsen Dblpgixjead}; Mary O'Kane {Mary O'Kane Dblpadxeajj}
+Automatic segmentation: why and what segments? | Mario Rossi {Mario Rossi Dblpfgxhbfg}
+A Japanese text dictation system based on phoneme recognition using a modified LVQ2 method | Shozo Makino {Shozo Makino Dblpdexfcad}; Akinori Ito {Akinori Ito Dblpegxccih}; Mitsuru Endo {Mitsuru Endo Dblpjexdcei}; Ken'iti Kido {Ken'iti Kido Dblpiexf}
+An optimal discriminative training method for continuous mixture density HMMs | Shinobu Mizuta {Shinobu Mizuta Dblpbdxcibf}; Kunio Nakajima {Kunio Nakajima Dblpddxgadc}
+Discrimination of words in a large vocabulary speech recognition system | Sekharjit Datta {Sekharjit Datta Dblpajxebeb}; M. Al-Zabibi {M. Al-Zabibi Dblpfdxbiae}
+A recognition time reduction algorithm for large-vocabulary speech recognition | Jun Mo Koo {Jun Mo Koo Dblpjgxeajc}; Chong Kwan Un {Chong Kwan Un Dblpdgxfeff}; Hwang Soo Lee {Hwang Soo Lee Dblpfexdidf}; H. R. Kim {H. R. Kim Dblpiaxjeae}; Myoung-Wan Koo {Myoung-Wan Koo Dblpbdxdeei}
+Speech recognition method based on the dual processing nature of speech perception | Hyung Soon Kim {Hyung Soon Kim Dblpbcxgce}; Chong Kwan Un {Chong Kwan Un Dblpdgxfeff}
+Speaker adaptation for demi-syllable based speech recognition using continuous HMM | Koichi Shinoda {Koichi Shinoda Dblphexegcd}; Ken-ichi Iso {Ken-ichi Iso Dblphaxgahc}; Takao Watanabe {Takao Watanabe Dblpaexcabb}
+Speech signal processing on a neurocomputer | Toby E. Skinner {Toby E. Skinner Dblpedxbche}
+Syllable structure parsing for continuous speech recognition | Shigeru Ono {Shigeru Ono Dblpiaxjead}
+An accelerator for high-speed spoken word-spotting and noise immunity learning system | Hiroyuki Tsuboi {Hiroyuki Tsuboi Dblpbexjdde}; Hiroshi Kanazawa {Hiroshi Kanazawa Dblpbjxdeij}; Yoichi Takebayashi {Yoichi Takebayashi Dblpffxbcdd}
+Recognition of standard malaysian language pronunciation | Zainul Abidin Md. Sharrif {Zainul Abidin Md. Sharrif Dblpfcxjeae}; Masuri Othman {Masuri Othman Dblpcexghif}; Mohammad Ibrahim A. K. B. Maiden {Mohammad Ibrahim A. K. B. Maiden Dblpfgxjeaf}
+The SAPHA acoustic-phonetic decoder system for standard Arabic | M. Djoudi {M. Djoudi Dblpddxjeaf}; Jean Paul Haton {Jean Paul Haton Dblphcxgehi}
+A concept for a cocktail-party-processor | Markus Bodden {Markus Bodden Dblpbixjddi}
+Remote control system using speech-reduction of known noise | Tsuyoshi Usagawa {Tsuyoshi Usagawa Dblpegxbgca}; Yuji Morita {Yuji Morita Dblphcxjeaf}; Masanao Ebata {Masanao Ebata Dblpcaxjdda}
+Lombard speech recognition by formant-frequency-shifted LPC cepstrum | Yumi Takizawa {Yumi Takizawa Dblpgjxecbf}; Masahiro Hamada {Masahiro Hamada Dblpjfxbehd}
+A robust distance measure based on group delay difference weighted by power spectra | Hiroshi Matsumoto {Hiroshi Matsumoto Dblpgaxchjc}; Hirokazu Mitsui {Hirokazu Mitsui Dblpehxjeae}
+Speech enhancement using group delay functions | B. Yegnanarayana {B. Yegnanarayana Dblpedxbfge}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}; V. R. Ramachandran {V. R. Ramachandran Dblpghxjeaf}
+Recovery of reverberated speech using multi-microphone sub-band envelope estimation | Hong Wang {Hong Wang Dblpidxffcc}; Fumitada Itakura {Fumitada Itakura Dblpiexchji}
+DISPE: a divers' speech data-base | Alain Marchal {Alain Marchal Dblpfgxhdfb}; Marie-Hélène Casanova {Marie-Hélène Casanova Dblpbfxjeaf}; P. Gavarry {P. Gavarry Dblphcxjdjh}; M. Avon {M. Avon Dblpecxjeae}
+@session Synthesis of Spoken Language |
+Lexical components in rule-based speech systems | Rolf Carlson {Rolf Carlson Dblphfxbafj}; Björn Granström {Björn Granström Dblpbexbafh}; Sheri Hunnicutt {Sheri Hunnicutt Dblphdxhbfg}
+The integration of linguistic levels in a text-to-speech conversion system | Ken Ceder {Ken Ceder Dblpiaxjdji}; Bertil Lyberg {Bertil Lyberg Dblpcbxjdbb}
+The linguistic processing module for Japanese text-to-speech system | Tohru Shimizu {Tohru Shimizu Dblpaixbccd}; Norio Higuchi {Norio Higuchi Dblpbgxgebd}; Hisashi Kawai {Hisashi Kawai Dblpdcxedeb}; Seiichi Yamamoto {Seiichi Yamamoto Dblphjxcbaf}
+A neural network approach to multi-language text-to-speech system | Yukiko Yamaguchi {Yukiko Yamaguchi Dblpajxddid}; Tatsuro Matsumoto {Tatsuro Matsumoto Dblpgfxjdei}
+Proposal and evaluation of a new type of terminal analog speech synthesizer | Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Yasuharu Asano {Yasuharu Asano Dblpaixjdgg}
+The interrelationship of intelligibility and naturalness in text-to-speech | Bathsheba J. Malsheen {Bathsheba J. Malsheen Dblpfexjeae}; Mariscela Amador-Hernandez {Mariscela Amador-Hernandez Dblpadxjcee}
+Segment selection and pitch modification for high quality speech synthesis using waveform segments | Tomohisa Hirokawa {Tomohisa Hirokawa Dblpejxhbfd}; Kazuo Hakoda {Kazuo Hakoda Dblpahxhbfg}
+On the unit search criteria and algorithms for speech synthesis using non-uniform units | Kazuya Takeda {Kazuya Takeda Dblpdixdeid}; Katsuo Abe {Katsuo Abe Dblpgixjeae}; Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}
+Speech synthesis using superposition of sinusoidal waves generated by synchronized oscillators | Katsuhiko Shirai {Katsuhiko Shirai Dblpdjxiii}; Y. Sato {Y. Sato Dblphcxgfbc}; Kazuo Hashimoto {Kazuo Hashimoto Dblpfgxbeab}
+Time-frequency spectral analysis of speech | David Rainton {David Rainton Dblpgjxjead}; Steve J. Young {Steve J. Young Dblpbbxjdbb}
+Inductive learning of grapheme-to-phoneme rules | Bert Van Coile {Bert Van Coile Dblpcixhbff}
+A support environment based on rule interpreter for synthesis by rule | Yoichi Yamashita {Yoichi Yamashita Dblpefxccfj}; Hiroyuki Fujiwara {Hiroyuki Fujiwara Dblpggxgchi}; Yasuo Nomura {Yasuo Nomura Dblpfexhgi}; Nobuyoshi Kaiki {Nobuyoshi Kaiki Dblpbbxjdjh}; Riichiro Mizoguchi {Riichiro Mizoguchi Dblpbgxgef}
+Speech synthesis using demisyllables for Korean: a preliminary system | Jung-Chul Lee {Jung-Chul Lee Dblpiaxjddh}; Yong-Ju Lee {Yong-Ju Lee Dblpcabxjcgg}; Hee-il Han {Hee-il Han Dblpfdxjeae}; Eung-Bae Kim {Eung-Bae Kim Dblpdgxchhi}; Chang-Joo Kim {Chang-Joo Kim Dblpgjxcgcf}; Kyung-Tae Kim {Kyung-Tae Kim Dblpbixgabc}
+The rules in a Korean text-to-speech system | Seung-Kwon Ahn {Seung-Kwon Ahn Dblpgdxjdgg}; Koeng-Mo Sung {Koeng-Mo Sung Dblpbbxgih}
+Mandarin speech synthesis by the unit of coarticulatory demi-syllable | Chi-Shi Liu {Chi-Shi Liu Dblpjcxfdba}; Wern-Jun Wang {Wern-Jun Wang Dblpbhxhbfb}; Shiow-Min Yu {Shiow-Min Yu Dblpghxjeae}; Hsiao-Chuan Wang {Hsiao-Chuan Wang Dblpgbxcfdf}
+A study on various prosody styles in Japanese speech synthesizable with the text-to-speech system | Ryunen Teranishi {Ryunen Teranishi Dblpcfxjeae}
+Japanese text-to-speech conversion system | Hiroki Kamanaka {Hiroki Kamanaka Dblpebxjeae}; Takashi Yazu {Takashi Yazu Dblpgexjeae}; Keiichi Chihara {Keiichi Chihara Dblpdixjeae}; Makoto Morito {Makoto Morito Dblpbdxjeaf}
+Neural network based concatenation method of synthesis units for synthesis by rule | Yasushi Ishikawa {Yasushi Ishikawa Dblpbixjcdg}; Kunio Nakajima {Kunio Nakajima Dblpddxgadc}
+Improvement of the synthetic speech quality of the formant-type speech synthesizer and its subjective evaluation | Norio Higuchi {Norio Higuchi Dblpbgxgebd}; Hisashi Kawai {Hisashi Kawai Dblpdcxedeb}; Tohru Shimizu {Tohru Shimizu Dblpaixbccd}; Seiichi Yamamoto {Seiichi Yamamoto Dblphjxcbaf}
+A parametric model of speech signals: application to high quality speech synthesis by spectral and prosodic modifications | Thierry Galas {Thierry Galas Dblpibxcabe}; Xavier Rodet {Xavier Rodet Dblpbdxgjad}
+The improved source model for high-quality synthetic speech sound | Tomoki Hamagami {Tomoki Hamagami Dblpjhxebhe}; Shinichiro Hashimoto {Shinichiro Hashimoto Dblpghxjead}
+A new Japanese text-to-speech synthesizer based on COC synthesis method | Kazuo Hakoda {Kazuo Hakoda Dblpahxhbfg}; Shin'ya Nakajima {Shin'ya Nakajima Dblpggxgbdj}; Tomohisa Hirokawa {Tomohisa Hirokawa Dblpejxhbfd}; Hideyuki Mizuno {Hideyuki Mizuno Dblpdbxhbgh}
+A parallel multialgorithmic approach for an accurate and fast English text to speech transcriber | G. M. Asher {G. M. Asher Dblpcfxjeaf}; K. Mervyn Curtis {K. Mervyn Curtis Dblpcjxdfcc}; J. R. Andrews {J. R. Andrews Dblpicxjdji}; J. Burniston {J. Burniston Dblpagxjeae}
+A highly programmable formant speech synthesiser utilising parallel processors | K. Mervyn Curtis {K. Mervyn Curtis Dblpcjxdfcc}; G. M. Asher {G. M. Asher Dblpcfxjeaf}; S. E. Pack {S. E. Pack Dblpdaxbfcg}; J. R. Andrews {J. R. Andrews Dblpicxjdji}
+Enhancement of human-computer interaction through the synthesis of nonverbal expressions | Kris Maeda {Kris Maeda Dblpfdxjeaf}; Yasuki Yamashita {Yasuki Yamashita Dblpjixjcje}; Yoichi Takebayashi {Yoichi Takebayashi Dblpffxbcdd}
+Duration, pitch and diphones in the CSTR TTS system | W. Nick Campbell {Nick Campbell Dblpecxih}; Stephen D. Isard {Stephen D. Isard Dblphbxbbdh}; Alex I. C. Monaghan {Alex I. C. Monaghan Dblpeaxhbgb}; Jo Verhoeven {Jo Verhoeven Dblpbigxciaj}
+A Chinese fundamental frequency synthesizer based on a statistical model | Sin-Horng Chen {Sin-Horng Chen Dblpaaxdbah}; Su-Min Lee {Su-Min Lee Dblpibxjead}; Saga Chang {Saga Chang Dblpbjxjddd}
+A contribution to the synthesis of Italian intonation | Cinzia Avesani {Cinzia Avesani Dblpidxjceb}
+Pause rule for Japanese text-to-speech conversion using pause insertion probability | Kazuhiko Iwata {Kazuhiko Iwata Dblpehxjdfd}; Yukio Mitome {Yukio Mitome Dblphexjdfc}; Takao Watanabe {Takao Watanabe Dblpaexcabb}
+Analysis and modeling of tonal features in polysyllabic words and sentences of the standard Chinese | Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Pierre A. Hallé {Pierre A. Hallé Dblphfxjcdg}; Haitao Lei {Haitao Lei Dblpagxjdji}
+Voice response unit embedded in factory automation systems | Akira Yamamura {Akira Yamamura Dblphjxjeaf}; Hiroharu Kunizawa {Hiroharu Kunizawa Dblpcjxjeae}; Noboru Ueji {Noboru Ueji Dblpgdxjead}; Hiroshi Itoyama {Hiroshi Itoyama Dblpccxjeaf}; Osamu Kakusho {Osamu Kakusho Dblphixbffa}
+Tetos - a text-to-speech system for German | Klaus Wothke {Klaus Wothke Dblphixdeca}
+A written text processing expert system for text to phoneme conversion | Michel Divay {Michel Divay Dblpfjxjeaf}
+Trial production of a module for speech synthesis by rule | Mikio Yamaguchi {Mikio Yamaguchi Dblpcgxjdfb}
+@session Phoneme Recognition |
+Speaker adaptable phoneme recognition selecting reliable acoustic features based on mutual information | Katsuhiko Shirai {Katsuhiko Shirai Dblpdjxiii}; Naoki Hosaka {Naoki Hosaka Dblpdaxjeaf}; Eiichiro Kitagawa {Eiichiro Kitagawa Dblpcgjxfdab}; T. Endo {T. Endo Dblpfaxdedj}
+Experiments in the use of an automatic learning system for acoustic-phonetic decoding | Claude Montacié {Claude Montacié Dblpidxjcdb}; Marie-José Caraty {Marie-José Caraty Dblpdgxjcdb}; Xavier Rodet {Xavier Rodet Dblpbdxgjad}
+Estimation of unknown context using a phoneme environment clustering algorithm | Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}; Shigeru Honrna {Shigeru Honrna Dblphfxjead}
+Phonetic triplets in knowledge based approach of acoustic-phonetic decoding | Yves Laprie {Yves Laprie Dblpgcxchjc}; Jean Paul Haton {Jean Paul Haton Dblphcxgehi}; Jean-Marie Pierrel {Jean-Marie Pierrel Dblpeaxeaee}
+Optimisation of English phoneme recognition based on HMM | Yasuo Ariki {Yasuo Ariki Dblpffxbfed}; Andrew M. Sutherland {Andrew M. Sutherland Dblpcbxhbgh}; Mervyn A. Jack {Mervyn A. Jack Dblpgjxdah}
+A new discriminative training algorithm for hidden Markov models | Horacio Franco {Horacio Franco Dblpjfxgcec}; António Joaquim Serralheiro {António Joaquim Serralheiro Dblpdbxjaf}
+Speaker adaptation of continuous parameter HMM | Yoshimitsu Hirata {Yoshimitsu Hirata Dblpgdxjeac}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+Auditory spectrograms in HMM phoneme recognition | Tatsuya Hirahara {Tatsuya Hirahara Dblpcexebah}; Hitoshi Iwamida {Hitoshi Iwamida Dblpjhxjeaf}
+@session Recent Progress in Speech Perception Research |
+Effects of several pausing strategies on the recognizability of words in synthetic speech | Sieb G. Nooteboom {Sieb G. Nooteboom Dblpeexdda}; P. Scharpff {P. Scharpff Dblpaaxjeag}; Vincent J. van Heuven {Vincent J. van Heuven Dblpfgxcffh}
+The role of temporal structure of speech in word perception and spoken language understanding | Yoshinori Kitahara {Yoshinori Kitahara Dblpiexjdbg}; Yoh'ichi Tohkura {Yoh'ichi Tohkura Dblpaixghjh}
+The effects of syntactic and discourse variables on the segmental intelligibility of speech | Judith C. Goodman {Judith C. Goodman Dblpbjxjdjh}; Howard C. Nusbaum {Howard C. Nusbaum Dblphbxfaee}; Lisa Lee {Lisa Lee Dblpjhxjead}; Kevin Broihier {Kevin Broihier Dblpdcxjeae}
+Lexical and coarticulatory effects on phoneme monitoring before and after a word identification point in spoken Japanese words | Shigeaki Amano {Shigeaki Amano Dblphexdgii}
+Lexical memory in visual and auditory modalities: the case for a common mental lexicon | David B. Pisoni {David B. Pisoni Dblpddxhig}; Ellen E. Garber {Ellen E. Garber Dblpcaxjeae}
+Hypercorrection in speech perception | John J. Ohala {John J. Ohala Dblpgexhbgc}; Elizabeth Shriberg {Elizabeth Shriberg Dblpfdxcgii}
+The role of learning and attention in speech perception | Howard C. Nusbaum {Howard C. Nusbaum Dblphbxfaee}
+The joint influence of stimulus information and context in speech perception | Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}; Michael M. Cohen {Michael M. Cohen Dblpabxjcb}
+Influence of context and knowledge on the perception of continuous speech | Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Sumio Ohno {Sumio Ohno Dblpdaxbdac}; Nobuaki Minematsu {Nobuaki Minematsu Dblpddxcbcb}
+@session Speech Production, Prosody and Analysis |
+MRI (magnetic resonance imaging) film of articulatory movements | Arne Kjell Foldvik {Arne Kjell Foldvik Dblpaixjced}; O. Husby {O. Husby Dblpeixjeaf}; Jorn Kvaerness {Jorn Kvaerness Dblpddxjdgh}; I. C. Nordli {I. C. Nordli Dblpbgxjeae}; Peter A. Rinck {Peter A. Rinck Dblpfjxcihg}
+Modeling of 3-dimensional vocal tract shapes obtained by magnetic resonance imaging for speech synthesis | Masafumi Matsumura {Masafumi Matsumura Dblpccxjcjg}; Atsushi Sugiura {Atsushi Sugiura Dblpbbxfbbc}
+Ultrasonic measurement of tongue motion | Tokihiko Kaburagi {Tokihiko Kaburagi Dblpcbxjcdh}; Masaaki Honda {Masaaki Honda Dblpjixfigj}
+Measurement of sound wave characteristics in the vocal tract | Kunitoshi Motoki {Kunitoshi Motoki Dblpdjxjcdb}; Nobuhiro Miki {Nobuhiro Miki Dblpeaxggbj}; Nobuo Nagai {Nobuo Nagai Dblpdixbhfa}
+Speech production model involving subglottal structure and oral-nasal coupling through closed velum | Hisayoshi Suzuki {Hisayoshi Suzuki Dblphaxjdaj}; Takayoshi Nakai {Takayoshi Nakai Dblpaixjdba}; Jianwu Dang {Jianwu Dang Dblpahxgbhe}; Chengxiang Lu {Chengxiang Lu Dblpihxjdjh}
+Articulatory characteristics of lip shape during the production of Japanese | Yorinobu Sonoda {Yorinobu Sonoda Dblphcxjcjf}; Keisuke Mori {Keisuke Mori Dblpdhxgcig}; Tetsuaki Kuriyama {Tetsuaki Kuriyama Dblpcexjeaf}
+Sequential control model of speech articulation in producing word utterance | Naoki Kusakawa {Naoki Kusakawa Dblpabxjeae}; Kiyoshi Honda {Kiyoshi Honda Dblphcxcdac}; Yuki Kakita {Yuki Kakita Dblpggxjdfd}
+Sternohyoid muscle activity and pitch control at the onset of utterances | Zyun'ici B. Simada {Zyun'ici B. Simada Dblpbhxjeaf}; Satoshi Horiguchi {Satoshi Horiguchi Dblpefxjeaf}; Seiji Niimi {Seiji Niimi Dblpffxjdcj}; Hajime Hirose {Hajime Hirose Dblpjbxhbgg}
+Prosodic features marking the major syntactic boundary of Japanese: a study on syntactically ambiguous sentences of the kinki dialect | Junichi Azuma {Junichi Azuma Dblpggxeeej}; Yoshimasa Tsukuma {Yoshimasa Tsukuma Dblpagxjdjj}
+Automatic segmentation and alignment of continuous speech based on temporal decomposition model | Hai-Dong Wang {Hai-Dong Wang Dblpddxjdgi}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Denis Tuffelli {Denis Tuffelli Dblphbxjeaf}
+Voiced/unvoiced/silence classification of spoken Korean | Hee-Il Hahn {Hee-Il Hahn Dblpfbxjeaf}; Minsoo Hahn {Minsoo Hahn Dblpjhxbdbh}
+Vocal pauses in teaching: statistical analysis and applications | E. Angderi {E. Angderi Dblpcjxjeaf}; M. Barsotti {M. Barsotti Dblpdjxjeae}; L. Mazzei {L. Mazzei Dblphixjead}; L. Vttrano {L. Vttrano Dblpjgxjeae}; R. Volpentesta {R. Volpentesta Dblpbcxjeae}
+A pitch detector based on event detection using the dyadic wavelet tranform | Shubha Kadambe {Shubha Kadambe Dblpeaxgaha}; Gloria Faye Boudreaux-Bartels {Gloria Faye Boudreaux-Bartels Dblpcixejdd}
+Proposal and evaluation of a new scheme for reliable pitch extraction of speech | Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Shigenobu Seto {Shigenobu Seto Dblpicxeffi}
+Spectral interpolation using distortion geodesic lines | Masahide Sugiyama {Masahide Sugiyama Dblpibxcdja}
+Adaptive speech processing using an accelerated stochastic approximation method | Hirofumi Yogo {Hirofumi Yogo Dblpcexjdjj}; Naoki Inagaki {Naoki Inagaki Dblpgcxhaif}
+@session The Role of Prosody in Production and Perception of Spoken Language |
+Manifestation of linguistic and para-linguistic information in the voice fundamental frequency contours of spoken Japanese | Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Noboru Takahashi {Noboru Takahashi Dblpifxedci}
+Analysis and synthesis of dialogue prosody | Gösta Bruce {Gösta Bruce Dblpfixhbge}; Paul Touati {Paul Touati Dblpfcxhbgd}
+Analysis of prosodic features of prominence in spoken Japanese sentences | Shoichi Takeda {Shoichi Takeda Dblpeexfbf}; Akira Ichikawa {Akira Ichikawa Dblpdcxfcfi}
+Acoustic, perceptual, and linguistic analyses of intonation contours in human/machine dialogues | Nancy A. Daly {Nancy A. Daly Dblpdixjdji}; Victor W. Zue {Victor W. Zue Dblpjaxgci}
+The role of the mora in speech production of Japanese | Haruo Kubozono {Haruo Kubozono Dblpibxjdbb}
+Prosodic features determining the comprehension of syntactically ambiguous sentences in Mandarin Chinese | Yoshimasa Tsukuma {Yoshimasa Tsukuma Dblpagxjdjj}; Junichi Azuma {Junichi Azuma Dblpggxeeej}
+Prosodic transfer in spoken language interpretation | Dieter Huber {Dieter Huber Dblpbfxhbha}
+On the role of pauses in production and perception of discourse | Miyoko Sugito {Miyoko Sugito Dblpjjxjchi}
+Production and perception of the accent in the consecutively devoiced syllables in tokyo Japanese | Kikuo Maekawa {Kikuo Maekawa Dblpejxhjgb}
+@session Word Recognition |
+Line spectrum pair frequency - based distance measures for speech recognition | Fikret S. Gürgen {Fikret S. Gürgen Dblpgxfikretsgurgen}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}; Sadaoki Furui {Sadaoki Furui Dblphjxeag}
+Speaker independent isolated word recognition using local and global structural features | Hiroshi Shimodaira {Hiroshi Shimodaira Dblphcxgccf}; Yoshio Horiuchi {Yoshio Horiuchi Dblpcixjeaf}; Masayuki Kimura {Masayuki Kimura Dblpfhxfcje}
+Speaker independent recognition of isolated Spanish digits | Jorge A. Gurlekian {Jorge A. Gurlekian Dblpdaxgiei}; Horacio Franco {Horacio Franco Dblpjfxgcec}; Miguel Santagada {Miguel Santagada Dblpjdxjeaf}
+Speaker independent word recognition system based on the structured transition network of phonetic segments | Nobuo Sugi {Nobuo Sugi Dblphgxjeae}; Jun'ichi Iwasaki {Jun'ichi Iwasaki Dblpbexjdfd}; Hiroshi Matsu'ura {Hiroshi Matsu'ura Dblpfixciac}; Tsuneo Nitta {Tsuneo Nitta Dblpbexghfg}; Akira Fukumine {Akira Fukumine Dblpgfxjeaf}; Akira Nakayama {Akira Nakayama Dblpcdxffbb}
+Speaker-independent word spotting and a transputer-based implementation | Akihiro Imamura {Akihiro Imamura Dblpccxjdgd}; Yoshitake Suzuki {Yoshitake Suzuki Dblpdexjeae}
+An efficient viterbi scoring architecture for HMM-based isolated word recognition systems | Jin Yul Kim {Jin Yul Kim Dblpacxjeag}; Yun-Seok Cho {Yun-Seok Cho Dblpgaxbjag}; Soon Young Yoon {Soon Young Yoon Dblpiexjeaf}; Hwang Soo Lee {Hwang Soo Lee Dblpfexdidf}; Chong Kwan Un {Chong Kwan Un Dblpdgxfeff}
+Word spotting using context-dependent phoneme-based HMMs | Tatsuo Matsuoka {Tatsuo Matsuoka Dblpdjxhbfb}
+POLYGLOT: multilingual speech recognition and synthesis | V. Vittorelli {V. Vittorelli Dblpcjxhbha}; Gilles Adda {Gilles Adda Dblpbgxgbcf}; Roberto Billi {Roberto Billi Dblpcaxhbff}; Lou Boves {Lou Boves Dblpbxlouboves}; Mervyn A. Jack {Mervyn A. Jack Dblpgjxdah}; Enrico Vivalda {Enrico Vivalda Dblpcbxjeae}
+Isolated word recognition using pitch pattern information | Satoshi Takahashi {Satoshi Takahashi Dblpfbxgeeb}; Shoichi Matsunaga {Shoichi Matsunaga Dblphdxbabc}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+@session Perception of Spoken Language |
+Distribution of perceptual cues for Japanese intervocalic stop consonants | Makio Kashino {Makio Kashino Dblpcexebgg}
+Frication noise and formant-onset frequency as independent cues for the perception of /f/, /s/ and /// in vowel-fricative-vowel stimuli | Winfried Datscheweit {Winfried Datscheweit Dblphexjeaf}
+Effects of different standards on the within-category discrimination of synthesized /ABA/ sequences: comparison between Japanese and Spanish | Minoru Tsuzaki {Minoru Tsuzaki Dblpcaxdiee}; Jorge A. Gurlekian {Jorge A. Gurlekian Dblpdaxgiei}
+Contextual effect models and psycho acoustic evidence for the models | Masato Akagi {Masato Akagi Dblpbixccga}
+Vowel-contingent anchoring effects on the perception of stop consonants | Sumi Shigeno {Sumi Shigeno Dblpdexjdcj}
+Process and connectionist models of speech perception | Dominic W. Massaro {Dominic W. Massaro Dblpbjxe}
+Vowels as phoneme detection targets | Anne Cutler {Anne Cutler Dblpgjxbehi}; Dennis Norris {Dennis Norris Dblpccxehcg}; Brit van Ooyen {Brit van Ooyen Dblpjixhbgb}
+Perception of rhythm: a comparison between americans and Japanese | Noriko Uosaki {Noriko Uosaki Dblphaxeahf}; Morio Kohno {Morio Kohno Dblpcexjdfe}
+Perceptual frequency normalization of frequency compressed or expanded voiceless consonants | Sotaro Sekimoto {Sotaro Sekimoto Dblpehxjdff}
+@session Perception, Impairments/Aids, Phonetics in Language Teaching and Speech Coding |
+Effects of temporal factors on the speech perception of the hearing impaired | Akiko Hayashi {Akiko Hayashi Dblpffxjddg}; Satoshi Imaizumi {Satoshi Imaizumi Dblpebxcibh}; Takehiko Harada {Takehiko Harada Dblpefxjdjh}; Hideaki Seki {Hideaki Seki Dblpgaxjdff}; Hiroshi Hosoi {Hiroshi Hosoi Dblpdjxjdfb}
+Analysis of temporal coordination between articulatory movements and pitch control in the realization of Japanese word accent by a patient with apraxia of speech | Shinobu Masaki {Shinobu Masaki Dblpgexefae}; Itaru F. Tatsumi {Itaru F. Tatsumi Dblpagxjdbd}; Sumiko Sasanuma {Sumiko Sasanuma Dblphdxjead}
+Multiband dynamic range compression sound processing for hearing impaired patients: effect on intelligibility of speech in background noise | Brian C. J. Moore {Brian C. J. Moore Dblpedxdccb}; Jeannette Seloover Johnson {Jeannette Seloover Johnson Dblpeexjeae}; Vincent Pluvinage {Vincent Pluvinage Dblphjxjeae}; Teresa M. Clark {Teresa M. Clark Dblpffxjeaf}
+New graphical expression of the high-speed palatographic data in study of the articulatory behaviors of the tongue | Takao Mizutani {Takao Mizutani Dblpabxjdff}; Kiyoshi Hashimoto {Kiyoshi Hashimoto Dblpfgxjcjf}; Masahiko Wakumoto {Masahiko Wakumoto Dblpbfxjdda}; Ken-ich Michi {Ken-ich Michi Dblpgjxjeae}; Hareo Hamada {Hareo Hamada Dblpefxjeae}; Tanetoshi Miura {Tanetoshi Miura Dblpjgxjead}
+Aging in the rate and regularity of maximum syllable repetition under bite-block | Makoto Kariyasu {Makoto Kariyasu Dblpijxjeae}; Kukiko Maruyama {Kukiko Maruyama Dblpihxjead}
+Vowel quantity contrast in Korean: production and perception | Minje Zhi {Minje Zhi Dblpdbxjeae}; Yong-Ju Lee {Yong-Ju Lee Dblpcabxjcgg}
+Phonetic correlates of stress in mongolian | Jan-Olof Svantesson {Jan-Olof Svantesson Dblphhxjccj}
+Syllable final stops LN east asian languages: southern Chinese, Thai and Korean | Ray Iwata {Ray Iwata Dblpjaxjeaf}; Hajime Hirose {Hajime Hirose Dblpjbxhbgg}; Seiji Niimi {Seiji Niimi Dblpffxjdcj}; Masayuki Sawashima {Masayuki Sawashima Dblpjdxjeae}; Satoshi Horiguchi {Satoshi Horiguchi Dblpefxjeaf}
+An electromyographic study on laryngeal adjustment for production of the light tone in Mandarin Chinese | Seiji Niimi {Seiji Niimi Dblpffxjdcj}; Qun Yan {Qun Yan Dblpjfxjeaf}; Satoshi Horiguchi {Satoshi Horiguchi Dblpefxjeaf}; Hajime Hirose {Hajime Hirose Dblpjbxhbgg}
+A comparison of the articulation of the Chinese /i, l, l/ by Chinese and Japanese speakers | Jingxu Cui {Jingxu Cui Dblpahxjeae}; Shuichi Itahashi {Shuichi Itahashi Dblphdxfaje}
+The durations of Japanese long vowels and geminated consonants uttered by indonesian | Hirotake Nakashima {Hirotake Nakashima Dblphcxjead}; Masao Yamaguchi {Masao Yamaguchi Dblpbbxjeaf}
+On phrasing of Japanese language learners | Izumi Saita {Izumi Saita Dblpdcxjeaf}
+Constrained-stochastic excitation coding of speech at 4.8 kb/s | Yair Shoham {Yair Shoham Dblphcxgbcg}
+Adaptive transform coding with an adaptive block size using a modified DCT | Fumie Hazu {Fumie Hazu Dblpfaxcffb}; Akihiko Sugiyama {Akihiko Sugiyama Dblpbhxcaea}; Masahiro Iwadare {Masahiro Iwadare Dblpfgxbjbd}; Takao Nishitani {Takao Nishitani Dblphgxdjie}
+Medium-delay 8 kbit/s speech coder based on conditional pitch prediction | Takehiro Moriya {Takehiro Moriya Dblpdexdbhg}
+A low rate VQ speech coding algorithm with variable transmission frame length | Sung Ro Lee {Sung Ro Lee Dblpffxggh}; Hwang Soo Lee {Hwang Soo Lee Dblpfexdidf}; Chong Kwan Un {Chong Kwan Un Dblpdgxfeff}
+@session Neural Networks for Speech Processing I, II |
+Speech recognition using demi-syllable neural prediction model | Ken-ichi Iso {Ken-ichi Iso Dblphaxgahc}; Takao Watanabe {Takao Watanabe Dblpaexcabb}
+Phonetic features extraction using time-delay neural networks | Frédéric Bimbot {Frédéric Bimbot Dblpjbxcefa}; Gérard Chollet {Gérard Chollet Dblpabxdjff}; Jean-Pierre Tubach {Jean-Pierre Tubach Dblpjfxeaig}
+Vowel recognition by phoneme filter neural networks | Masami Nakamura {Masami Nakamura Dblphdxcfgi}; Shinichi Tamura {Shinichi Tamura Dblpbaxbgjc}
+A comparison of two methods to transcribe speech into phonemes: a rule-based method vs. back-propagation | Kari Torkkola {Kari Torkkola Dblpfhxedij}; Mikko Kokkonen {Mikko Kokkonen Dblpffxhbha}
+Phoneme recognition by pairwise discriminant TDNNs | Jun-ichi Takami {Jun-ichi Takami Dblphgxbeab}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Speaker independent speech recognition based on neural networks of each category with embedded eigenvectors | Yasuyuki Masai {Yasuyuki Masai Dblpfcxhacd}; Hiroshi Matsu'ura {Hiroshi Matsu'ura Dblpfixciac}; Tsuneo Nitta {Tsuneo Nitta Dblpbexghfg}
+Speech recognition using sub-phoneme recognition neural network | Kiyoaki Aikawa {Kiyoaki Aikawa Dblpgbxdcfg}; Alexander H. Waibel {Alex Waibel Dblpaixcefg}
+Speech recognition based on the integration of FSVQ and neural network | Li-Qun Xu {Li-Qun Xu Dblpfdxfed}; Tie-Cheng Yu {Tie-Cheng Yu Dblpjixjead}; G. D. Tattersall {Graham Tattersall Dblpjcxedff}
+Fast text-to-speech learning | Samir I. Sayegh {Samir I. Sayegh Dblphfxjeae}
+Continuous speech recognition on the resource management database using connectionist probability estimation | Nelson Morgan {Nelson Morgan Dblpjfxffbe}; Chuck Wooters {Chuck Wooters Dblpdexjgi}; Hervé Bourlard {Hervé Bourlard Dblpbcxghaf}; Michael Cohen {Michael Cohen Dblpefxegef}
+Neural predictive hidden Markov model | Eiichi Tsuboka {Eiichi Tsuboka Dblpigxedic}; Yoshihiro Takada {Yoshihiro Takada Dblpfgxgfdj}; Hisashi Wakita {Hisashi Wakita Dblpiaxhdei}
+On the robustness of HMM and ANN speech recognition algorithms | Yasuhiro Minami {Yasuhiro Minami Dblpifxegei}; Toshiyuki Hanazawa {Toshiyuki Hanazawa Dblpahxdhjc}; Hitoshi Iwamida {Hitoshi Iwamida Dblpjhxjeaf}; Erik McDermott {Erik McDermott Dblpfgxdifb}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}; Shigeru Katagiri {Shigeru Katagiri Dblpibxccfb}; Masaona Kagawa {Masaona Kagawa Dblpgcxjeaf}
+The TDNN-LR large-vocabulary and continuous speech recognition system | Hidefumi Sawai {Hidefumi Sawai Dblpfjxcgij}
+Rule-driven neural networks for acoustic-phonetic decoding | Rémy Bulot {Rémy Bulot Dblpfhxfcgj}; Henri Meloni {Henri Meloni Dblpbixbchd}; Pascal Nocera {Pascal Nocera Dblpbcxbhhi}
+Knowledge-based segmentation and feature maps for speech recognition | Franck Poirier {Franck Poirier Dblpigxcieb}
+Speaker-independent English alphabet recognition: experiments with the e-set | Mark A. Fanty {Mark A. Fanty Dblphexbafb}; Ronald A. Cole {Ronald A. Cole Dblpafxjcig}
+Neural network based segmentation of continuous speech | Pinaki Poddar {Pinaki Poddar Dblpfaxjeaf}; P. V. S. Rao {P. V. S. Rao Dblpagxgggi}
+A normalization of coarticulation of connected vowels using neural network | Tomio Takara {Tomio Takara Dblpcdxgfhf}; Motonori Tamaki {Motonori Tamaki Dblpcbxcea}
+Lip-reading of Japanese vowels using neural networks | Tomio Watanabe {Tomio Watanabe Dblpihxgjai}; Masaki Kohda {Masaki Kohda Dblpjbxfahj}
+Application of the compositional representation to lexical access using neural networks | H. Lucke {H. Lucke Dblpgbxjead}; Frank Fallside {Frank Fallside Dblpegxcddd}
+A voice input-output system using isolated words | Abdul Mobin {Abdul Mobin Dblpcaxjeaf}; Shyam S. Agrawal {Shyam S. Agrawal Dblpgcxjchh}; Anil Kumar {Anil Kumar Dblpiixgeeh}; K. D. Pavate {K. D. Pavate Dblpiexjeae}
+A psycholinguistic model of first and second language learning | Tatiana Slama-Cazacu {Tatiana Slama-Cazacu Dblpebxgcde}
+@session Continuous Speech Recognition |
+Experiments with a speaker-independent continuous speech recognition system on the timit database | Yunxin Zhao {Yunxin Zhao Dblpjixbfcb}; Hisashi Wakita {Hisashi Wakita Dblpiaxhdei}
+Continuous speech recognition with vowel-context-independent hidden-Markov-models for demisyllables | Walter Weigel {Walter Weigel Dblphhxdbdd}
+Description of acoustic variations by tree-based phone modeling | Satoru Hayamizu {Satoru Hayamizu Dblpcexge}; Kai-Fu Lee {Kai-Fu Lee Dblpiexfacg}; Hsiao-Wuen Hon {Hsiao-Wuen Hon Dblpfaxefci}
+A tree-trellis based fast search for finding the n best sentence hypotheses in continuous speech recognition | Frank K. Soong {Frank K. Soong Dblpiexgeja}; Eng-Fong Huang {Eng-Fong Huang Dblpehxcdfc}
+Modeling vocabularies for a connected speech recognizer | Fabio Gabrieli {Fabio Gabrieli Dblpabxjdjj}; A. Dimundo {A. Dimundo Dblpbexjeaf}; Antonello Rizzi {Antonello Rizzi Dblpfixeggd}; G. Colangelit {G. Colangelit Dblpicxjeae}; A. Stagni {A. Stagni Dblpejxjeaf}
+Japanese phonetic typewriter using HMM phone units and syllable trigrams | Takeshi Kawabata {Takeshi Kawabata Dblpjjxfefg}; Toshiyuki Hanazawa {Toshiyuki Hanazawa Dblpahxdhjc}; Katsunobu Itou {Katunobu Itou Dblpdfxeiif}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}
+A large vocabulary continuous speech recognition system with high prediction capability | Minoru Shigenaga {Minoru Shigenaga Dblpicxbfhc}; Yoshihiro Sekiguchi {Yoshihiro Sekiguchi Dblpgdxbbeb}; Toshihiko Hanagata {Toshihiko Hanagata Dblpibxjeaf}; Takehiro Yamaguchi {Takehiro Yamaguchi Dblpgfxjead}; Ryouta Masuda {Ryouta Masuda Dblpggxjead}
+Evaluation of a speech understanding system - suskit-2 | Yutaka Kobayashi {Yutaka Kobayashi Dblpdgxfcei}; Yasuhisa Niimi {Yasuhisa Niimi Dblpabxdibb}
+Spoken language system integration and development | Patti Price {Patti Price Dblpfdxcece}; Victor Abrash {Victor Abrash Dblpjbxcgej}; Douglas E. Appelt {Douglas E. Appelt Dblphbxdghc}; John Bear {John Bear Dblphdxbccj}; Jared Bernstein {Jared Bernstein Dblpdexdibb}; Bridget Bly {Bridget Bly Dblpgexjead}; John Butzberger {John Butzberger Dblpdjxeebc}; Michael Cohen {Michael Cohen Dblpefxegef}; Eric Jackson {Eric Jackson Dblpbfxedii}; Robert C. Moore {Robert C. Moore Dblpdbxjhj}; Douglas B. Moran {Douglas B. Moran Dblpfdxbifc}; Hy Murveit {Hy Murveit Dblpidxgebg}; Mitchel Weintraub {Mitchel Weintraub Dblpbjxggbc}
+@session Modeling of First and Second Language Acquisition |
+Relationship between speech perception and production in language acquisition | Paula Menyuk {Paula Menyuk Dblphbxjdfe}
+Relations between thought and language in infancy | Andrew N. Meltzoff {Andrew N. Meltzoff Dblphexhbie}; Alison Gopnik {Alison Gopnik Dblpejxcaii}
+The role of rhythm in the first and second language aquisition | Movto Kohno {Movto Kohno Dblpifxjeaf}
+Towards a new theory of the development of speech perception | Patricia K. Kuhl {Patricia K. Kuhl Dblpjfxhcch}
+Audition and speech perception in the chimpanzee | Shozo Kojima {Shozo Kojima Dblpddxjeae}
+Prosodic and phonetic patterning of disyllables produced by Japanese versus French infants | Pierre A. Hallé {Pierre A. Hallé Dblphfxjcdg}; Benedicte de Boysson-Bardies {Benedicte de Boysson-Bardies Dblpbcxjddh}
+Perception and production of syllable-initial English /r/ and /l/ by native speakers of Japanese | Reiko Akahane-Yamada {Reiko Akahane-Yamada Dblpbbxicff}; Yoh'ichi Tohkura {Yoh'ichi Tohkura Dblpaixghjh}
+The perception of inter-stress-intervals in Japanese speakers of English | Michiko Mochizuki-Sudo {Michiko Mochizuki-Sudo Dblpcgxjdff}; Shigeru Kiritani {Shigeru Kiritani Dblpcjxhbgg}
+@session Application of Speech Recognition / Synthesis Technologies |
+Integration of speech recognition, text-to-speech synthesis, and talker verification into a hands-free audio/image teleconferencing system (humanet) | David A. Berkley {David A. Berkley Dblpcfixhhgg}; James L. Flanagan {James L. Flanagan Dblpcexfagd}
+Bellcore efforts in applying speech technology to telephone network services | G. Velius {G. Velius Dblpdgxjeae}; Candace A. Kamm {Candace A. Kamm Dblpghxgbai}; Mary Jo Altom {Mary Jo Altom Dblpacxhbhb}; T. C. Feustel {T. C. Feustel Dblpacxjeaf}; Marian J. Macchi {Marian J. Macchi Dblpcaxhbhb}; Murray F. Spiegel {Murray F. Spiegel Dblpcfxhbff}
+Extension number guidance system | Fumihiro Yato {Fumihiro Yato Dblpafxjdbh}; Kazuki Katagisi {Kazuki Katagisi Dblpggxjeaf}; Norio Higuchi {Norio Higuchi Dblpbgxgebd}
+Japanese text-to-speech equipment: current applications and trends | Hirokazu Sato {Hirokazu Sato Dblpbcxfdee}
+The synthesis of dialectal variation in English and Spanish | Mariscela Amador-Hernandez {Mariscela Amador-Hernandez Dblpadxjcee}; Bathsheba J. Malsheen {Bathsheba J. Malsheen Dblpfexjeae}
+A Japanese text-to-speech system for electronic mail | Hiroyoshi Saito {Hiroyoshi Saito Dblpdhxjeaf}; Motoshi Kurihara {Motoshi Kurihara Dblpadxjeae}; Ken-ichiro Kobayashi {Ken-ichiro Kobayashi Dblpcgxjeae}; Yoshiyuki Hara {Yoshiyuki Hara Dblpefxjdfe}; Naritoshi Saito {Naritoshi Saito Dblphdxjeae}
+Issues concerning voice input applications | Tsuneo Nitta {Tsuneo Nitta Dblpbexghfg}; Nobuo Sugi {Nobuo Sugi Dblphgxjeae}
+A prototype for a speech-to-text transcription system | Toshiaki Tsuboi {Toshiaki Tsuboi Dblphgxecbd}; Noboru Sugamura {Noboru Sugamura Dblpcaxcbai}
+A noise robust speech recognition system | Masahiro Hamada {Masahiro Hamada Dblpjfxbehd}; Yumi Takizawa {Yumi Takizawa Dblpgjxecbf}; Takeshi Norimatsu {Takeshi Norimatsu Dblpafxjdci}
+@session Language Modeling |
+Computation of probabilities for island-driven parsers | A. Corazzat {A. Corazzat Dblpidxjeae}; Renato de Mori {Renato de Mori Dblpigxbcj}; Roberto Gretter {Roberto Gretter Dblpcaxgiia}; Giorgio Satta {Giorgio Satta Dblpgjxggee}
+A unified probabilistic score function for integrating speech and language information in spoken language processing | Keh-Yih Su {Keh-Yih Su Dblpbcxji}; Tung-Hui Chiang {Tung-Hui Chiang Dblpegxfbif}; Yi-Chung Lin {Yi-Chung Lin Dblpejxcacb}
+Continuous speech recognition using two-level LR parsing | Kenji Kita {Kenji Kita Dblpfjxecfe}; Toshiyuki Takezawa {Toshiyuki Takezawa Dblpjexeiig}; Junko Hosaka {Junko Hosaka Dblpchxdbib}; Terumasa Ehara {Terumasa Ehara Dblpaixbggf}; Tsuyoshi Morimoto {Tsuyoshi Morimoto Dblpgcxdjcj}
+Gap-filling LR parsing for noisy spoken input: towards interactive speech recognition | Hiroaki Saito {Hiroaki Saito Dblpsxhiroakisaito}
+Semantic weights derived from syntax-directed understanding in DTW-based spoken language processing | S. Bornerand {S. Bornerand Dblpahxhbgc}; Françoise D. Néel {Françoise D. Néel Dblpcixjeae}; Gérard Sabah {Gérard Sabah Dblpgjxcjgb}
+Massively parallel spoken language processing using a parallel associative processor IXM2 | Hiroaki Kitano {Hiroaki Kitano Dblphbxbgcc}; Tetsuya Higuchi {Tetsuya Higuchi Dblpaexida}; Masaru Tomita {Masaru Tomita Dblptxmasarutomita}
+Integration of speech recognition and language processing in spoken language translation system (SL-TRANS) | Tsuyoshi Morimoto {Tsuyoshi Morimoto Dblpgcxdjcj}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}; Hitoshi Iida {Hitoshi Iida Dblpebxfegf}; Akira Kurematsu {Akira Kurematsu Dblpfixghff}
+Design principle of language model for speech recognition | Toshiya Sakano {Toshiya Sakano Dblpgjxjeaf}; Tsuyoshi Morimoto {Tsuyoshi Morimoto Dblpgcxdjcj}
+Sentence speech recognition using semantic dependency analysis | Shoichi Matsunaga {Shoichi Matsunaga Dblphdxbabc}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+@session Phonetics and Phonology |
+Distinctive, redundant, predictable, neotssary, sufficffint accounting for English /bdg/-/ptk/ | Leigh Lisker {Leigh Lisker Dblpigxjeaf}
+An information theoretic approach to the study of phoneme collocational constraints | Rob Kassel {Rob Kassel Dblpdixjdff}; Victor W. Zue {Victor W. Zue Dblpjaxgci}
+Real-time effects of some intrasyllabic collocational constraints in English | Bruce L. Derwing {Bruce L. Derwing Dblpfhxjdcj}; Terrance M. Nearey {Terrance M. Nearey Dblpdfxjcgb}
+Acoustic-phonetic features in the framework of neural-network multi-lingual label alignment | Paul Dalsgaard {Paul Dalsgaard Dblpacxcged}; William J. Barry {William J. Barry Dblphaxjcec}
+Preliminary study of vowel coarticulation in british English | James Hieronymus {James Hieronymus Dblpahxdiaf}
+Effects of context, stress, and speech style on american vowels | Caroline B. Huang {Caroline B. Huang Dblpgdxjddg}
+Phonetic study and recognition of standard Arabic emphatic consonants | M. Djoudi {M. Djoudi Dblpddxjeaf}; H. Aouizerat {H. Aouizerat Dblpejxjeae}; Jean Paul Haton {Jean Paul Haton Dblphcxgehi}
+Articulatory and acoustic properties of different allophones of /l/ in american English, catalan and Italian | Daniel Recasens {Daniel Recasens Dblpabxccac}; Edda Farnetani {Edda Farnetani Dblphbxhbgc}
+In search of a method to improve the prosodic features of English spoken by Japanese | Hiroshi Suzuki {Hiroshi Suzuki Dblpdfxdhjg}; Ghen Ohyama {Ghen Ohyama Dblpdjxgiie}; Shigeru Kiritani {Shigeru Kiritani Dblpcjxhbgg}
+@session Assessment / Human Factors, Database and Neural Networks |
+A note on loud and lombard speech | Zinny S. Bond {Zinny S. Bond Dblpdhxjcgi}; Thomas J. Moore {Thomas J. Moore Dblpcixhbgg}
+A weighted intelligibility measure for speech assessment | Ute Jekosch {Ute Jekosch Dblpgbxhbfe}
+Improvements in binaural articulation score by simulated localization using head-related transfer functions | Shinji Hayashi {Shinji Hayashi Dblpcfxeedb}
+Evaluating synthesiser performance: is segmental intelligibility enough? | Kim E. A. Silverman {Kim E. A. Silverman Dblpgfxhbfi}; Sara Basson {Sara Basson Dblpiexjddh}; Suzi Levas {Suzi Levas Dblphbxjead}
+Media conversion into language and voice for intelligent communication | Fumio Maehara {Fumio Maehara Dblpdbxddjj}; Masamichi Nakagawa {Masamichi Nakagawa Dblpchxjeaf}; Kunio Nobori {Kunio Nobori Dblpihxcfjj}; Toshiyuki Maeda {Toshiyuki Maeda Dblpcjxdaac}; Tsutomu Mori {Tsutomu Mori Dblpbaxjeae}; Makoto Fujimoto {Makoto Fujimoto Dblpjjxgfeh}
+Segmental intelligibility of synthetic and natural speech in real and nonsense words | Rolf Carlson {Rolf Carlson Dblphfxbafj}; Björn Granström {Björn Granström Dblpbexbafh}; Lennart Nord {Lennart Nord Dblpacxhbgd}
+The HKU-USTC speech corpus | Chorkin Chan {Chorkin Chan Dblpjixehe}; Ren-Hua Wang {Ren-Hua Wang Dblpccxbife}
+Automatic alignment of phonemic labels with continuous speech | Torbjørn Svendsen {Torbjørn Svendsen Dblpbfxhbfh}; Knut Kvale {Knut Kvale Dblpcgxjcdg}
+TELS: a speech time-expansion labelling system | Denis Tuffelli {Denis Tuffelli Dblphbxjeaf}; Hai-Dong Wang {Hai-Dong Wang Dblpddxjdgi}
+A speech labeling system based on knowledge processing | Kazuhiro Arai {Kazuhiro Arai Dblpjixbgea}; Yoichi Yamashita {Yoichi Yamashita Dblpefxccfj}; Tadahiro Kitahashi {Tadahiro Kitahashi Dblphjxdgce}; Riichiro Mizoguchi {Riichiro Mizoguchi Dblpbgxgef}
+Development and experimental use of phonwork a new phonetic workbench | Hans G. Tillmann {Hans G. Tillmann Dblpbaxjdej}; Maximilian Hadersbeck {Maximilian Hadersbeck Dblpbfxjeae}; Hans Georg Piroth {Hans Georg Piroth Dblpdexjdde}; Barbara Eisen {Barbara Eisen Dblpbbxjdgc}
+A speech recognition research environment based on large-scale word and concept dictionaries | Hiroyuki Chimoto {Hiroyuki Chimoto Dblpjjxjead}; Hideaki Shinchi {Hideaki Shinchi Dblpegxhbgh}; Hideki Hashimoto {Hideki Hashimoto Dblpjaxbfij}; Shinya Amano {Shinya Amano Dblphexfdef}
+Are laboratory databases appropriate for training and testing telephone speech recognizers? | Benjamin Chigier {Benjamin Chigier Dblpghxjdjh}; Judith Spitz {Judith Spitz Dblpibxdjbg}
+Standardisation of speech input assessment within the SAM esprit project | Sven W. Danielsen {Sven W. Danielsen Dblpbexjdgg}
+Multilingual speech data base for evaluating quality of digitized speech | Hiroshi Irii {Hiroshi Irii Dblpbixhbgg}; Kenzo Itoh {Kenzo Itoh Dblpeexffgh}; Nobuhiko Kitawaki {Nobuhiko Kitawaki Dblpedxbjjc}
+The optimal gain sequence for fastest learning in connectionist vector quantiser design | Lizhong Wu {Lizhong Wu Dblpadxeiea}; Frank Fallside {Frank Fallside Dblpegxcddd}
+A comparison of preprocessors for the cambridge recurrent error propagation network speech recognition system | Tony Robinson {Tony Robinson Dblphdxdgdc}; John Holdsworth {John Holdsworth Dblpjhxjeae}; Roy D. Patterson {Roy D. Patterson Dblpjgxdeje}; Frank Fallside {Frank Fallside Dblpegxcddd}
+A recurrent neural network for word identification from phoneme sequences | Robert B. Allen {Robert B. Allen Dblpaxrobertballen}; Candace A. Kamm {Candace A. Kamm Dblpghxgbai}; S. B. James {S. B. James Dblpijxjead}
+Improved broad phonetic classification and segmentation with a neural network and a new auditory model | Lieven Depuydt {Lieven Depuydt Dblpfdxhbge}; Jean-Pierre Martens {Jean-Pierre Martens Dblpecxeggd}; Luc Van Immerseel {Luc Van Immerseel Dblpadxjcci}; Nico Weymaere {Nico Weymaere Dblpdbxdjia}
+Formant extraction model by neural networks and auditory model based on signal processing theory | Kazuaki Obara {Kazuaki Obara Dblpeexjeaf}; Hideyuki Takagi {Hideyuki Takagi Dblpjfxcefb}
+/b, d, g/ recognition with elliptic discrimination neural units | Noboru Kanedera {Noboru Kanedera Dblpccxdihi}; Tetsuo Funada {Tetsuo Funada Dblpcixgdgi}
+A comparative study of acoustic representations of speech for vowel classification using multi-layer perceptrons | Helen M. Meng {Helen Meng Dblpjcxdcha}; Victor W. Zue {Victor W. Zue Dblpjaxgci}
+Extended elman's recurrent neural network for syllable recognition | Yong Duk Cho {Yong Duk Cho Dblpiixjddf}; Ki Chul Kim {Ki Chul Kim Dblpjexjead}; Hyunsoo Yoon {Hyunsoo Yoon Dblpiixcdba}; Seung Ryoul Maeng {Seung Ryoul Maeng Dblpmxseungryoulmaeng}; Jung Wan Cho {Jung Wan Cho Dblphcxchhe}
+Detection and classification of phonemes using context-independent error back-propagation | Hong C. Leung {Hong C. Leung Dblpfaxgjib}; James R. Glass {James R. Glass Dblpdhxgfia}; Michael S. Phillips {Michael S. Phillips Dblpicxchda}; Victor W. Zue {Victor W. Zue Dblpjaxgci}
+A new method of consonant detection and classification using neural networks | Shigeru Chiba {Shigeru Chiba Dblpcxshigeruchiba}; Kiyoshi Asai {Kiyoshi Asai Dblphaxdaef}
+An artificial neural network for the burst point detection | Shigeyoshi Kitazawa {Shigeyoshi Kitazawa Dblpcexccig}; Masahiro Serizawa {Masahiro Serizawa Dblpcexhfcj}
+The use of discriminant neural networks in the integration of acoustic cues for voicing into a continuous-word recognition system | Claude Lefèbvre {Claude Lefèbvre Dblpchexaajf}; Dariusz A. Zwierzynski {Dariusz A. Zwierzynski Dblpifxjead}
+A neural network for speaker-independent isolated word recognition | Kouichi Yamaguchi {Kouichi Yamaguchi Dblpeaxeagf}; Kenji Sakamoto {Kenji Sakamoto Dblphixedge}; Toshio Akabane {Toshio Akabane Dblphgxcgca}; Yoshiji Fujimoto {Yoshiji Fujimoto Dblphixgfia}
+@session Speech I/O Assessment and Database I, II |
+Recent speech database projects in Japan | Shuichi Itahashi {Shuichi Itahashi Dblphdxfaje}
+Construction of a large Korean speech database and its management system in ETRI | Joon-Hyuk Choi {Joon-Hyuk Choi Dblphaxjeae}; Kyung-Tae Kim {Kyung-Tae Kim Dblpbixgabc}
+A large-scale Japanese speech database | Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}; Kazuya Takeda {Kazuya Takeda Dblpdixdeid}; M. Abel {M. Abel Dblphfxbcac}; Shigeru Katagiri {Shigeru Katagiri Dblpibxccfb}; T. Umeda {T. Umeda Dblpjcxjead}; Hisao Kuwabara {Hisao Kuwabara Dblpjaxgidi}
+ATR dialogue database | Terumasa Ehara {Terumasa Ehara Dblpaixbggf}; Kentaro Ogura {Kentaro Ogura Dblpdfxdigj}; Tsuyoshi Morimoto {Tsuyoshi Morimoto Dblpgcxdjcj}
+Design considerations and text selection for BREF, a large French read-speech corpus | Jean-Luc Gauvain {Jean-Luc Gauvain Dblphjxbfff}; Lori Lamel {Lori Lamel Dblpbexcdad}; Maxine Eskénazi {Maxine Eskénazi Dblpiixcaab}
+The ETL speech database for speech analysis and recognition research | Kazuyo Tanaka {Kazuyo Tanaka Dblpcjxbcjg}; Satoru Hayamizu {Satoru Hayamizu Dblpcexge}; Kozo Ohta {Kozo Ohta Dblpedxjeae}
+Collection and analysis of spontaneous and read corpora for spoken language system development | Michal Soclof {Michal Soclof Dblpfhxjeae}; Victor W. Zue {Victor W. Zue Dblpjaxgci}
+A distributed speech database with an automatic acquisition system of speech information | Shozo Makino {Shozo Makino Dblpdexfcad}; Toshihiko Shirokaze {Toshihiko Shirokaze Dblpcgxjeaf}; Ken'iti Kido {Ken'iti Kido Dblpiexf}
+A national database of spoken language: concept, design, and implementation | J. Bruce Millar {J. Bruce Millar Dblpigxjchi}; Phillip Dermody {Phillip Dermody Dblpcixjddh}; Jonathan Harrington {Jonathan Harrington Dblpdhxchbg}; Julie Vonwiller {Julie Vonwiller Dblpadxfacb}
+The Italian national database for speech recognition | Giuseppe Castagneri {Giuseppe Castagneri Dblpedxhbff}; Kyriaki Vagges {Kyriaki Vagges Dblpcjxjdgf}
+How useful are speech databases for rule synthesis development and assessment? | Louis C. W. Pols {Louis C. W. Pols Dblpdbxhbfc}
+Eur-accor: a multi-lingual articulatory and acoustic database | William J. Hardcastle {William J. Hardcastle Dblpjixhdfa}; Alain Marchal {Alain Marchal Dblpfgxhdfb}
+@session Speech Recognition in Noisy Environments |
+Recent developments in speech recognition under adverse conditions | Biing-Hwang Juang {Biing-Hwang Juang Dblpjjxceje}
+Features for noise-robust speaker-independent word recognition | Brian A. Hanson {Brian A. Hanson Dblpjgxhdej}; Ted H. Applebaum {Ted H. Applebaum Dblpfjxjced}
+Acoustical pre-processing for robust spoken language systems | Alejandro Acero {Alex Acero Dblpaxalexacero}; Richard M. Stern {Richard M. Stern Dblpgjxcdeh}
+Lombard effect compensation for robust automatic speech recognition in noise | John H. L. Hansen {John H. L. Hansen Dblpifxcgjj}; Oscar N. Bria {Oscar N. Bria Dblpifxjeae}
+Speaker-independent word recogniton in noisy environments using dynamic and averaged spectral features based on a two-dimensional mel-cepstrum | Tadashi Kitamura {Tadashi Kitamura Dblpgbxecfd}; Etsuro Hayahara {Etsuro Hayahara Dblpdfxdegc}; Yasuhiko Simazciki {Yasuhiko Simazciki Dblpgbxjeae}
+Problems of speech recognition in mobile environments | A. Noll {A. Noll Dblpabxjeag}
+HMM modeling for voice-activated mobile-radio system | Luciano Fissore {Luciano Fissore Dblpfcxbecf}; Pietro Laface {Pietro Laface Dblpihxccdh}; M. Codogno {M. Codogno Dblpiixjeae}; Giovanni Venuti {Giovanni Venuti Dblphbxdfec}
+A speech recognition method for noise environments using dual inputs | Yoshio Nakadai {Yoshio Nakadai Dblpeaxjeaf}; Noboru Sugamura {Noboru Sugamura Dblpcaxcbai}
+Noise robustness in speaker independent speech recognition | Shuji Morii {Shuji Morii Dblpidxjeaf}; Toshiyuki Morii {Toshiyuki Morii Dblpccxfgjg}; Masakatsu Hoshimi {Masakatsu Hoshimi Dblpchxcejc}; Shoji Hiraoka {Shoji Hiraoka Dblpbdxhgch}; Taisuke Watanabe {Taisuke Watanabe Dblpfaxghad}; Katsuyuki Niyada {Katsuyuki Niyada Dblpigxecdh}
+Maximum likelihood estimation of speech waveform under nonstationary noise environments | Kaoru Gyoutoku {Kaoru Gyoutoku Dblphaxjead}; Hidefumi Kobatake {Hidefumi Kobatake Dblpiaxgeai}
+@session Foreign Language Teaching |
+Electropalatography in phonetic research and in speech training | William J. Hardcastle {William J. Hardcastle Dblpjixhdfa}
+Teaching spoken language: a genre-based approach | Michael Rost {Michael Rost Dblphixjeaf}
+Interaction between native and nonnative speakers in team teaching | Kazue Yoshida {Kazue Yoshida Dblpjbxjead}
+Contrastive phonetics of English, French and modern Greek in language teaching and interpreting | Ekaterini Nikolarea {Ekaterini Nikolarea Dblpjgxjeaf}
+English speech training using voice conversion | Keiko Nagano {Keiko Nagano Dblphdxjdfb}; Kazunori Ozawa {Kazunori Ozawa Dblpchxhbji}
+Contrastive analysis of american English and Japanese pronunciation | Namie Saeki {Namie Saeki Dblpgixjeaf}
+Oral communicative approaches in spoken language processing | Massoud Rahimpour {Massoud Rahimpour Dblpicxjead}
+Teaching English pronunciation to Japanese university students: the voiceless fricative /s/ sound | Hisako Murakawa {Hisako Murakawa Dblpjdxjead}
+Automatic evaluation and training in English pronunciation | Jared Bernstein {Jared Bernstein Dblpdexdibb}; Michael Cohen {Michael Cohen Dblpefxegef}; Hy Murveit {Hy Murveit Dblpidxgebg}; Dimitry Rtischev {Dimitry Rtischev Dblpfhxjeab}; Mitchel Weintraub {Mitchel Weintraub Dblpbjxggbc}
+@session Continuous Speech Recognition and Speaker Recognition |
+Vocabulary independent phrase recognition with a linear phonetic context model | Yoshiharu Abe {Yoshiharu Abe Dblpgcxjdaj}; Kunio Nakajima {Kunio Nakajima Dblpddxgadc}
+Phoneme probability presentation of continuous speech | Yasuo Ariki {Yasuo Ariki Dblpffxbfed}; Mervyn A. Jack {Mervyn A. Jack Dblpgjxdah}
+Duration constraints for the speech input interface in the MULTIWORKS project | Haïyan Ye {Haïyan Ye Dblpfhxhbha}; Jean Caelen {Jean Caelen Dblpdfxeega}
+Chinese continuous speech recognition system using the state transition models both of phonemes and words | Zhi-ping Hu {Zhi-ping Hu Dblphcxbjga}; Satoshi Imai {Satoshi Imai Dblpihxeac}
+A new training method for multi-phone speech units for use in a hidden Markov model speech recognition system | Jade Goldstein {Jade Goldstein Dblpehxeiib}; Akio Amano {Akio Amano Dblpjhxffh}; Hideki Murayama {Hideki Murayama Dblpacxfdda}; Mariko Izawa {Mariko Izawa Dblpjaxjeae}; Akira Ichikawa {Akira Ichikawa Dblpdcxfcfi}
+Diction for phoneme/syllable/word-category and identification of language using HMM | Yoshio Ueda {Yoshio Ueda Dblpjfxjdjh}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+Performance evaluation in speech recognition system using transition probability between linguistic units | Takashi Otsuki {Takashi Otsuki Dblpiexeaih}; Shozo Makino {Shozo Makino Dblpdexfcad}; Toshio Sone {Toshio Sone Dblpbfxjdfe}; Ken'iti Kido {Ken'iti Kido Dblpiexf}
+Sentence recognition method using word cooccurrence probability and its evaluation | Isao Murase {Isao Murase Dblpeixjeac}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+A knowledge-based understanding system for the Chinese spoken language | Yanghai Lu {Yanghai Lu Dblpggxjeae}; Beiqian Dai {Beiqian Dai Dblphfxchih}
+Conversational speech understanding based on cooperative problem solving | Akio Komatsu {Akio Komatsu Dblphexjead}; Eiji Oohira {Eiji Oohira Dblpaixcgjj}; Akira Ichikawa {Akira Ichikawa Dblpdcxfcfi}
+A one-pass search algorithm for continuous speech recognition directed by context-free phrase structure grammar | Michio Okada {Michio Okada Dblpeexgadc}
+A blackboard architecture for a word hypothesizer and a chart parser interaction in an ASR system | Andrea Di Carlo {Andrea Di Carlo Dblpehxjdbj}; Rino Falcone {Rino Falcone Dblpjixbjbj}
+Heuristic search problems in a natural language task oriented spoken man-machine dialogue system | P. Mousel {P. Mousel Dblpfgxcbei}; Jean-Marie Pierrel {Jean-Marie Pierrel Dblpeaxeaee}; Azim Roussanaly {Azim Roussanaly Dblpbhxbbii}
+The making of a speech-to-speech translation system: some findings from the dmdialog project | Hiroaki Kitano {Hiroaki Kitano Dblphbxbgcc}
+Using high level knowledge sources as a means of recovering DLL-formed Japanese sentences distorted by ambient noise | Kyung-ho Loken-Kim {Kyung-ho Loken-Kim Dblphjxcfhf}; Yasuhiro Nara {Yasuhiro Nara Dblpedxcfgd}; Shinta Kimura {Shinta Kimura Dblpefxjddi}
+Tools for designing dialogues in speech understanding interfaces | Anders Baekgaard {Anders Baekgaard Dblpjhxhbha}; Paul Dalsgaard {Paul Dalsgaard Dblpacxcged}
+A method for expressing associative relations using fuzzy concepts -aiming at advanced speech recognition- | Osamu Takizawa {Osamu Takizawa Dblpfaxggca}; Masuzo Yanagida {Masuzo Yanagida Dblpdfxcgii}
+Bilingual speech interface for a bidirectional machine translation system | Jean-Pierre Tubach {Jean-Pierre Tubach Dblpjfxeaig}; Raymond Descout {Raymond Descout Dblpgcxghcb}; Pierre Isabelle {Pierre Isabelle Dblphdxeach}
+Optimum spectral peak track interpretation in terms of formants | Yves Laprie {Yves Laprie Dblpgcxchjc}
+A speech understanding system | Spriet Thierry {Spriet Thierry Dblpbixjeaf}
+Speaker based on multipulse excitation and UPC vocal-tract model | Seiichiro Hangai {Seiichiro Hangai Dblphaxfbd}; Kazuhiro Miyauchi {Kazuhiro Miyauchi Dblpihxjdji}
+A neural network based speaker verification system | I-Chang Jou {I-Chang Jou Dblpcbxfjig}; Su-Ling Lee {Su-Ling Lee Dblpccxffja}; Min-Tau Lin {Min-Tau Lin Dblpgbxhbfd}; Chih-Yuan Tseng {Chih-Yuan Tseng Dblpjbxjaid}; Shih-Shien You {Shih-Shien You Dblpjcxcchi}; Yuh-Juain Tsay {Yuh-Juain Tsay Dblpdfxjeae}
+Speaker recognition using static and dynamic CEPSTRAL feature by a learning neural network | Hujun Yin {Hujun Yin Dblpiaxchec}; Tong Zhou {Tong Zhou Dblpdaxjh}
+@session Dialogue Modeling and Processing |
+Conversational turn-taking model using PETRI net | Naotoshi Osaka {Naotoshi Osaka Dblpgfxjdfc}
+Dialog management system mascots in speech understanding system | Tetsuya Yamamoto {Tetsuya Yamamoto Dblpdhxfgaj}; Yoshikazu Ohta {Yoshikazu Ohta Dblpiaxbaei}; Yoichi Yamashita {Yoichi Yamashita Dblpefxccfj}; Riichiro Mizoguchi {Riichiro Mizoguchi Dblpbgxgef}
+Spoken language in interpreted telephone dialogues | Sharon L. Oviatt {Sharon L. Oviatt Dblpoxsharonloviatt}; Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}; Ann Podlozny {Ann Podlozny Dblpefxbdhj}
+Linguistic knowledge for spoken dialogue processing | Tsuyoshi Morimoto {Tsuyoshi Morimoto Dblpgcxdjcj}; Toshiyuki Takezawa {Toshiyuki Takezawa Dblpjexeiig}
+SPICOS II - a speech understanding dialogue system | Harald Höge {Harald Höge Dblpibxfhgi}
+Recent progress on the MIT VOYAGER spoken language system | Victor W. Zue {Victor W. Zue Dblpjaxgci}; James R. Glass {James R. Glass Dblpdhxgfia}; Dave Goddeau {David Goddeau Dblpdaxcbdg}; David Goodine {David Goodine Dblpdixgiei}; Hong C. Leung {Hong C. Leung Dblpfaxgjib}; Michael K. McCandless {Michael K. McCandless Dblpcjxjdde}; Michael S. Phillips {Michael S. Phillips Dblpicxchda}; Joseph Polifroni {Joseph Polifroni Dblpigxfeea}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}; Dave Whitney {Dave Whitney Dblpffxjeae}
+@session Language Acquisition |
+The source-filter model of speech production applied to early speech development | Florien J. Koopmans-van Beinum {Florien J. Koopmans-van Beinum Dblpcixhbgd}
+The acquisition of Japanese long consonants, syllabic nasals, and long vowels | Ichiro Miura {Ichiro Miura Dblpjbxjdfa}
+Infants' vocalization observed in verbal communication: acoustic analysis | Yoko Shimura {Yoko Shimura Dblpifxjdfc}; Satoshi Imaizumi {Satoshi Imaizumi Dblpebxcibh}; Kozue Saito {Kozue Saito Dblpjixjeaf}; Tamiko Ichijama {Tamiko Ichijama Dblpgaxjead}; Jan Gauffin {Jan Gauffin Dblphjxjdji}; Pierre A. Hallé {Pierre A. Hallé Dblphfxjcdg}; Itsuro Yamanouchi {Itsuro Yamanouchi Dblpjfxjeae}
+Perception of mora sounds in Japanese by non-native speakers of Japanese | Yukie Masuko {Yukie Masuko Dblpahxjeaf}; Shigeru Kiritani {Shigeru Kiritani Dblpcjxhbgg}
+@session Keynotes |
+@keynote The speech code. segmental and prosodic features | Gunnar Fant {Gunnar Fant Dblpibxhafd}
+@keynote Effects of talker variability on speech perception: implications for current research and theory | David B. Pisoni {David B. Pisoni Dblpddxhig}
+@keynote Early developments of LPC speech coding techniques | Fumitada Itakura {Fumitada Itakura Dblpiexchji}

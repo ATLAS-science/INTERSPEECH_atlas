@@ -1,0 +1,5 @@
+# YFRSW 2024, held with INTERSPEECH 2024
+# source: https://sites.google.com/view/yfrsw-2024 (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Iona Gessinger {Iona Gessinger Dblpcbcxgeeb} [organizer]; Leda Sari {Leda Sari Dblpbffxdcfb} [organizer]; Georgia Maniati {Georgia Maniati Dblpchhxdedf} [organizer]

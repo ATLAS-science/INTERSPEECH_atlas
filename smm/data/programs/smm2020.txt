@@ -1,0 +1,18 @@
+# SMM 2020, held with INTERSPEECH 2020
+# source: https://www.isca-archive.org/smm_2020/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2020/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote speech A |
+@keynote Cognitive mechanism of auditory emotion and inspiration for emotion recognition | Haifeng Li {Haifeng Li Dblpbhxceg}
+@session Session A: Effect of music and audio on mental states |
+Static and Dynamic Measures of Active Music Listening as Indicators of Depression Risk | Aayush Surana {Aayush Surana Dblpchaxjjga}; Yash Goyal {Yash Goyal Dblpbfdxachc}; Vinoo Alluri {Vinoo Alluri Dblpejxbahee}
+Grammar-constrained music generation for unconstrained doodling | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac}; Vasundhara Agrawal {Vasundhara Agrawal Dblpcabxjjfg}; Rahul Dasharath Gavas {Rahul Gavas Dblpbhdxbefb}; Tince Varghese {Tince Varghese Dblpdajxbjde}; Varnika Naik {Varnika Naik Dblpchhxicgb}; Mayuri Duggirala {Mayuri Duggirala Dblpcexbbdgi}; Ramesh K. Ramakrishnan {Ramesh K. Ramakrishnan Dblpcfaxhffi}
+@session Keynote speech B |
+@keynote Multimodal emotion recognition: Understanding the production process before modeling multimodal behaviors | Carlos Busso {Carlos Busso Dblpihxfhfc}
+@session Session B: Detecting mental states from speech |
+Studies on Paralinguistic Sounds, Emotional Speech and Expressive Voices | Devi Bhavani Kadali {Devi Bhavani Kadali Dblpdifxgdba}; Vinay Kumar Mittal {Vinay Kumar Mittal Dblpggxbbcjh}
+Ranking Contact Center Conversations using Dynamic Programming based Pattern Matching | Meghna Pandharipande {Meghna A Pandharipande Dblpdbxjceg}; Upasana Tiwari {Upasana Tiwari Dblpchaxeggj}; Rupayan Chakraborty {Rupayan Chakraborty Dblpajxigbi}; Sunil Kumar Kopparapu {Sunil Kumar Kopparapu Dblpejxgcdj}
+Correlation based Multi-phasal models for improved imagined speech EEG recognition | Rini A. Sharon {Rini A. Sharon Dblpccgxbhhh}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}
+Role of emotion words in detecting emotional valence from speech | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac}; Rahul D. Gavas {Rahul Gavas Dblpbhdxbefb}; Ramesh K. Ramakrishnan {Ramesh K. Ramakrishnan Dblpcfaxhffi}
+@session Organizers |
+@talk Organizing committee | Venkata S Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]; Saho Xi {Saho Xi Dblpdifxgcji} [organizer]; Alexander Schindler {Alexander Schindler Dblpgixbahad} [organizer]; João P Cabral {João P Cabral Dblpfjxjcdf} [organizer]; Gauri Deshpande {Gauri Deshpande Dblpbhhxcdii} [organizer]; Sachin Patel {Sachin Patel Dblpiexihgg} [organizer]

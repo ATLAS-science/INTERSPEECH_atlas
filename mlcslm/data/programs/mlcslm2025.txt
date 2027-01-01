@@ -1,0 +1,34 @@
+# MLC-SLM 2025, held with INTERSPEECH 2025
+# source: https://www.isca-archive.org/mlcslm_2025/ (read 2027-01-01)
+# source: https://www.isca-archive.org/mlcslm_2025/ (read 2027-01-01)
+@session Keynote 1: Shinji Watanabe |
+@keynote Scaling Multilingual Speech Recognition: From a Handful to Thousands of Languages | Shinji Watanabe {Shinji Watanabe Dblpdjxdcefyb}
+@session Challenge Summary |
+Multilingual Conversational Speech Language Model (MLC-SLM) Challenge Summary | Bingshen Mu {Bingshen Mu Dblpdehxifcd}
+@session Oral Session 1 |
+Seewo’s Submission to MLC-SLM: Lessons learned from Speech Reasoning Language Models | Bo Li; Chengben Xu {Chengben Xu Dblpdibxcdie}; Wufeng Zhang {Wufeng Zhang Dblpcgjxjiaj}
+Transsion Multilingual Speech Recognition System for MLC-SLM 2025 Challenge | Xiaoxiao Li {Xiaoxiao Li Dblphbxiaec}; An Zhu {An Zhu Dblpadxdhgb}; Youhai Jiang {Youhai Jiang Dblpeafxcdaj}; Fengjie Zhu {Fengjie Zhu Dblpdfaxdjjb}
+Triple X: A LLM-Based Multilingual Speech Recognition System for the INTERSPEECH2025 MLC-SLM Challenge | Miaomiao Gao {Miaomiao Gao Dblpcdexjffa}; Xiaoxiao Xiang {Xiaoxiao Xiang Dblpcjjxbcfg}; Yiwen Guo {Yiwen Guo Dblpbfaxaghi}
+The TEA-ASLP System for Multilingual Conversational Speech Recognition and Speech Diarization in MLC-SLM 2025 Challenge | Hongfei Xue {Hongfei Xue Dblpbjcxcffc}; Kaixun Huang {Kaixun Huang Dblpddcxbfhh}; Zhikai Zhou {Zhikai Zhou Dblpbbjxbijj}; Shen Huang {Shen Huang Dblpjaxidj}; Shidong Shang {Shidong Shang Dblpcihxiaja}; Lei Xie {Lei Xie Dblphaxbhebyb}
+@session Oral Session 2 |
+ILT: Iterative LoRA Training through Focus–Feedback–Fix for Multilingual Speech Recognition | Qingliang Meng; Hao Wu; Wei Liang {Wei Liang Dblpccxiejyi}; Wei Xu; Qing Zhao {Qing Zhao Dblphixgcbh}
+BUT System for the MLC-SLM Challenge | Alexander Polok {Alexander Polok Dblpdiixdaif}; Jiangyu Han {Jiangyu Han Dblpchhxbcec}; Dominik Klement {Dominik Klement Dblpdfjxbiic}; Samuele Cornell {Samuele Cornell Dblpcfbxdgif}; Jan Černocký {Jan Černocký Dblpjdxcfaj}; Lukáš Burget {Lukáš Burget Dblphgxgig}
+@session Keynote 2: Hung-yi Lee |
+@keynote Advancements in Spoken Language Models | Hung-yi Lee {Hung-yi Lee Dblpibxiafg}
+@session Invited talk 1: Ming Li |
+@invited Sequence-to-Sequence Neural Diarization under Online and Multi-modal Scenarios | Ming Li {Ming Li Dblplxminglicg}
+@session Invited talk 2: Shuai Wang |
+@invited One Embedding Doesn't Fit All: Rethinking Speaker Modeling for Various Speech Applications | Shuai Wang {Shuai Wang Dblpecxbfadybg}
+@session Invited talk 3: Pan Pan |
+@invited Beyond Data Scarcity: Engineering Quality-First Data Pipelines in Different Training Stage | Pan Pan {Pan Pan Dblpeexcbae}
+@session Poster Session |
+NTU Speechlab LLM-Based Multilingual ASR System for Interspeech MLC-SLM Challenge 2025 | Yizhou Peng {Yizhou Peng Dblpchhxbeae}; Bin Wang; Yi-Wen Chao {Yi-Wen Chao Dblpigxbbddi}; Ziyang Ma {Ziyang Ma Dblpbdixfjbfyb}; Haoyang Zhang {Haoyang Zhang Dblpbddxhbia}; Hexin Liu {Hexin Liu Dblpbcfxaddh}; Xie Chen {Xie Chen Dblpigxbbecjyb}; Eng Siong Chng {Eng Siong Chng Dblpcxchngengsiong}
+Bi-directional Context-Enhanced Speech Large Language Models for Multilingual Conversational ASR | Yizhou Peng {Yizhou Peng Dblpchhxbeae}; Hexin Liu {Hexin Liu Dblpbcfxaddh}; Eng Siong Chng {Eng Siong Chng Dblpcxchngengsiong}
+SHNU Multilingual Conversational Speech Recognition System for INTERSPEECH 2025 MLC-SLM Challenge | Yuxiang Mei {Yuxiang Mei Dblpebcxgdec}; Yuang Zheng {Yuang Zheng Dblpebcxgbca}; Dongxing Xu {Dongxing Xu Dblpjexfihc}; Yanhua Long {Yanhua Long Dblpgexiafc}
+Qwen vs. Gemma Integration with Whisper: A Comparative Study in Multilingual SpeechLLM Systems | Tuan Nguyen {Tuan Nguyen Dblpchxgfgc}; Long-Vu Hoang {Long-Vu Hoang Dblpebaxdgic}; Huy-Dat Tran {Huy-Dat Tran Dblpafxcifj}
+The DKU System for Multi-Speaker Automatic Speech Recognition in MLC-SLM Challenge | Yuke Lin {Yuke Lin Dblpddbxaidc}; Ming Cheng {Ming Cheng Dblpicxbaeyf}; Ze Li {Ze Li Dblphcxgchbyd}; Ming Li {Ming Li Dblplxminglicg}
+The Eloquence team submission for task 1 of MLC-SLM challenge | Lorenzo Concina {Lorenzo Concina Dblpdfixdhjb}; Jordi Luque {Jordi Luque Dblpedxcdbi}; Alessio Brutti {Alessio Brutti Dblphhxgdhj}; Marco Matassoni {Marco Matassoni Dblpbgxgjfd}; Yuchen Zhang {Yuchen Zhang Dblpajxfggb}
+RAG-Boost: Retrieval-Augmented Generation Enhanced LLM-based Speech Recognition | Pengcheng Wang; Sheng Li {Sheng Li Dblpcdxdedjyba}; Takahiro Shinozaki {Takahiro Shinozaki Dblpagxgfaf}
+A Unified Speech LLM for Diarization and Speech Recognition in Multilingual Conversations | Phurich Saengthong {Phurich Saengthong Dblpdbaxgbca}; Boonnithi Jiaramaneepinit {Boonnithi Jiaramaneepinit Dblpcdexaija}; Sheng Li {Sheng Li Dblpcdxdedjyba}; Manabu Okumura {Manabu Okumura Dblphjxbcf}; Takahiro Shinozaki {Takahiro Shinozaki Dblpagxgfaf}
+@session Organizers |
+@talk Organizing committee | Lei Xie {Lei Xie Dblphaxbhebyb} [organizer]

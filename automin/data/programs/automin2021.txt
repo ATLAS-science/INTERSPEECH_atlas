@@ -1,0 +1,18 @@
+# AutoMin 2021, held with INTERSPEECH 2021
+# source: https://www.isca-archive.org/automin_2021/ (read 2027-01-01)
+# source: https://www.isca-archive.org/automin_2021/ (read 2027-01-01)
+@session Overview Paper |
+Overview of the First Shared Task on Automatic Minuting (AutoMin) at Interspeech 2021 | Tirthankar Ghosal {Tirthankar Ghosal Dblpcbfxdfja}; Ondřej Bojar {Ondřej Bojar Dblphdxdajh}; Muskaan Singh {Muskaan Singh Dblpcejxefed}; Anja Nedoluzhko {Anja Nedoluzhko Dblpibxibff}
+@session System Description Papers |
+Team ABC @ AutoMin 2021: Generating Readable Minutes with a BART-based Automatic Minuting Approach | Kartik Shinde {Kartik Shinde Dblpdccxbjfc}; Nidhir Bhavsar {Nidhir Bhavsar Dblpdbixjeih}; Aakash Bhatnagar {Aakash Bhatnagar Dblpdbixjdhe}; Tirthankar Ghosal {Tirthankar Ghosal Dblpcbfxdfja}
+Team AutoMinuters @ AutoMin 2021: Leveraging state-of-the-art Text Summarization model to Generate Minutes using Transfer Learning | Parth Mahajan {Parth Mahajan Dblpciixagdf}; Muskaan Singh {Muskaan Singh Dblpcejxefed}; Harpreet Singh
+Team Hitachi @ AutoMin 2021: Reference-free Automatic Minuting Pipeline with Argument Structure Construction over Topic-based Summarization | Atsuki Yamaguchi {Atsuki Yamaguchi Dblpcggxcica}; Gaku Morio {Gaku Morio Dblpcbixagib}; Hiroaki Ozaki {Hiroaki Ozaki Dblpgaxchja}; Ken-ichi Yokote {Ken-ichi Yokote Dblpbbhxeige}; Kenji Nagamatsu {Kenji Nagamatsu Dblphexhidb}
+Team JU_PAD @ AutoMin 2021: MoM Generation from Multiparty Meeting Transcript | Sarthak Pan; Palash Nandi {Palash Nandi Dblpdcfxigaa}; Dipankar Das {Dipankar Das Dblpeixdbiayb}
+Team Matus and Francesco @ AutoMin 2021: Towards Neural Summarization of Meetings | Matúš Žilinec {Matúš Žilinec Dblpcggxicce}; Francesco Ignazio Re {Francesco Ignazio Re Dblpebaxfeaj}
+Team MTS @ AutoMin 2021: An Overview of Existing Summarization Approaches and Comparison to Unsupervised Summarization Techniques | Olga Iakovenko {Olga Iakovenko Dblpdijxeebb}; Anna Andreeva {Anna Andreeva Dblpbicxghad}; Anna Lapidus {Anna Lapidus Dblpddcxbdae}; Liana Mikaelyan {Liana Mikaelyan Dblpcdfxaejb}
+Team Symantlytical @ AutoMin 2021: Generating Readable Minutes with GPT-2 and BERT-based Automatic Minuting Approach | Amitesh Garg; Muskaan Singh {Muskaan Singh Dblpcejxefed}
+Team The Turing TESTament @ AutoMin 2021: A Pipeline based Approach to Generate Meeting Minutes Using TOPSIS | Umang Sharma {Umang Sharma Dblpbfaxbjae}; Muskaan Singh {Muskaan Singh Dblpcejxefed}; Harpreet Singh
+Team UEDIN @ AutoMin 2021: Creating Minutes by Learning to Filter an Extracted Summary | Philip Williams {Philip Williams Dblpdaxdhji}; Barry Haddow {Barry Haddow Dblpbcxfjbf}
+Team Zoom @ AutoMin 2021: Cross-domain Pretraining for Automatic Minuting | Felix Schneider {Felix Schneider Dblpcajxfhji}; Sebastian Stüker {Sebastian Stüker Dblpbfxbiah}; Vijay Parthasarathy {Vijay Parthasarathy Dblpadxfbeb}
+@session Organizers |
+@talk Organizing committee | Tirthankar Ghosal {Tirthankar Ghosal Dblpcbfxdfja} [organizer]; Ondřej Bojar {Ondřej Bojar Dblphdxdajh} [organizer]; Muskaan Singh {Muskaan Singh Dblpcejxefed} [organizer]; Anna Nedoluzhko {Anja Nedoluzhko Dblpibxibff} [organizer]

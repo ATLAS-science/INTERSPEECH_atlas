@@ -1,0 +1,5 @@
+# Indian Englishes 2018, held with INTERSPEECH 2018
+# source: https://phinde1.wordpress.com/blog/phonology-of-indian-englishes-2018/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Robert Fuchs {Robert Fuchs Dblpiaxfeda} [organizer]; Pingali Sailaja {Pingali Sailaja Dblpbbfxgcch} [organizer]

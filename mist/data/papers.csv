@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Non-native Speech and Accents,,,,mist1999.txt
+1,1999,paper,"Speech recognition by goats, wolves, sheep and ... non-natives",Dirk van Compernolle,Non-native Speech and Accents,,mist1999.txt
+1,1999,paper,Acoustic-phonetic modeling of non-native speech for language identification,R. Wanneroy; E. Bilinski; C. Barras; Martine Adda-Decker; Edouard Geoffrois,Non-native Speech and Accents,,mist1999.txt
+1,1999,paper,Speech recognition of non-native speechusing native and non-native acoustic models,David A. van Leeuwen; Rosemary Orr,Non-native Speech and Accents,,mist1999.txt
+1,1999,session,Human Perception and Assessment,,,,mist1999.txt
+1,1999,paper,A platform for multilingual research in spoken dialogue systems,Ronald A. Cole; Ben Serridge; John-Paul Hosom; Andrew Cronk; Ed Kaiser,Human Perception and Assessment,,mist1999.txt
+1,1999,paper,Auditory features underlying cross-language human capabilitiesin stop consonant discrimination,Eduardo Sá Marta; Luis Vieira de Sá,Human Perception and Assessment,,mist1999.txt
+1,1999,paper,Uses of the diagnostic rhyme test (English version)for evaluating multilingual operability inaviation communications: An exploratory investigation,William D. Voiers,Human Perception and Assessment,,mist1999.txt
+1,1999,paper,Speech intelligibility of native and non-native speech,Sander J. van Wijngaarden,Human Perception and Assessment,,mist1999.txt
+1,1999,session,Cross-Language Studies,,,,mist1999.txt
+1,1999,paper,Multilingual vocabularies in automatic speech recognition,Giorgio Micca; Enrico Palme; Alessandra Frasca,Cross-Language Studies,,mist1999.txt
+1,1999,paper,Speech recognition in 7 languages,Ulla Uebler,Cross-Language Studies,,mist1999.txt
+1,1999,paper,Comparing three methods to create multilingual phone models forvocabulary independent speech recognition tasks,Joachim Köhler,Cross-Language Studies,,mist1999.txt
+1,1999,session,Identification,,,,mist1999.txt
+1,1999,paper,Automatic Language Identification,Marc A. Zissman; Kay M. Berkling,Identification,,mist1999.txt
+1,1999,paper,Multilingual text-independent speaker identification,Geoffrey Durou,Identification,,mist1999.txt
+1,1999,paper,Vowel system modeling: A complement to phoneticmodeling in language identification,François Pellegrino; Jérôme Farinas; Régine André-Obrecht,Identification,,mist1999.txt
+1,1999,paper,"SCoPE, syllable core and periphery evaluation: automaticsyllabification and application to foreign accentidentification",Kay M. Berkling; Julie Vonwiller; Chris Cleirigh,Identification,,mist1999.txt

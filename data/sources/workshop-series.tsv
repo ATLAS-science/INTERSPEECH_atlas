@@ -1,0 +1,32 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+intonation	Intonation	ESCA Workshop on Intonation: Theories, Models and Applications	the melody of speech: how the voice goes up and down
+diaprosody	Dialogue & Prosody	ESCA Workshop on Dialogue and Prosody	how the melody of the voice helps people take turns in a talk
+mist	MIST	ESCA Workshop on Multi-Lingual Interoperability in Speech Technology	speech programs that work in several languages
+pmla	PMLA	ISCA Workshop on Pronunciation Modeling and Lexicon Adaptation for Spoken Language Technology	how the same word is said in different ways, and how a program can cope with it
+ehsd	Error Handling	ISCA Workshop on Error Handling in Spoken Dialogue Systems	what a talking program should do when it has misheard
+voqual	VOQUAL	ISCA Workshop on Voice Quality: Functions, Analysis and Synthesis	what makes a voice sound soft, hoarse, tense or breathy
+sapa	SAPA	Workshop on Statistical and Perceptual Audio Processing	programs that listen in the way people do
+intersinging	InterSinging	Interdisciplinary Workshop on Singing Voice	the singing voice: how it is made, heard and synthesized
+fbid	Feedback Behaviors	Interdisciplinary Workshop on Feedback Behaviors in Dialog	the small signs of a listener, like "uh-huh" or a nod
+spasr	SPASR	Workshop on Speech Production in Automatic Speech Recognition	using the movements of the tongue and the lips to recognize speech
+ltlt	LTLT	Workshop on Language Teaching, Learning and Technology	speech programs that help children learn to read and write
+iwsr	IWSR	International Workshop on Speech Robotics	machines with a tongue, lips and a throat that speak like a person
+secns	SECNS	Workshop on Speech Engineering and Computational Neuroscience of Speech	what the brain does when we speak and listen, and what machines can learn from it
+chat	CHAT	International Workshop on Challenges in Hearing Assistive Technology	better hearing aids
+glu	GLU	International Workshop on Grounding Language Understanding	machines that learn words by seeing and touching the things they name
+smm	SMM	Workshop on Speech, Music and Mind	how speech and music show and change what we feel
+indianenglish	Indian Englishes	Workshop on English in India and Indian Englishes: New Horizons in the Study of Phonetics and Phonology	how English sounds in India
+wspd	WSPD	Workshop on Speech Processing for Voice, Speech and Hearing Disorders	speech programs that help people with an ill voice or weak hearing
+plclasr	PLCL_ASR	Workshop on Pluricentric Languages in Speech Technology	languages with several standards, like German in Austria and in Germany, and speech programs for them
+voxsrc	VoxSRC	VoxCeleb Speaker Recognition Challenge and Workshop	telling who is speaking, tested on voices of famous people from videos
+automin	AutoMin	Shared Task on Automatic Minuting	programs that write the minutes of a meeting
+asvspoof	ASVspoof	Automatic Speaker Verification Spoofing and Countermeasures Workshop	telling a real voice from a faked one
+clarity	Clarity	Clarity Workshop on Machine Learning Challenges for Hearing Aids	hearing aids that make speech clear in noise
+ffsvc	FFSVC	Far-Field Speaker Verification Challenge	telling who is speaking from the other end of the room
+s4sg	S4SG	Workshop on Speech for Social Good	speech programs for health, teaching and rare languages
+yfrsw	YFRSW	Young Female Researchers in Speech Workshop	a day for women students who think of a career in speech science
+avsec	AVSEC	Audio-Visual Speech Enhancement Challenge and Workshop	cleaning the sound of a voice by also looking at the face
+syndata4genai	SynData4GenAI	Workshop on Synthetic Data’s Transformative Role in Foundational Speech Models	teaching speech programs with artificial recordings
+mlcslm	MLC-SLM	Workshop on Multilingual Conversational Speech Language Model	language models that follow a natural talk in many languages
+iscadc	ISCA-SAC DC	ISCA-SAC Doctoral Consortium	PhD students who show their research plans to experienced researchers

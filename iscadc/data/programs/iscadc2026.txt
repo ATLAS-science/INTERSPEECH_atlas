@@ -1,0 +1,21 @@
+# ISCA-SAC DC 2026, held with INTERSPEECH 2026
+# source: https://www.isca-archive.org/dc_2026/ (read 2027-01-01)
+# source: https://www.isca-archive.org/dc_2026/ (read 2027-01-01)
+@session Introduction |
+The 12th ISCA-SAC Doctoral Consortium: Mentorship and Professional Development for PhD Students in Speech Science and Technology | Tianhua Qi {Tianhua Qi Dblpdhcxhfhf}; Fabian Ritter-Gutierrez {Fabian Ritter-Gutierrez Dblpdbfxgfgc}; Tina Raissi {Tina Raissi Dblpccaxeagf}; Spyretta Leivaditi {Spyretta Leivaditi Dblpcbfxaabb}; João Vitor Possamai de Menezes {João Vitor Possamai de Menezes Dblpddaxjhgb}
+@session Oral Presentation |
+Enhancing Voice Communication Services with Audio Fingerprinting Techniques | Kemal Altwlkany {Kemal Altwlkany Dblpcgaxifba}
+Toward a Holistic Modeling Paradigm for Accurate, Versatile, and Controllable Latent Audio Diffusion | Yuxuan Jiang {Yuxuan Jiang Dblpdfixcdif}
+Community-Oriented Development of Speech Emotion Recognition Framework for te reo Māori | Himashi Rathnayake {Himashi Rathnayake Dblpdcfxabad}
+Detection and Perception of Smiled Speech | Rong Li {Rong Li Dblpaaxdiih}
+Computational Measures of Speech and Language for Schizophrenia Spectrum Disorders | Shrankhla Pandey
+Physics-Based Simulation of Vowel Utterances using a Biomechanical-Acoustic Model | Debasish Mohapatra {Debasish Mohapatra Dblpcdaxecga}
+Characterization and measurement of listenability for vulnerable individuals | Baptiste Ramonda {Baptiste Ramonda Dblpeeixejjc}
+Natural Language as the Interface to Speaking Style: Describing and Controlling How Speech Is Delivered | Shreeram Suresh Chandra {Shreeram Suresh Chandra Dblpdhixgegb}
+Towards Adaptive and Generalisable Audio-Visual Speech Recognition | Zhaofeng Lin {Zhaofeng Lin Dblpdgaxhfff}
+Privacy Considerations for Audio-Visual Speech Enhancement | Poppy Welch {Poppy Welch Dblpdhhxifhj}
+Evaluating Phonological Knowledge in Foundational Speech Models | Sneha Ray Barman {Sneha Ray Barman Dblpdidxdecb}
+From Representation to Retention: Locating and Protecting Knowledge for Continual Speech Adaptation | Yang Xiao {Yang Xiao Dblpbibxbieiybj}
+Towards Trustworthy Speech-Based Multimodal Depression Detection | Dushanthi Manamalage
+@session Organizers |
+@talk Organizing committee | Tianhua Qi {Tianhua Qi Dblpdhcxhfhf} [organizer]; Fabian Ritter-Gutierrez {Fabian Ritter-Gutierrez Dblpdbfxgfgc} [organizer]; Tina Raissi {Tina Raissi Dblpccaxeagf} [organizer]; Spyretta Leivaditi {Spyretta Leivaditi Dblpcbfxaabb} [organizer]; João Vitor Possamai de Menezes {João Vitor Possamai de Menezes Dblpddaxjhgb} [organizer]

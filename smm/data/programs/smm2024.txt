@@ -1,0 +1,19 @@
+# SMM 2024, held with INTERSPEECH 2024
+# source: https://www.isca-archive.org/smm_2024/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2024/ (read 2027-01-01)
+@session Keynote speech 1 |
+@keynote The Music of Minds and Machines | Vinod Vidwans {Vinod Vidwans Dblpebbxcdib}
+@session Session 1: Speech and Music |
+Detecting Mild Cognitive Impairment using Vocal Biomarkers from Spontaneous Speech | Vinod Subramanian {Vinod Subramanian Dblpcadxdeeb}; Namhee Kwon {Namhee Kwon Dblpcjxefda}; Raymond Brueckner {Raymond Brueckner Dblpdjxcbbd}; Nate Blaylock {Nate Blaylock Dblpcfxcabi}; Henry O’Connell {Henry O'Connell Dblpcfbxfgif}
+Ingressiveness on Glottal Closure Instants : An Empirical Study | Gauri Deshpande {Gauri Deshpande Dblpbhhxcdii}; Björn Schuller {Björn Schuller Dblpfexejde}
+An Explainable AI Approach to Speech-Based Alzheimer's Dementia Screening | Faiza Iqbal {Faiza Iqbal Dblpajxgjfg}; Zafi Sherhan Syed {Zafi Sherhan Syed Dblpcbfxbjdh}; Muhammad Shehram Shah Syed {Muhammad Shehram Shah Syed Dblpcfjxiedi}; Abbas Shah Syed {Abbas Shah Syed Dblpcjaxidjh}
+Pilot Study on Tailored Music Recommendations for Individuals with Autism Spectrum Disorder: A GOAL-Driven Approach | Sharon Varghese {Sharon Varghese Dblpcffxbfhh}; Vinoo Alluri {Vinoo Alluri Dblpejxbahee}
+@session Industrial talk |
+Music Through Technology | Soumini Paul
+@session Session 2: Emotions |
+Domain mismatch and data augmentation in speech emotion recognition | Dimitra Emmanouilidou {Dimitra Emmanouilidou Dblpffxdbad}; Hannes Gamper {Hannes Gamper Dblpecxjifg}; Midia Yousefi {Midia Yousefi Dblpccgxbjji}
+Spotting Traces of Depression in a Verbal Fluency Test | Yarin Vassover; Ido Bekerman; Tehilla Copperman; Yonatan Schwartz; Moni Shahar {Moni Shahar Dblpsxshimonshahar}; Vered Silber-Varod {Vered Silber-Varod Dblphjxibff}; Sharon Naparstek
+@session Keynote speech 2 |
+@keynote Music as Expression and Management of Emotion and Mental States | Suvi Saarikallio {Suvi Saarikallio Dblpchbxbaeg}
+@session Organizers |
+@talk Organizing committee | Meghna A Pandharipande {Meghna A Pandharipande Dblpdbxjceg} [organizer]; Vinoo Alluri {Vinoo Alluri Dblpejxbahee} [organizer]; Subhrojyoti Chaudhuri {Subhrojyoti Chaudhuri Dblpdifxebab} [organizer]; Venkata S Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]

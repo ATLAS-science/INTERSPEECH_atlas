@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,"When to start speaking, when to stop, and how",Herbert H. Clark,,,ehsd2003.txt
+1,2003,paper,"User states, user strategies, and system performance: how to match the one with the other",Anton Batliner; Christian Hacker; Stefan Steidl; Elmar Nöth; Jürgen Haas,,,ehsd2003.txt
+1,2003,paper,The error is the clue: breakdown in human-machine interaction,Bilyana Martinovsky; David Traum,,,ehsd2003.txt
+1,2003,paper,Dialogue patterns and misunderstandings,John Aberdeen; Lisa Ferro,,,ehsd2003.txt
+1,2003,paper,Dialogues with drawing,Atsushi Shimojima,,,ehsd2003.txt
+1,2003,paper,Audiovisual cues to uncertainty,Marc Swerts; Emiel Krahmer; Pashiera Barkhuysen; Lennard van de Laar,,,ehsd2003.txt
+1,2003,paper,"Comparison of ""go back"" implementations in VoiceXML",Masahiro Araki; Akihiko Kaga; Takuya Nishimoto,,,ehsd2003.txt
+1,2003,paper,Transcription and annotation of an apprenticeship corpus: application to the correction and self-correction strategies,Jean-Léon Bouraoui; Gwenael Bothorel; Nadine Vigouroux,,,ehsd2003.txt
+1,2003,paper,Error handling in spoken dialogue systems: toward corrective dialogue,Caroline Bousquet-Vernhettes; Régis Privat; Nadine Vigouroux,,,ehsd2003.txt
+1,2003,paper,Using dialog corrections to improve speech recognition,Marco Orlandi; Christopher Culy; Horacio Franco,,,ehsd2003.txt
+1,2003,paper,Toward a taxonomy of communication errors,Tim Paek,,,ehsd2003.txt
+1,2003,paper,Age effect on ASR performances: which dialogue recommendations for adaptive strategies,Régis Privat,,,ehsd2003.txt
+1,2003,paper,Can you read this well? Error handling in a translated messaging environment,Sherri Condon; Keith Miller,,,ehsd2003.txt
+1,2003,paper,Exploring human error handling strategies: implications for spoken dialogue systems,Gabriel Skantze,,,ehsd2003.txt
+1,2003,paper,Using knowledge-based scores for identifying best speech recognition hypothesis,Iryna Gurevych; Robert Porzel,,,ehsd2003.txt
+1,2003,paper,Using grammatical analysis to detect misrecognitions,Teresa Zollo,,,ehsd2003.txt
+1,2003,paper,Interaction modeling in the SmartKom system,Thomas Portele,,,ehsd2003.txt
+1,2003,paper,On the utility of decision-theoretic hidden subdialog,Tim Paek; Eric Horvitz,,,ehsd2003.txt
+1,2003,paper,The impact of response wording in error correction subdialogs,Julie Goldberg; Mari Ostendorf; Katrin Kirchhoff,,,ehsd2003.txt
+1,2003,paper,Prosodic synchrony for error management in human-computer interaction,Noriko Suzuki; Yasuhiro Katagiri,,,ehsd2003.txt
+1,2003,paper,Recognition error handling by the speech understanding system to improve spoken dialogue systems,Caroline Bousquet-Vernhettes; Nadine Vigouroux,,,ehsd2003.txt
+1,2003,paper,Process discovery for evaluating dialogue strategies,Piroska Lendvai; Laura Maruster,,,ehsd2003.txt
+1,2003,paper,Multi-level error handling for tree based dialogue course management,Klaus Macherey; Oliver Bender; Hermann Ney,,,ehsd2003.txt
+1,2003,paper,Handling errors and determining confirmation strategies: an object-based approach,Michael McTear; Ian O'Neill; Philip Hanna; Xingkun Liu,,,ehsd2003.txt
+1,2003,paper,Dialogue management with weak speech recognition: a pragmatic approach,Florian Seydoux; Alex Trutnev; Martin Rajman,,,ehsd2003.txt
+1,2003,paper,Multi-modal and modality specific error handling in the GEMINI project,Yu-Fang H. Wang; Stefan W. Hamerich; Volker Schless,,,ehsd2003.txt
+1,2003,paper,User Interface Design for Spoken Dialog Systems,Mike Phillips,,,ehsd2003.txt
+1,2003,paper,Context Dependent Error Handling by a Three Layered Processing Model,Michael Streit,,,ehsd2003.txt

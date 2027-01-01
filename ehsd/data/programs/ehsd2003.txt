@@ -1,0 +1,31 @@
+# Error Handling 2003, held with INTERSPEECH 2003
+# source: https://www.isca-archive.org/ehsd_2003/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+When to start speaking, when to stop, and how | Herbert H. Clark {Herbert H. Clark Dblpeaxdhgf}
+User states, user strategies, and system performance: how to match the one with the other | Anton Batliner {Anton Batliner Dblpiixgbaf}; Christian Hacker {Christian Hacker Dblpcixiae}; Stefan Steidl {Stefan Steidl Dblpehxfjg}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}; Jürgen Haas {Jürgen Haas Dblpgjxdci}
+The error is the clue: breakdown in human-machine interaction | Bilyana Martinovsky; David Traum {David Traum Dblpeixcjdc}
+Dialogue patterns and misunderstandings | John Aberdeen {John Aberdeen Dblpcjxgdji}; Lisa Ferro {Lisa Ferro Dblpfbxgef}
+Dialogues with drawing | Atsushi Shimojima {Atsushi Shimojima Dblpjhxgiii}
+Audiovisual cues to uncertainty | Marc Swerts {Marc Swerts Dblpdixhjf}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Pashiera Barkhuysen {Pashiera Barkhuysen Dblpgbxebff}; Lennard van de Laar
+Comparison of "go back" implementations in VoiceXML | Masahiro Araki {Masahiro Araki Dblpjjxgjig}; Akihiko Kaga; Takuya Nishimoto {Takuya Nishimoto Dblpebxfjbi}
+Transcription and annotation of an apprenticeship corpus: application to the correction and self-correction strategies | Jean-Léon Bouraoui {Jean-Léon Bouraoui Dblpjhxfbgi}; Gwenael Bothorel {Gwenael Bothorel Dblpfdxhij}; Nadine Vigouroux {Nadine Vigouroux Dblpahxebfi}
+Error handling in spoken dialogue systems: toward corrective dialogue | Caroline Bousquet-Vernhettes {Caroline Bousquet-Vernhettes Dblpecxcggf}; Régis Privat {Régis Privat Dblpejxbcbi}; Nadine Vigouroux {Nadine Vigouroux Dblpahxebfi}
+Using dialog corrections to improve speech recognition | Marco Orlandi {Marco Orlandi Dblphhxghhd}; Christopher Culy {Christopher Culy Dblpfhxgaic}; Horacio Franco {Horacio Franco Dblpjfxgcec}
+Toward a taxonomy of communication errors | Tim Paek {Tim Paek Dblpjexeihj}
+Age effect on ASR performances: which dialogue recommendations for adaptive strategies | Régis Privat {Régis Privat Dblpejxbcbi}
+Can you read this well? Error handling in a translated messaging environment | Sherri Condon {Sherri Condon Dblpdjxghh}; Keith Miller
+Exploring human error handling strategies: implications for spoken dialogue systems | Gabriel Skantze {Gabriel Skantze Dblpfexdibc}
+Using knowledge-based scores for identifying best speech recognition hypothesis | Iryna Gurevych {Iryna Gurevych Dblpifxgcab}; Robert Porzel {Robert Porzel Dblppxrobertporzel}
+Using grammatical analysis to detect misrecognitions | Teresa Zollo
+Interaction modeling in the SmartKom system | Thomas Portele {Thomas Portele Dblpbbxbcjd}
+On the utility of decision-theoretic hidden subdialog | Tim Paek {Tim Paek Dblpjexeihj}; Eric Horvitz {Eric Horvitz Dblphxerichorvitz}
+The impact of response wording in error correction subdialogs | Julie Goldberg; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}; Katrin Kirchhoff {Katrin Kirchhoff Dblpcbxfadb}
+Prosodic synchrony for error management in human-computer interaction | Noriko Suzuki {Noriko Suzuki Dblpggxfcjc}; Yasuhiro Katagiri {Yasuhiro Katagiri Dblpdgxbefa}
+Recognition error handling by the speech understanding system to improve spoken dialogue systems | Caroline Bousquet-Vernhettes {Caroline Bousquet-Vernhettes Dblpecxcggf}; Nadine Vigouroux {Nadine Vigouroux Dblpahxebfi}
+Process discovery for evaluating dialogue strategies | Piroska Lendvai {Piroska Lendvai Dblpbixdaaa}; Laura Maruster {Laura Maruster Dblpfexbjce}
+Multi-level error handling for tree based dialogue course management | Klaus Macherey {Klaus Macherey Dblpaixbadb}; Oliver Bender {Oliver Bender Dblphexcgfh}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Handling errors and determining confirmation strategies: an object-based approach | Michael McTear {Michael McTear Dblpjbxdhdh}; Ian O'Neill {Ian O'Neill Dblpabxeegg}; Philip Hanna {Philip Hanna Dblpifxfgja}; Xingkun Liu {Xingkun Liu Dblpfhxecjd}
+Dialogue management with weak speech recognition: a pragmatic approach | Florian Seydoux {Florian Seydoux Dblpbfxbcgf}; Alex Trutnev {Alex Trutnev Dblpbbgxadag}; Martin Rajman {Martin Rajman Dblpiixgfdc}
+Multi-modal and modality specific error handling in the GEMINI project | Yu-Fang H. Wang {Yu-Fang H. Wang Dblpjgxejbf}; Stefan W. Hamerich {Stefan W. Hamerich Dblpgdxeagj}; Volker Schless {Volker Schless Dblpjcxffi}
+User Interface Design for Spoken Dialog Systems | Mike Phillips {Mike Phillips Dblpeaxgaie}
+Context Dependent Error Handling by a Three Layered Processing Model | Michael Streit {Michael Streit Dblphexgeh}

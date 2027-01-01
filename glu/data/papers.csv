@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Keynotes,,,,glu2017.txt
+1,2017,keynote,Binding through assemblies in the human brain: Recent data and models,Robert Legenstein,Keynotes,,glu2017.txt
+1,2017,keynote,"Recursion all the way: in Language, Action and Semantic Association",Katerina Pastra,Keynotes,,glu2017.txt
+1,2017,keynote,Towards Autonomous Language Learning,Emmanuel Dupoux,Keynotes,,glu2017.txt
+1,2017,session,Regular papers,,,,glu2017.txt
+1,2017,paper,Communication with Speech and Gestures: Applications of Recurrent Neural Networks to Robot Language Learning,Alexandre Antunes; Gabriella Pizzuto; Angelo Cangelosi,Regular papers,,glu2017.txt
+1,2017,paper,Towards a Knowledge Graph based Speech Interface,Ashwini Jaya Kumar; Sören Auer; Christoph Schmidt; Joachim Köhler,Regular papers,,glu2017.txt
+1,2017,paper,Relational Symbol Grounding through Affordance Learning: An Overview of the ReGround Project,Laura Antanas; Jesse Davis; Luc De Raedt; Amy Loutfi; Andreas Persson; Alessandro Saffiotti; Deniz Yuret; Ozan Arkan Can; Emre Unal; Pedro Zuidberg Dos Martires,Regular papers,,glu2017.txt
+1,2017,paper,Building a Multimodal Lexicon: Lessons from Infants' Learning of Body Part Words,Rana Abu-Zhaya; Amanda Seidl; Ruth Tincoff; Alejandrina Cristia,Regular papers,,glu2017.txt
+1,2017,paper,Sparse Autoencoder Based Semi-Supervised Learning for Phone Classification with Limited Annotations,Akash Kumar Dhaka; Giampiero Salvi,Regular papers,,glu2017.txt
+1,2017,paper,Partitioning of Posteriorgrams Using Siamese Models for Unsupervised Acoustic Modelling,Arvid Fahlström Myrman; Giampiero Salvi,Regular papers,,glu2017.txt
+1,2017,paper,Comparison of Effect of Speaker's Eye Gaze on Selection of Next Speaker between Native- and Second-Language Conversations,Koki Ijuin; Takato Yamashita; Tsuneo Kato; Seiichi Yamamoto,Regular papers,,glu2017.txt
+1,2017,paper,Language is Not About Language: Towards Formalizing the Role of Extra-Linguistic Factors in Human and Machine Language Acquisition and Communication,Okko Räsänen,Regular papers,,glu2017.txt
+1,2017,paper,SPEECH-COCO: 600k Visually Grounded Spoken Captions Aligned to MSCOCO Data Set,William Havard; Laurent Besacier; Olivier Rosec,Regular papers,,glu2017.txt
+1,2017,paper,Vision-based Active Speaker Detection in Multiparty Interaction,Kalin Stefanov; Jonas Beskow; Giampiero Salvi,Regular papers,,glu2017.txt
+1,2017,paper,Automatic Speaker's Role Classification With a Bottom-up Acoustic Feature Selection,Vered Silber-Varod; Anat Lerner; Oliver Jokisch,Regular papers,,glu2017.txt
+1,2017,paper,Analysis of Audio-Visual Features for Unsupervised Speech Recognition,Jennifer Drexler; James Glass,Regular papers,,glu2017.txt
+1,2017,paper,Visually Grounded Word Embeddings and Richer Visual Features for Improving Multimodal Neural Machine Translation,Jean-Benoit Delbrouck; Stéphane Dupont; Omar Seddati,Regular papers,,glu2017.txt
+1,2017,paper,Proposal of a Generative Model of Event-based Representations for Grounded Language Understanding,Simon Brodeur; Luca Celotti; Jean Rouat,Regular papers,,glu2017.txt
+1,2017,paper,Finding Regions of Interest from Multimodal Human-Robot Interactions,Pablo Azagra; Javier Civera; Ana C. Murillo,Regular papers,,glu2017.txt
+1,2017,paper,Enhancing Reference Resolution in Dialogue Using Participant Feedback,Todd Shore; Gabriel Skantze,Regular papers,,glu2017.txt
+1,2017,paper,"Interactive Robot Learning of Gestures, Language and Affordances",Giovanni Saponaro; Lorenzo Jamone; Alexandre Bernardino; Giampiero Salvi,Regular papers,,glu2017.txt
+1,2017,paper,Grounding Imperatives to Actions is Not Enough: A Challenge for Grounded NLU for Robots from Human-Human data,Julian Hough; Sina Zarriess; David Schlangen,Regular papers,,glu2017.txt
+1,2017,session,Organizers,,,,glu2017.txt
+1,2017,talk,Organizing committee,Giampiero Salvi (organizer); Jean Rouat (organizer); Stéphane Dupont (organizer),Organizers,,glu2017.txt

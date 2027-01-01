@@ -1,0 +1,21 @@
+# SMM 2018, held with INTERSPEECH 2018
+# source: https://www.isca-archive.org/smm_2018/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2018/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote speech |
+@keynote State of Mind Sensing from Speech: State of Matters and What Matters | Björn W. Schuller {Björn Schuller Dblpfexejde}
+@keynote Distinctive and overlapping neural correlates of music and speech | Shantala Hegde {Shantala Hegde Dblpdifxebbd}
+@session Chair's address |
+New directions in psychophysiology: A multidisciplinary perspective | Mayuri Duggirala {Mayuri Duggirala Dblpcexbbdgi}
+Acoustic cues of prosodic stability in the perceptual distinction between speech and singing | João Cabral {João Cabral Dblpccgxbjie}
+@session Detecting mental states from speech |
+Discriminating between High-Arousal and Low-Arousal Emotional States of Mind using Acoustic Analysis | Esther Ramdinmawii {Esther Ramdinmawii Dblpcbdxihca}; Vinay Kumar Mittal {Vinay Kumar Mittal Dblpggxbbcjh}
+Emotional Speech Classifier Systems: For Sensitive Assistance to support Disabled Individuals | Vishnu Vidyadhara Raju Vegesna {Vishnu Vidyadhara Raju Vegesna Dblpcbaxddgi}; Priyam Jain {Priyam Jain Dblpbfixedga}; Krishna Gurugubelli {Krishna Gurugubelli Dblpcbaxddff}; Anil Kumar Vuppala {Anil Kumar Vuppala Dblpbfxiegi}
+Analysis of Speech Emotions in Realistic Environments | Biswajit Dev Sarma {Biswajit Dev Sarma Dblpbcexjbdg}; Rohan Kumar Das {Rohan Kumar Das Dblpbfixebab}; Abhishek Dey {Abhishek Dey Dblpbdxfgbh}; Risto Haukioja {Risto Haukioja Dblpddhxafdd}
+Time-frequency spectral error for analysis of high arousal speech | P. Gangamohan {P. Gangamohan Dblphaxbbcjh}; Suryakanth V. Gangashetty {Suryakanth V. Gangashetty Dblpjcxeebj}; B. Yegnanarayana {B. Yegnanarayana Dblpedxbfge}
+CNN+LSTM Architecture for Speech Emotion Recognition with Data Augmentation | Caroline Etienne {Caroline Etienne Dblpcbfxedaa}; Guillaume Fidanza {Guillaume Fidanza Dblpcbfxeebd}; Andrei Petrovskii {Andrei Petrovskii Dblpcbfxecjf}; Laurence Devillers {Laurence Devillers Dblpcaxedbb}; Benoit Schmauch {Benoit Schmauch Dblpcbfxeefc}
+@session Effect of music and audio on mental states |
+Task-Independent EEG based Subject Identification using Auditory Stimulus | Vinothkumar D. {Vinothkumar D. Dblpdifxeabe}; Mari Ganesh Kumar {Mari Ganesh Kumar Dblpcabxhcfa}; Abhishek Kumar {Abhishek Kumar Dblpghxgbii}; Hitesh Gupta {Hitesh Gupta Dblpbdgxfgfe}; M. S. Saranya {M. S. Saranya Dblpbfixebbf}; Mriganka Sur {Mriganka Sur Dblpgbxcdbf}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}
+A component-based approach to study the effect of Indian music on emotions | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac}; Arpan Pal {Arpan Pal Dblpbdxbgaf}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}; R. Aravind {R. Aravind Dblpaexcdge}
+@session Organizers |
+@talk Organizing committee | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]; Suryakanth V. Gangashetty {Suryakanth V. Gangashetty Dblpjcxeebj} [organizer]; Balamuralidhar P {Balamuralidhar P Dblpbbxibf} [organizer]; Sunil Kumar Kopparapu {Sunil Kumar Kopparapu Dblpejxgcdj} [organizer]

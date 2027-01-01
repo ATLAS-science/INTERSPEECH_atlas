@@ -1,0 +1,20 @@
+# SMM 2023, held with INTERSPEECH 2023
+# source: https://www.isca-archive.org/smm_2023/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2023/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote speech 1 |
+@keynote Into the prosodic dimension: Finding meaning in the non-lexical aspects of speech | Catherine Lai {Catherine Lai Dblpgfxeaa}
+@session Session 1: Influencing and assessing human productivity through audio signals |
+Teamwork Quality Prediction Using Speech-Based Features | Martín Meza {Martín Meza Dblpdifxeaji}; Lara Gauder {Lara Gauder Dblpcghxccda}; Lautaro Estienne {Lautaro Estienne Dblpdecxhfbe}; Ricardo Barchi {Ricardo Barchi Dblpdifxdjif}; Agustín Gravano {Agustín Gravano Dblpijxghha}; Pablo Riera {Pablo Riera Dblpcghxcddg}; Luciana Ferrer {Luciana Ferrer Dblpgdxdbdc}
+Coding Music For No Stress Learning | Jasmina Maric {Jasmina Maric Dblpcdfxjcgd}; Lekshmi Murali Rani {Lekshmi Murali Rani Dblpdhdxjfif}
+@session Session 2: Speech Production |
+Voice source correlates of acted male speech emotions | João P. Cabral {João P Cabral Dblpfjxjcdf}; D. Govind {D. Govind Dblpehxjcda}
+Comparison of acoustic-to-articulatory and brain-to-articulatory mapping during speech production using ultrasound tongue imaging and EEG | Tamás Gábor Csapó {Tamás Gábor Csapó Dblpcexieca}; Frigyes Viktor Arthur {Frigyes Viktor Arthur Dblpcjbxehjj}; Péter Nagy {Péter Nagy Dblpgixebff}; Ádám Boncz {Ádám Boncz Dblpdejxbage}
+@session Keynote speech 2 |
+@keynote Investigating auditory cognition with natural speech and music | Giovanni M. Di Liberto {Giovanni M. Di Liberto Dblpbdcxjafh}
+@session Session 3: Assessment of personality traits and mental states through speech |
+Apparent personality prediction from speech using expert features and wav2vec 2.0 | Germán Barchi {Germán Barchi Dblpdfjxddha}; Leonardo Pepino {Leonardo Pepino Dblpcghxccjb}; Lara Gauder {Lara Gauder Dblpcghxccda}; Lautaro Estienne {Lautaro Estienne Dblpdecxhfbe}; Martín Meza {Martín Meza Dblpdifxeaji}; Pablo Riera {Pablo Riera Dblpcghxcddg}; Luciana Ferrer {Luciana Ferrer Dblpgdxdbdc}
+Harnessing Speech Technology for Mental Health Assessment and Detection | Chitralekha Bhat {Chitralekha Bhat Dblpbfhxhbfg}; Sunil Kumar Kopparapu {Sunil Kumar Kopparapu Dblpejxgcdj}
+Voice Technology to Identify Fatigue from Japanese Speech | Raymond Brueckner {Raymond Brueckner Dblpdjxcbbd}; Misa Takegami {Misa Takegami Dblpdadxgdbf}; Namhee Kwon {Namhee Kwon Dblpcjxefda}; Nate Blaylock {Nate Blaylock Dblpcfxcabi}; Vinod Subramanian {Vinod Subramanian Dblpcadxdeeb}; Eri Kiyoshige {Eri Kiyoshige Dblpdifxdjee}; Soshiro Ogata {Soshiro Ogata Dblpbjdxighg}; Yuriko Nakaoku {Yuriko Nakaoku Dblpdadxgfij}; Henry O'Connell {Henry O'Connell Dblpcfbxfgif}; Kunihiro Nishimura {Kunihiro Nishimura Dblpegxbcc}
+@session Organizers |
+@talk Organizing committee | Meghna Pandharipande {Meghna A Pandharipande Dblpdbxjceg} [organizer]; João P Cabral {João P Cabral Dblpfjxjcdf} [organizer]; Venkata S Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]; Subhrojyoti Chaudhuri {Subhrojyoti Chaudhuri Dblpdifxebab} [organizer]

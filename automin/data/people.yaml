@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aakash-bhatnagar-dblpdbixjdhe, dblp: "318/9374"}
+  - {id: name:anja-nedoluzhko-dblpibxibff, dblp: "81/8155"}
+  - {id: name:anna-andreeva-dblpbicxghad, dblp: "182/6703"}
+  - {id: name:anna-lapidus-dblpddcxbdae, dblp: "332/1304"}
+  - {id: name:atsuki-yamaguchi-dblpcggxcica, dblp: "266/2820"}
+  - {id: name:barry-haddow-dblpbcxfjbf, dblp: "12/5915"}
+  - {id: name:dipankar-das-dblpeixdbiayb, dblp: "48/3180-1"}
+  - {id: name:felix-schneider-dblpcajxfhji, dblp: "209/5798"}
+  - {id: name:francesco-ignazio-re-dblpebaxfeaj, dblp: "410/5409"}
+  - {id: name:gaku-morio-dblpcbixagib, dblp: "218/0681"}
+  - {id: name:hiroaki-ozaki-dblpgaxchja, dblp: "60/2790"}
+  - {id: name:kartik-shinde-dblpdccxbjfc, dblp: "322/1952"}
+  - {id: name:ken-ichi-yokote-dblpbbhxeige, dblp: "117/4864"}
+  - {id: name:kenji-nagamatsu-dblphexhidb, dblp: "74/7831"}
+  - {id: name:liana-mikaelyan-dblpcdfxaejb, dblp: "235/0491"}
+  - {id: name:matus-zilinec-dblpcggxicce, dblp: "266/8224"}
+  - {id: name:muskaan-singh-dblpcejxefed, dblp: "249/4543"}
+  - {id: name:nidhir-bhavsar-dblpdbixjeih, dblp: "318/9487"}
+  - {id: name:olga-iakovenko-dblpdijxeebb, dblp: "389/4411"}
+  - {id: name:ondrej-bojar-dblphdxdajh, dblp: "73/3097"}
+  - {id: name:palash-nandi-dblpdcfxigaa, dblp: "325/8600"}
+  - {id: name:parth-mahajan-dblpciixagdf, dblp: "288/0635"}
+  - {id: name:philip-williams-dblpdaxdhji, dblp: "30/3798"}
+  - {id: name:sebastian-stuker-dblpbfxbiah, dblp: "15/1807"}
+  - {id: name:tirthankar-ghosal-dblpcbfxdfja, dblp: "215/3590"}
+  - {id: name:umang-sharma-dblpbfaxbjae, dblp: "150/1904"}
+  - {id: name:vijay-parthasarathy-dblpadxfbeb, dblp: "03/5141"}

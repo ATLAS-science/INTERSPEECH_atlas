@@ -1,0 +1,32 @@
+# Feedback Behaviors 2012, held with INTERSPEECH 2012
+# source: https://www.isca-archive.org/fbid_2012/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynote Papers |
+@keynote When do we say ‘mhmm’?: backchannel feedback in dialogue | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+@keynote Machines don't listen (but neither do people) | Graham D. Bodie {Graham D. Bodie Dblpefxiidd}
+@session Regular Papers |
+Feedback in adaptive interactive storytelling | Timo Baumann {Timo Baumann Dblpccxhfbh}
+Beyond back-channels: a three-step model of grounding in face-to-face dialogue | Janet Beavin Bavelas {Janet Beavin Bavelas Dblpdexhfbj}; Peter De Jong {Peter De Jong Dblpigxfhhi}; Harry Korman; Sara Smock Jordan
+Adapting language production to listener feedback behaviour | Hendrik Buschmeier {Hendrik Buschmeier Dblpjixhdjh}; Stefan Kopp {Stefan Kopp Dblphexbdca}
+Effect of linguistic contents on human estimation of internal state of dialog system users | Yuya Chiba {Yuya Chiba Dblpbcaxgeja}; Masashi Ito {Masashi Ito Dblpchxbhfe}; Akinori Ito {Akinori Ito Dblpegxccih}
+A survey on evaluation metrics for backchannel prediction models | Iwan de Kok {Iwan de Kok Dblpdexgiac}; Dirk Heylen {Dirk Heylen Dblpebxeije}
+3 rd party observer gaze during backchannels | Jens Edlund {Jens Edlund Dblpbaxdaia}; Mattias Heldner {Mattias Heldner Dblpiexggca}; Anna Hjalmarsson {Anna Hjalmarsson Dblpafxchh}
+Feedback and activity in dialogue: signals or symptoms? | Andrew Gargett {Andrew Gargett Dblpgcxibfi}
+Listener's responses during storytelling in French conversation | Mathilde Guardiola {Mathilde Guardiola Dblpgjxibfe}; Roxane Bertrand {Roxane Bertrand Dblpdhxhefg}; Robert Espesser {Robert Espesser Dblphjxhdei}; Stéphane Rauzy {Stéphane Rauzy Dblpdixbebh}
+Crowdsourcing backchannel feedback: understanding the individual variability from the crowds | Lixing Huang {Lixing Huang Dblpadxbfeh}; Jonathan Gratch {Jonathan Gratch Dblphbxdjbb}
+Can we predict who in the audience will ask what kind of questions with their feedback behaviors in poster conversation? | Tatsuya Kawahara {Tatsuya Kawahara Dblpjcxgdf}; Takuma Iwatate {Takuma Iwatate Dblpbcexjcac}; Takanori Tsuchiya; Katsuya Takanashi {Katsuya Takanashi Dblpejxeacd}
+Evaluating a minimally invasive laboratory architecture for recording multimodal conversational data | Spyros Kousidis {Spyros Kousidis Dblpbexjcde}; Thies Pfeiffer {Thies Pfeiffer Dblpifxbcgi}; Zofia Malisz {Zofia Malisz Dblpbexbhec}; Petra Wagner {Petra Wagner Dblpecxjcdi}; David Schlangen {David Schlangen Dblpbbxbbij}
+The temporal relationship between feedback and pauses: a pilot study | Kristina Lundholm Fors {Kristina Lundholm Fors Dblpcafxijfe}
+Cues to perceived functions of acted and spontaneous feedback expressions | Daniel Neiberg {Daniel Neiberg Dblpcfxiedd}; Joakim Gustafson {Joakim Gustafson Dblpcixgdhg}
+Exploring the implications for feedback of a neurocognitive theory of overlapped speech | Daniel Neiberg {Daniel Neiberg Dblpcfxiedd}; Joakim Gustafson {Joakim Gustafson Dblpcixgdhg}
+Paralinguistic behaviors in dialog as a continuous process | David G. Novick {David G. Novick Dblphixdeib}
+Empathy and feedback in conversations about felt experience | Nicola Plant {Nicola Plant Dblpbcixjdef}; Patrick G. T. Healey {Patrick G. T. Healey Dblpdfxfcch}
+Cofee - toward a multidimensional analysis of conversational feedback, the case of French language | Laurent Prévot {Laurent Prévot Dblpbgxdbfg}; Roxane Bertrand {Roxane Bertrand Dblpdhxhefg}
+Investigating the influence of pause fillers for automatic backchannel prediction | Stefan Scherer {Stefan Scherer Dblpgaxfddg}; Derya Ozkan {Derya Ozkan Dblphaxdech}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}
+A testbed for examining the timing of feedback using a map task | Gabriel Skantze {Gabriel Skantze Dblpfexdibc}
+Clarification questions with feedback | Svetlana Stoyanchev {Svetlana Stoyanchev Dblpjjxhfbg}; Alex Liu {Alex Liu Dblpbcbxbdei}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+Acoustic, morphological, and functional aspects of “yeah/ja” in Dutch, English and German | Jürgen Trouvain {Jürgen Trouvain Dblpcdxggai}; Khiet P. Truong {Khiet P. Truong Dblpcgxfgge}
+Possible lexical cues for backchannel responses | Nigel G. Ward {Nigel G. Ward Dblpfdxjccj}
+Visualizations supporting the discovery of prosodic contours related to turn-taking | Nigel G. Ward {Nigel G. Ward Dblpfdxjccj}; Joshua L. McCartney
+Where in dialog space does uh-huh occur? | Nigel G. Ward {Nigel G. Ward Dblpfdxjccj}; David G. Novick {David G. Novick Dblphixdeib}; Alejandro Vega {Alejandro Vega Dblpabxjcda}
+Listener head gestures and verbal feedback expressions in a distraction task | Marcin Włodarczak {Marcin Włodarczak Dblpggxbagej}; Hendrik Buschmeier {Hendrik Buschmeier Dblpjixhdjh}; Zofia Malisz {Zofia Malisz Dblpbexbhec}; Stefan Kopp {Stefan Kopp Dblphexbdca}; Petra Wagner {Petra Wagner Dblpecxjcdi}

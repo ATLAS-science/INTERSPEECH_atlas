@@ -1,0 +1,10 @@
+# LTLT 2016, held with INTERSPEECH 2016
+# source: https://www.isca-archive.org/ltlt_2016/ (read 2027-01-01)
+# source: https://www.isca-archive.org/ltlt_2016/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+Visualization of Mandarin Chinese Tone Production of Japanese L2 Learners for evaluation | Nicolas Loerbroks {Nicolas Loerbroks Dblpdibxjghf}; Yue Sun {Yue Sun Dblpgjxecei}; Yoshinori Sagisaka {Yoshinori Sagisaka Dblpcbxbcci}; Jinsong Zhang {Jinsong Zhang Dblpfgxhciyb}
+A Left Turn: Automated Feedback and Activity Generation for Student Writers | Jill Burstein {Jill Burstein Dblpbixgbgj}; Beata Beigman Klebanov {Beata Beigman Klebanov Dblpkxbeatabeigmanklebanov}; Norbert Elliot {Norbert Elliot Dblpbcgxcffa}; Hillary Molloy {Hillary Molloy Dblpcadxjcef}
+Automating Multi-Level Annotations of Orthographic Properties of German Words and Children’s Spelling Errors | Ronja Laarmann-Quante {Ronja Laarmann-Quante Dblpbifxjhgj}
+Perception of L2 Mandarin tones by L1Swedish learners at three proficiency levels | Yasuko Nagano-Madsen {Yasuko Nagano-Madsen Dblpaixjddg}; Xinzheng Wan {Xinzheng Wan Dblpcahxjgag}
+@session Organizers |
+@talk Organizing committee | Kay Berkling {Kay Berkling Dblpgexbhjd} [organizer]; Keelan Evanini {Keelan Evanini Dblphcxiaff} [organizer]; David Suendermann-Oeft {David Suendermann-Oeft Dblpjcxfaid} [organizer]

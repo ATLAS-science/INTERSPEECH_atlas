@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Overview Paper,,,,automin2021.txt
+1,2021,paper,Overview of the First Shared Task on Automatic Minuting (AutoMin) at Interspeech 2021,Tirthankar Ghosal; Ondřej Bojar; Muskaan Singh; Anja Nedoluzhko,Overview Paper,,automin2021.txt
+1,2021,session,System Description Papers,,,,automin2021.txt
+1,2021,paper,Team ABC @ AutoMin 2021: Generating Readable Minutes with a BART-based Automatic Minuting Approach,Kartik Shinde; Nidhir Bhavsar; Aakash Bhatnagar; Tirthankar Ghosal,System Description Papers,,automin2021.txt
+1,2021,paper,Team AutoMinuters @ AutoMin 2021: Leveraging state-of-the-art Text Summarization model to Generate Minutes using Transfer Learning,Parth Mahajan; Muskaan Singh; Harpreet Singh,System Description Papers,,automin2021.txt
+1,2021,paper,Team Hitachi @ AutoMin 2021: Reference-free Automatic Minuting Pipeline with Argument Structure Construction over Topic-based Summarization,Atsuki Yamaguchi; Gaku Morio; Hiroaki Ozaki; Ken-ichi Yokote; Kenji Nagamatsu,System Description Papers,,automin2021.txt
+1,2021,paper,Team JU_PAD @ AutoMin 2021: MoM Generation from Multiparty Meeting Transcript,Sarthak Pan; Palash Nandi; Dipankar Das,System Description Papers,,automin2021.txt
+1,2021,paper,Team Matus and Francesco @ AutoMin 2021: Towards Neural Summarization of Meetings,Matúš Žilinec; Francesco Ignazio Re,System Description Papers,,automin2021.txt
+1,2021,paper,Team MTS @ AutoMin 2021: An Overview of Existing Summarization Approaches and Comparison to Unsupervised Summarization Techniques,Olga Iakovenko; Anna Andreeva; Anna Lapidus; Liana Mikaelyan,System Description Papers,,automin2021.txt
+1,2021,paper,Team Symantlytical @ AutoMin 2021: Generating Readable Minutes with GPT-2 and BERT-based Automatic Minuting Approach,Amitesh Garg; Muskaan Singh,System Description Papers,,automin2021.txt
+1,2021,paper,Team The Turing TESTament @ AutoMin 2021: A Pipeline based Approach to Generate Meeting Minutes Using TOPSIS,Umang Sharma; Muskaan Singh; Harpreet Singh,System Description Papers,,automin2021.txt
+1,2021,paper,Team UEDIN @ AutoMin 2021: Creating Minutes by Learning to Filter an Extracted Summary,Philip Williams; Barry Haddow,System Description Papers,,automin2021.txt
+1,2021,paper,Team Zoom @ AutoMin 2021: Cross-domain Pretraining for Automatic Minuting,Felix Schneider; Sebastian Stüker; Vijay Parthasarathy,System Description Papers,,automin2021.txt
+1,2021,session,Organizers,,,,automin2021.txt
+1,2021,talk,Organizing committee,Tirthankar Ghosal (organizer); Ondřej Bojar (organizer); Muskaan Singh (organizer); Anja Nedoluzhko (organizer),Organizers,,automin2021.txt

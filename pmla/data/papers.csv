@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,session,Invited Papers,,,,pmla2002.txt
+1,2002,invited,Pronunciation issues in text-to-speech synthesis,Paul Taylor,Invited Papers,,pmla2002.txt
+1,2002,invited,Factors affecting the pronunciation of a second language,James Flege,Invited Papers,,pmla2002.txt
+1,2002,invited,Implicit pronunciation modelling in ASR,Thomas Hain,Invited Papers,,pmla2002.txt
+1,2002,session,Regular Papers,,,,pmla2002.txt
+1,2002,paper,Which predictability measures affect content word durations?,Alan Bell; Michelle L. Gregory; Jason M. Brenier; Daniel Jurafsky; Ayako Ikeno; Cynthia Girand,Regular Papers,,pmla2002.txt
+1,2002,paper,Automatic alignment of map task dialogs using WFSTs,Diamantino Caseiro; F. M. Silva; Isabel Trancoso; C. Viana,Regular Papers,,pmla2002.txt
+1,2002,paper,Modeling pronunciation variation for Cantonese speech recognition,Patgi Kam; Tan Lee,Regular Papers,,pmla2002.txt
+1,2002,paper,Modeling pronunciation variation for ASR: Comparing criteria for rule selection,J. M. Kessens; Helmer Strik; Catia Cucchiarini,Regular Papers,,pmla2002.txt
+1,2002,paper,Symbolic speaker adaptation for pronunciation modeling,Kyung-Tak Lee; Lynette Melnar; Jim Talley,Regular Papers,,pmla2002.txt
+1,2002,paper,A syllable based approach for improved recognition of spoken names,Abhinav Sethy; Shrikanth Narayanan; S. Parthasarthy,Regular Papers,,pmla2002.txt
+1,2002,paper,Unsupervised pronunciation adaptation for off-line transcription of Japanese lecture speeches,Daniel Willett; Erik McDermott; Shigeru Katagiri,Regular Papers,,pmla2002.txt
+1,2002,paper,Modeling pronunciation variation in conversational speech using prosody,Mari Ostendorf; Rebecca Bates,Regular Papers,,pmla2002.txt
+1,2002,paper,Pinpointing pronunciation errors in children's speech: examining the role of the speech recognizer,Maxine Eskenazi; Gary Pelton,Regular Papers,,pmla2002.txt
+1,2002,paper,On the road to improved lexical confusability metrics,Eric Fosler-Lussier; Ingunn Amdal; Hong-Kwang Jeff Kuo,Regular Papers,,pmla2002.txt
+1,2002,paper,Modelling pronunciation variability for ASR tasks,Serguei Koval; Natalia Smirnova; Mikhail Khitrov,Regular Papers,,pmla2002.txt
+1,2002,paper,Pronunciation variation modelling in a model of human word recognition,Odette Scharenborg; Lou Boves,Regular Papers,,pmla2002.txt
+1,2002,paper,Modelling phonological rules through linguistic hierarchies,Stephanie Seneff; Chao Wang,Regular Papers,,pmla2002.txt
+1,2002,paper,"Improved pronunciation modeling by properly integrating better approaches for baseform generation, ranking and pruning",Ming-yi Tsai; Fu-chiang Chou; Lin-shan Lee,Regular Papers,,pmla2002.txt
+1,2002,paper,"Lexicon adaptation for LVCSR: Speaker idiosyncracies, non-native speakers, and pronunciation choice",Wayne Ward; Holly Krech; Xiuyang Yu; Keith Herold; George Figgs; Ayako Ikeno; Daniel Jurafsky; William Byrne,Regular Papers,,pmla2002.txt
+1,2002,paper,Investigating syllabic structure and its variation in speech from French radio interviews,Martine Adda-Decker; Philippe Boula de Mareüil; Gilles Adda; Lori Lamel,Regular Papers,,pmla2002.txt
+1,2002,paper,A novel approach to unsupervised grapheme-to-phoneme conversion,Jerome R. Bellegarda,Regular Papers,,pmla2002.txt
+1,2002,paper,Pronunciation modeling using a finite-state transducer representation,Timothy J. Hazen; I. Lee Hetherington; Han Shu; Karen Livescu,Regular Papers,,pmla2002.txt
+1,2002,paper,Discriminative optimization of the lexical model,Hauke Schramm; Peter Beyerlein,Regular Papers,,pmla2002.txt
+1,2002,paper,Pronunciation modeling and lexical adaptation using small training sets,Louis ten Bosch; Nick Cremelie,Regular Papers,,pmla2002.txt
+1,2002,paper,Measuring the quality of pronunciation dictionaries,Matthias Wolff; Matthias Eichner; Rüdiger Hoffmann,Regular Papers,,pmla2002.txt
+1,2002,paper,Pronunciation variation modeling for asr: large improvements are possible but small ones are likely,Qian Yang; Jean-Pierre Martens; Pieter-Jan Ghesquiere; Dirk Van Compernolle,Regular Papers,,pmla2002.txt

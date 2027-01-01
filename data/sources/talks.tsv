@@ -1,0 +1,197 @@
+# year	kind	title	people. From the printed programmes and the web sites of the conferences (read 2027-01-01).
+2006	keynote	What a Study of Sound Can Tell Us About Human Speech Perception (and Suggest About Machine Recognition)	John J. Ohala#64/7162
+2006	keynote	Creating Speech Interfaces for Mass Market Applications	Michael Phillips#97/1802
+2006	keynote	Statistical language learning in human infants and adults	Elissa L. Newport#94/3089
+2006	keynote	Speech Recognition: The Unfinished Agenda	Raj Reddy#r/RajReddy
+2022	keynote	David V.S. Goliath: the Art of Leaderboarding in the Era of Extreme-Scale Neural Models	Yejin Choi#89/579-1
+2022	keynote	Blurring the Line Between Human and Computer-Generated Speech: Opportunities and Challenges	Rupal Patel#78/5199
+2022	keynote	Representations and Geometry for Multimodal Learning	Daniel D. Lee#38/5967
+2022	invited	Summarizing Conversations: From Meetings to Social Media Chats	Nancy F. Chen#84/8761
+2022	invited	Speech Synthesis in Conversational AI	Esther Klabbers#22/3972
+2022	invited	Emotion and Affective Speech Processing/Technology	Theodora Chaspari#59/10649
+2022	invited	Machine Learning for Speech-Based Health Analysis: State-of-the-art and Future Challenges	Nicholas Cummins#79/10648
+2022	invited	Current Trends in Diarization	Leibny Paola Garcia Perera#23/4175
+2022	invited	Privacy in Speech Technology	Tom Bäckström#43/3827
+2024	invited	Second language (L2) speech and perception	Ann R. Bradlow#14/7153
+2024	invited	Paralinguistics: Past and Present	Anton Batliner#88/6105
+2024	invited	Zero-shot text-to-speech	Zhizheng Wu#29/8054-1
+2024	invited	Visually grounded speech models	David Harwath#120/7177
+2024	invited	Development of Spoken Language Models	Hung-yi Lee#81/8056
+2024	invited	Novel architecture for ASR	Rohit Prabhavalkar#87/8758
+2024	invited	Automatic Emotion Detection/Recognition	Carlos Busso#87/5752
+2024	invited	Neural Speech Assessment Metrics	Yu Tsao#66/7146-1
+2024	invited	Toward speech and audio foundation models	Shinji Watanabe#39/3245-1
+2024	invited	Current Trends in Speaker Anonymization and Deepfake Detection	Junichi Yamagishi#87/3979
+2024	invited	Deep learning based speech enhancement	Timo Gerkmann#57/44
+2024	invited	Self-supervised based speaker recognition	Themos Stafylakis#18/1739
+2024	invited	Multilingual Speech Representations	Bhuvana Ramabhadran#39/1849
+2025	invited	Advances in dynamical models of speech: frontiers and applications	Sam Kirkham#199/1418
+2025	invited	Spoken language biomarkers for neurodegenerative diseases	Melanie Jouaiti#301/0219
+2025	invited	Towards more fair and inclusive speech technology	Odette Scharenborg#87/1365
+2025	invited	Bridging speech science and technology for language varieties and low-resourced languages	Barbara Schuppler#99/9229
+2025	invited	Paralinguistic modeling in real-world environments: approaches and applications	Emily Mower Provost#58/4610
+2025	invited	Assistive Oral Communication Technology	Yu Tsao#66/7146-1
+2025	invited	Recent Advances and Future Directions in Voice Conversion	Tomoki Toda#85/741
+2025	invited	Conversational Agent: Towards Building Collaborative Partners	Dong Yu#71/4598-1
+2025	invited	Advances in Conversational Speech Recognition	Marc Delcroix#49/6434
+2026	invited	Generalizable Speech Emotion Recognition: Strategies and Trends	Chi-Chun Lee#99/8062
+2026	invited	Monaural Speech Enhancement: From Shallow Networks to Speech Foundation Models	Sabato Marco Siniscalchi#58/6344
+2026	invited	Pronunciation Diversity	Farhat Jabeen#173/6495
+2026	invited	Low-Resource Speech Synthesis: What Have We Solved, and What Remains?	Sakriani Sakti#71/3717
+2026	invited	Recent advances in speech language model for ASR	Jinyu Li#87/4873-1
+2026	invited	Clinically meaningful speech representations	Vikram Ramanarayanan#33/9231
+2026	invited	Low-Resource & Endangered Language Speech Processing	Tatsuya Kawahara#92/635
+2026	invited	Navigating the Conversational Uncanny Valley: State-of-the-Art, Challenges, and Benchmarks	Bhuvana Ramabhadran#39/1849
+2026	invited	Beyond Text-to-Music: Control, Agency, and Evaluation in Generative Audio	Lauri Juvela#158/4213
+2002	tutorial	Collecting Data on Speech Sounds of the World's Languages	Peter Ladefoged#33/7169
+2002	tutorial	Adaptive Methods for Speech and Speaker Recognition	Jean-Claude Junqua#51/4958;Roland Kuhn#23/6879
+2002	tutorial	Automatic Speech Recognition for Wireless Mobile Devices	Richard C. Rose#80/310;S. Parthasarathy#67/5124
+2002	tutorial	Prosody and Prosodic Models	Chilin Shih#95/4198;Greg Kochanski#57/2088
+2002	tutorial	Psychoacoustics	Brian C. J. Moore#43/3221
+2002	tutorial	Weighted Finite-State Transducers in Speech & Language Processing	Mehryar Mohri#03/5448;Michael Riley#73/924
+2003	tutorial	The State of the Art in Language Modeling	Joshua Goodman#g/JoshuaGoodman
+2003	tutorial	Introduction to VoiceXML – The Markup Language for Web-based Voice Applications	James A. Larson#34/655
+2003	tutorial	Adaptive Learning: Technology and Challenges for ASR and Spoken Language Understanding	Giuseppe Riccardi#27/1313;Dilek Hakkani-Tür#h/DilekZHakkaniTur;Gökhan Tür#24/4469
+2003	tutorial	Markup Languages VoiceXML and SALT	Felix Burkhardt#24/368;Christel Müller#32/6546;Jin Liu#01/2537-12
+2003	tutorial	Conversational and Multimodal User Interaction	David Nahamoo#64/6598;T. V. Raman#r/TVRaman
+2003	tutorial	Tools for Annotating Natural Interactivity Corpora	Niels Ole Bernsen#b/NielsOleBernsen;Mykola Kolodnytsky#95/2567;Laila Dybkjær#69/2491
+2005	tutorial	Languages for Developing Multimodal Applications	James A. Larson#34/655
+2005	tutorial	VoIP Technology and Speech Applications	Gerald Karam#00/3202;Giuseppe Di Fabbrizio#76/1870
+2005	tutorial	Usability Theory and Practice in Speech-Based Interaction System Design	Fang Chen#52/488-1;Kristiina Jokinen#62/119
+2005	tutorial	Visions, Technology and Business of Conversational Machines	Roberto Pieraccini#70/1276;Mazin Gilbert#37/2028
+2005	tutorial	Forensic Speech Science	Anders Eriksson#87/4141;Andrzej Drygajlo#29/2429
+2005	tutorial	Building Synthetic Voices	Alan W. Black#b/AlanWBlack
+2006	tutorial	Microphone Array Processing and Source Separation for Speech Enhancement and Recognition	Bhiksha Raj#60/3996;Paris Smaragdis#03/4048;Michael L. Seltzer#69/172
+2006	tutorial	Speech Under Stress	John H. L. Hansen#85/2699
+2006	tutorial	Speech and Language Processing Over the WWW	Mazin Gilbert#37/2028
+2006	tutorial	A Survey Of Robust Speech Recognition Techniques	Jasha Droppo#81/9327
+2006	tutorial	Nonspectral Features for Speech Processing	B. Yegnanarayana#43/1564
+2006	tutorial	Music Information Retrieval	Thomas Kemp#72/5030;Jana Eggink#64/4053
+2007	tutorial	Voice Quality in Vocal Communication	Christophe d'Alessandro#30/5552
+2007	tutorial	The Modulation Spectrum and Its Application to Speech Science and Technology	Les Atlas#25/2520;Steven Greenberg#66/6806;Hynek Hermansky#70/158
+2007	tutorial	Spoken Language Processing by Mind and Machine	Roger K. Moore#25/678;Anne Cutler#69/1478
+2007	tutorial	Processing Morphologically-Rich Languages	Katrin Kirchhoff#21/5031;Ruhi Sarikaya#68/5953
+2007	tutorial	Voice Transformation	Yannis Stylianou#14/1209
+2007	tutorial	A Mathematical Theory of Speech Signals (Beyond the Linear Model)	Gernot Kubin#81/3989;Erhard Rank#57/5718
+2007	tutorial	Talking to Computers: from Speech Sounds to Human Computer Interaction	Giuseppe Riccardi#27/1313;Sebastian Varges#73/4442
+2007	tutorial	Machine Learning for Text and Speech Processing	Antal van den Bosch#b/AvdBosch;Walter Daelemans#d/WalterDaelemans
+2008	tutorial	Speech Recognition on Mobile Devices: Distributed and Embedded Solutions	Zheng-Hua Tan#39/4898;Miroslav Novak#51/4378
+2008	tutorial	History, Hardware and Sound Processing for the Bionic Ear	David B. Grayden#14/1000
+2008	tutorial	Modelling speech production: Insights from speech errors and neurogenic speech disorders	Alain Marchal#56/7351
+2008	tutorial	Speech Recognition by Mind and Machine	Anne Cutler#69/1478;Roger K. Moore#25/678
+2008	tutorial	Forensic Speaker Comparison – Likelihood Ratios – As Not Seen on TV	Yuko Kinoshita#51/9235;Geoffrey Stewart Morrison#31/8808;Daniel Ramos#15/1367-1
+2008	tutorial	Voice User Interface Design in Commercial Speech Applications	Robert Dale#92/5943
+2010	tutorial	Discriminative Training — Fundamentals and Applications	Chin-Hui Lee#60/826-1
+2010	tutorial	Conditional Random Fields and Direct Decoding for Speech and Language Processing	Eric Fosler-Lussier#80/6326;Geoffrey Zweig#z/GeoffreyZweig
+2010	tutorial	Kernel Engineering for Fast and Easy Design of Natural Language Applications	Alessandro Moschitti#54/2140
+2010	tutorial	Foundations of Statistical Machine Translation: Past, Present and Future	Taro Watanabe#50/4741
+2010	tutorial	Mobile Voice Search	Mazin Gilbert#37/2028;Alex Acero#a/AlexAcero
+2010	tutorial	Meeting Recognition	Thomas Hain#46/1798;Steve Renals#33/3792
+2010	tutorial	Speech and Language Technology for Linguists and other Human Scientists	Daniel Hirst#35/7023
+2010	tutorial	Multilingual Speech Processing — Rapid Language Adaptation Tools and Technologies	Tanja Schultz#s/TanjaSchultz;Alan W. Black#b/AlanWBlack
+2010	tutorial	Medical Speech Processing — Pathologies, Treatment Assistance, Clinical Trials	Elmar Nöth#30/1288;Tobias Bocklet#92/1549
+2011	tutorial	More than Words Can Say: Prosodic Analysis Techniques and Applications	Andrew Rosenberg#21/6080
+2011	tutorial	Pitch Estimation: Advances and Speech Applications	Mads Græsbøll Christensen#69/5399
+2011	tutorial	Functional Data Analysis for Speech Research	Michele Gubian#03/8945
+2011	tutorial	Registers and Resonances in Singing	Joe Wolfe#87/9234;John Smith#96/3481;Maëva Garnier#31/9236
+2011	tutorial	Building an Open Vocabulary ASR System using Open Source Software	Stefan Hahn#88/8162;David Rybach#44/1886
+2011	tutorial	Learning with Rich Prior Knowledge	João Graça#99/2806;Gregory Druck#66/4867;Kuzman Ganchev#43/5339
+2011	tutorial	Blind Speech Separation based on Independent Component Analysis and Sparse Component Analysis	Shoji Makino#31/6801;Hiroshi Sawada#85/415
+2011	tutorial	Low-dimensional speech representation based on Factor Analysis and its applications	Najim Dehak#18/2810;Stephen Shum#20/2788-1
+2011	tutorial	Spoken Query Understanding	Xiao Li#66/2069-6;Gökhan Tür#24/4469
+2011	tutorial	Automatic Summarization	Ani Nenkova#58/896;Sameer Maskey#21/3303;Yang Liu#51/3710-4
+2013	tutorial	Spectrogram reading in French and English	Jacqueline Vaissière#48/8153
+2013	tutorial	Recent Advances in Incremental Spoken Language Processing	Timo Baumann#22/7517;David Schlangen#11/1189
+2013	tutorial	What speech researchers should know about video technology!	Koichi Shinoda#74/4623;Florian Metze#26/1652
+2013	tutorial	The identification and modification of consonant perceptual cues in natural speech	Andrea Trevino#93/8535;Jont B. Allen#83/4134;Feipeng Li#71/7663
+2013	tutorial	Recent Advances in Large Vocabulary Continuous Speech Recognition	George Saon#52/6787;Jen-Tzung Chien#03/3569
+2013	tutorial	Forensic Automatic Speaker Recognition: Theory, Implementation and Practice	Andrzej Drygajlo#29/2429
+2014	tutorial	Semantic Web and Linked Big Data Resources for Spoken Language Processing	Dilek Hakkani-Tür#h/DilekZHakkaniTur;Larry P. Heck#81/5380
+2016	tutorial	Attending to Speech and Audio	Malcolm Slaney#75/6837
+2016	tutorial	Machine Learning for Speaker Recognition	Man-Wai Mak#16/5121;Jen-Tzung Chien#03/3569
+2016	tutorial	Spoken Content Retrieval – Beyond Cascading Speech Recognition with Text Retrieval	Lin-Shan Lee#40/176;Hung-yi Lee#81/8056
+2016	tutorial	Recent Advances in Distant Speech Recognition	Marc Delcroix#49/6434;Shinji Watanabe#39/3245-1
+2016	tutorial	Singing Synthesis	Christophe d'Alessandro#30/5552
+2016	tutorial	Pushing the Frontiers of Speech Processing – What Does It Take to Tackle New Languages and Domains?	Samuel Thomas#99/1552;Florian Metze#26/1652;Brian Kingsbury#98/4359;Bhuvana Ramabhadran#39/1849
+2016	tutorial	Hearing Assistive Technologies: Challenges and Opportunities	Oldooz Hazrati#50/8762;Hussnain Ali#89/7463;John H. L. Hansen#85/2699;James M. Kates#47/9177
+2016	tutorial	Data-Driven Approaches to Speech Enhancement and Separation	Jonathan Le Roux#36/4575;Emmanuel Vincent#55/3279;Hakan Erdogan#09/6903
+2017	tutorial	Deep Learning for Dialogue Systems	Yun-Nung Chen#04/9878;Asli Celikyilmaz#15/3724;Dilek Hakkani-Tür#h/DilekZHakkaniTur
+2017	tutorial	Insights from Qualitative Research: An Introduction to the Phonetics of Talk-in-interaction	Richard Ogden#17/7159;Jan Gorisch#36/9262;Gareth Walker#195/4492;Margaret Zellers#89/9232
+2017	tutorial	Creating Speech Databases of Less-Resourced Languages: A CLARIN Hands-On Tutorial	Christoph Draxler#71/398;Florian Schiel#76/2486;Thomas Kisler#08/8677
+2017	tutorial	Statistical Parametric Speech Processing: Solving Problems with the Model-based Approach	Mads Græsbøll Christensen#69/5399;Jesper Rindom Jensen#93/9878;Jesper Kjær Nielsen#11/9935
+2017	tutorial	Real-world Ambulatory Monitoring of Vocal Behavior	Daryush D. Mehta#56/9879
+2017	tutorial	Deep Learning for Text-to-Speech Synthesis, using the Merlin toolkit	Simon King#68/2005;Oliver Watts#72/8808;Srikanth Ronanki#180/2841;Zhizheng Wu#29/8054-1;Felipe Espic#157/2506
+2017	tutorial	Computational Modeling of Language Acquisition	Naomi Feldman#136/5049;Emmanuel Dupoux#41/8160;Okko Räsänen#35/9230
+2017	tutorial	Latest Advances in Computational Speech and Audio Analysis: Big Data, Deep Learning, and Whatnots	Björn W. Schuller#54/4934;Nicholas Cummins#79/10648
+2017	tutorial	Modelling Situated Multi-modal Interaction with the Furhat Robot Head	Gabriel Skantze#54/3812;André Pereira#76/6633
+2018	tutorial	Deep Learning Based Speech Separation	DeLiang Wang#31/6085
+2018	tutorial	End-To-End Models for Automatic Speech Recognition	Rohit Prabhavalkar#87/8758;Tara N. Sainath#28/7825
+2018	tutorial	Spoofing Attacks in Automatic Speaker Verification: Analysis and Countermeasures	Haizhou Li#36/4118;Hemant A. Patil#18/830;Nicholas W. D. Evans#84/366
+2018	tutorial	Spoken Dialog Technology for Education Domain Applications	Vikram Ramanarayanan#33/9231;Keelan Evanini#72/8055;David Suendermann-Oeft#92/5083
+2018	tutorial	Information Theory of Deep Learning: What do the Layers of Deep Neural Networks Represent?	Naftali Tishby#03/2176
+2018	tutorial	Articulatory Representations: Measurement, Estimation, and Application to State-of-the-Art Automatic Speech Recognition	Carol Espy-Wilson#12/1594;Mark Tiede#91/9336;Hosung Nam#62/8055;Vikramjit Mitra#15/5338;Ganesh Sivaraman#50/5286
+2018	tutorial	Vocal Music Processing for Music Information Retrieval (MIR)	Preeti Rao#54/790;Hema A. Murthy#38/5502
+2018	tutorial	Multimodal Speech and Audio Processing in Audio-Visual Human-Robot Interaction	Petros Maragos#22/4003;Athanasia Zlatintsi#40/8056
+2019	tutorial	Generative adversarial network and its applications to speech signal and natural language processing	Hung-yi Lee#81/8056;Yu Tsao#66/7146-1
+2019	tutorial	Statistical voice conversion with direct waveform modeling	Tomoki Toda#85/741;Kazuhiro Kobayashi#70/8239;Tomoki Hayashi#82/8616
+2019	tutorial	Neural machine translation	Wolfgang Macherey#88/4457;Yuan Cao#52/4472-7
+2019	tutorial	Biosignal-based speech processing: from silent speech to brain-computer interfaces	Thomas Hueber#08/8014;Christian Herff#32/10649
+2019	tutorial	Generating adversarial examples for speech and speaker recognition and other systems	Bhiksha Raj#60/3996;Joseph Keshet#45/4451
+2019	tutorial	Advanced methods for neural end-to-end speech processing – unification, integration, and implementation	Takaaki Hori#46/3941;Tomoki Hayashi#82/8616;Shigeki Karita#166/2740;Shinji Watanabe#39/3245-1
+2019	tutorial	Modeling and deploying dialog systems from scratch using open-source tools	Alexandros Papangelis#95/8320;Piero Molino#77/7837;Chandra Khatri#173/9070
+2019	tutorial	Microphone array signal processing and deep learning for speech enhancement – strong together	Reinhold Haeb-Umbach#88/6542;Tomohiro Nakatani#38/5179
+2020	tutorial	Efficient and Flexible Implementation of Machine Learning for ASR and MT	Albert Zeyer#182/1944;Nick Rossenbach#205/9028;Parnia Bahar#125/2781;André Merboldt#258/3949;Ralf Schlüter#43/2928
+2020	tutorial	Spoken Dialogue for Social Robots	Tatsuya Kawahara#92/635;Kristiina Jokinen#62/119
+2020	tutorial	Meta Learning and Its Applications to Human Language Processing	Hung-yi Lee#81/8056;Ngoc Thang Vu#10/9231;Shang-Wen Li#35/9232-1
+2020	tutorial	Intelligibility Evaluation and Speech Enhancement based on Deep Learning	Yu Tsao#66/7146-1;Fei Chen#81/4345-11
+2020	tutorial	'Speech 101' - What Everyone Working on Spoken Language Processing Needs to Know about Spoken Language	Roger K. Moore#25/678
+2020	tutorial	Neural Approaches to Conversational Information Retrieval	Jianfeng Gao#92/5339;Chenyan Xiong#18/10886;Paul N. Bennett#33/6188
+2020	tutorial	Neural Models for Speaker Diarization in the Context of Speech Recognition	Kyu J. Han#375/3541;Tae Jin Park#220/5496;Dimitrios Dimitriadis#05/3143-1
+2020	tutorial	Spoken Language Processing for Language Learning and Assessment	Vikram Ramanarayanan#33/9231;Klaus Zechner#69/5852;Keelan Evanini#72/8055
+2021	tutorial	Intonation Transcription and Modelling in Research and Speech Technology Applications	Amalia Arvaniti#22/1904;Kathleen Jepson#203/5082;Cong Zhang#18/2908;Katherine Marcoux#311/3789
+2021	tutorial	Neural target speech extraction	Marc Delcroix#49/6434;Kateřina Žmolíková#180/2910
+2021	tutorial	Speech Recognition with Next-Generation Kaldi (k2, Lhotse, Icefall)	Piotr Żelasko#151/7102;Daniel Povey#35/4478;Sanjeev Khudanpur#77/4919
+2021	tutorial	An Introduction to Automatic Differentiation with Weighted Finite-State Automata	Awni Y. Hannun#147/5262
+2021	tutorial	SpeechBrain: Unifying Speech Technologies and Deep Learning With an Open Source Toolkit	Mirco Ravanelli#138/0284;Titouan Parcollet#195/0257
+2021	tutorial	Concept to Code: Semi-Supervised End-To-End Approaches For Speech Recognition	Omprakash Sonie#227/0748;Venkateshan Kannan#306/8399
+2022	tutorial	Learning from Weak Labels	Bhiksha Raj#60/3996;Anurag Kumar#33/2741-3
+2022	tutorial	Reinforcement Learning and Bandits for Speech and Language Processing	Baihan Lin#210/2458
+2022	tutorial	Self-supervised Representation Learning for Speech Processing	Hung-yi Lee#81/8056;Abdelrahman Mohamed#28/8759;Shinji Watanabe#39/3245-1;Tara N. Sainath#28/7825;Karen Livescu#51/2464;Shang-Wen Li#35/9232-1;Shu-wen Yang#246/0774;Katrin Kirchhoff#21/5031
+2022	tutorial	Speech Enhancement for Cochlear Implants: From Psychoacoustics to Machine Learning	Fei Chen#81/4345-11;Yu Tsao#66/7146-1
+2022	tutorial	Deep Spoken Keyword Spotting	Iván López-Espejo#153/4531;Zheng-Hua Tan#39/4898;John H. L. Hansen#85/2699
+2022	tutorial	Personalized Speech Enhancement: Data- and Resource-Efficient Machine Learning	Minje Kim#36/3427-1
+2022	tutorial	A SpeechBrain for Everything: State of the PyTorch Ecosystem for Speech Technologies	Aku Rouhe#194/1154;Mirco Ravanelli#138/0284;Titouan Parcollet#195/0257;Peter Plantinga#217/3032
+2022	tutorial	Neural Speech Synthesis	Xu Tan#96/10484-3;Hung-yi Lee#81/8056
+2023	tutorial	Speech Assessment Metrics: From Psychoacoustics to Machine Learning	Fei Chen#81/4345-11;Yu Tsao#66/7146-1
+2023	tutorial	Recent Advances in Speech Processing, Multi-talker ASR and Diarization for Cocktail Party Problem	Shi-Xiong Zhang#19/906-1;Yong Xu#07/4630-4;Shinji Watanabe#39/3245-1;Dong Yu#71/4598-1
+2023	tutorial	Resource-Efficient and Cross-Modal Learning Toward Foundation Models	Pin-Yu Chen#39/8969;C.-H. Huck Yang#230/4012;Shalini Ghosh#45/4320;Marcel Worring#35/4613
+2023	tutorial	Advancement in Speech and Sound Processing for Cochlear Implants: Science, Technology, ML and Cloud Connectivity	Juliana N. Saba#238/1668;Ram Charan Chandra Shekar#226/1887;Oldooz Hazrati#50/8762;Mahan Azadpour#85/8699;John H. L. Hansen#85/2699
+2023	tutorial	Foundations, Extensions and Applications of Statistical Multichannel Speech Separation Models	Kazuyoshi Yoshii#84/4993;Aditya Arie Nugraha#145/5298;Mathieu Fontaine#65/9995-2;Yoshiaki Bando#139/3666
+2023	tutorial	Advances in audio anti-spoofing and deepfake detection using graph neural networks and self-supervised learning	Jee-weon Jung#212/6435;Hye-jin Shim#35/262;Hemlata Tak#226/1798;Xin Wang#10/5630-37
+2023	tutorial	Navigating the Evolving Landscape of Conversational AI for Digital Health: From Yesterday to Tomorrow	Tulika Saha#230/8625;Abhisek Tiwari#302/7809;Sriparna Saha#27/1664-1
+2023	tutorial	Open-source tools for automatic speech recognition with Lhotse and Icefall: Training efficient transducers with large data	Fangjun Kuang#140/1715;Matthew Wiesner#166/6662;Piotr Żelasko#151/7102;Desh Raj#189/7920;Daniel Povey#35/4478;Sanjeev Khudanpur#77/4919;Leibny Paola Garcia Perera#23/4175;Jan Trmal#86/4940
+2024	tutorial	Seamless Communication: Towards a Universal Translation System	Sravya Popuri#309/6004;Hongyu Gong#163/7318;Anna Y. Sun#346/4424;Kevin Heffernan#204/2800
+2024	tutorial	Neural Speech and Audio Coding	Minje Kim#36/3427-1;Jan Skoglund#59/7156
+2024	tutorial	Responsible Development and Translation of Clinical Speech Analytics	Visar Berisha#12/2088;Julie Liss#136/5109;Si-Ioi Ng#391/8487;Ingo Siegert#67/8154;Nicholas Cummins#79/10648;Nina R. Benway#330/9434
+2024	tutorial	Embracing Inclusivity: Bridging Gaps, Breaking Barriers, and Beyond Challenges in developing real-time embedded conversational AI for assistive technology	Tal Rosenwein#180/5508
+2024	tutorial	Recent Advances in Speech Language Models	Yossi Adi#171/0957;Soumi Maiti#212/6289;Shinji Watanabe#39/3245-1
+2024	tutorial	Intracortical Brain-Computer Interface (iBCI) Speech Neuroprosthesis Foundations and Techniques	Stephanie Haro#311/6961;Chaofei Fan#267/9685;Maitreyee Wairagkar#167/1318
+2024	tutorial	Optimal transport (OT) in speech: OT meets speech	Xugang Lu#00/870;Yu Tsao#66/7146-1
+2025	tutorial	Confidence Estimation for Trustworthy and Efficient Speech Systems	Nagarathna Ravi#229/3245;Thishyan Raj T#366/8246;Aditya Raj#;Vipul Arora#43/521
+2025	tutorial	Extracting insights from your complex data: interpretable statistical methods in speech science	Hans Rutger Bosker#178/0138;Chengjia Ye#420/6655
+2025	tutorial	Speech Technology Meets Early Language Acquisition: How Interdisciplinary Efforts Benefit Both Fields	Maureen de Seyssel#245/0035;Emmanuel Dupoux#41/8160;Okko Räsänen#35/9230
+2025	tutorial	Creating sound with Praat	Paul Boersma#40/9230
+2025	tutorial	Tutorial on Speech Watermarking	Patrick O'Reilly#304/7978;Bryan Pardo#19/212
+2025	tutorial	A Journey through Emerging Speech Research with NVIDIA NeMo	Piotr Żelasko#151/7102;Nithin Rao Koluguri#201/5472;Ante Jukic#132/1276;Subhankar Ghosh#53/10604;Travis M. Bartley#333/1970;Elena Rastorgueva#254/9179;Taejin Park#08/5631
+2025	tutorial	Automatic Quality Assessment for Speech and Beyond	Wen-Chin Huang#225/7821;Erica Cooper#03/7184;Jiatong Shi#229/3529
+2025	tutorial	Beyond End-to-End ASR: Integrating Long-Context Acoustic and Linguistic Insights	Taejin Park#08/5631;Huck Yang#230/4012;Kyu Han#375/3541;Shinji Watanabe#39/3245-1
+2025	tutorial	Interpretability Techniques for Speech Models	Charlotte Pouw#341/1366;Gaofei Shen#348/6471;Martijn Bentum#263/5012;Marianne de Heer Kloots#359/2028;Tomas O. Lentz#226/1786;Hosein Mohebbi#289/6362;Willem H. Zuidema#67/1016;Grzegorz Chrupala#19/1379
+2026	tutorial	Advances in Data-Efficient Multilingual and Crosslingual Speech Recognition Powered by LLMs	Saierdaer Yusuyin#359/7586;Hexin Liu#125/0337;Eng Siong Chng#c/ChngEngSiong;Zhijian Ou#44/5256
+2026	tutorial	On the Landscape of Spoken Language Models	Karen Livescu#51/2464;Shinji Watanabe#39/3245-1;Hung-yi Lee#81/8056;Yossi Adi#171/0957;Chung-Ming Chien#277/6333;Siddhant Arora#235/7362;Ke-Han Lu#295/9164;Chih-Kai Yang#76/5479;Kai-Wei Chang#18/2428-1
+2026	tutorial	Towards inclusive, personalised and empathetic spoken language systems	Min Ma#22/4378;Quan Wang#86/5728;Daan van Esch#194/1121;Sriram Ganapathy#23/4298
+2026	tutorial	Deploying Speech Technologies for Linguistic and Clinical Research	Vikram Ramanarayanan#33/9231;Michael Proctor#24/9231
+2026	tutorial	Speech Large Language Models for Under-Resourced Languages	Zhe Li#11/751-30;Mieradilijiang Maimaiti#231/4058;Zilong Huang#185/9199;Hao Huang#04/5616;Nurmemet Yolwas#263/4985;Ricky Chan#78/7824
+2026	tutorial	Conversational Speech Recognition and Analysis - Progress, Challenges, and Emerging Opportunities with Speech Language Models	Naohiro Tawara#79/10649;Samuele Cornell#251/3685;Alexander Polok#388/3085;Takafumi Moriya#175/8811;Marc Delcroix#49/6434;Shinji Watanabe#39/3245-1
+2026	tutorial	Speaker Modeling beyond Recognition - Foundations, Cross-Task Applications and Responsible Deployment	Shuai Wang#42/1503-16;Quan Wang#86/5728;Kong Aik Lee#35/4621
+2026	tutorial	Forensic Speaker Comparison in Practice - An Introduction	Kirsty McDougall#99/4416;David van der Vloed#178/5046
+2022	keynote	From Semantics to Self-Supervised Learning for Speech and Beyond	Lin-shan Lee#40/176

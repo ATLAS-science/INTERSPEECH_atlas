@@ -1,0 +1,13 @@
+# SAPA 2008, held with INTERSPEECH 2008
+# source: https://www.isca-archive.org/sapa_2008/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Perception |
+Computational auditory induction by missing-data non-negative matrix factorization | Jonathan Le Roux {Jonathan Le Roux Dblpdgxefhf}; Hirokazu Kameoka {Hirokazu Kameoka Dblpjhxjeb}; Nobutaka Ono {Nobutaka Ono Dblpihxdhff}; Alain de Cheveigné {Alain de Cheveigné Dblpajxdjii}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Singing voice detection using modulation frequency feature | Maria E. Markaki {Maria E. Markaki Dblphdxcdgi}; Andre Holzapfel {Andre Holzapfel Dblpjgxcdfb}; Yannis Stylianou {Yannis Stylianou Dblpbexbcaj}
+Preliminary intelligibility tests of a monaural speech segregation system | Ke Hu {Ke Hu Dblpcexgice}; Pierre L. Divenyi {Pierre L. Divenyi Dblpdaxjcda}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}; Zhaozhang Jin {Zhaozhang Jin Dblpdhxhafb}; Barbara G. Shinn-Cunningham {Barbara G. Shinn-Cunningham Dblpcgxgdch}; DeLiang Wang {DeLiang Wang Dblpdbxgaif}
+@session Statistics |
+Combining pitch-based inference and non-negative spectrogram factorization in separating vocals from polyphonic music | Tuomas Virtanen {Tuomas Virtanen Dblpihxgihj}; Annamaria Mesaros {Annamaria Mesaros Dblphcxbafa}; Matti Ryynänen {Matti Ryynänen Dblpccxdeff}
+Explicit consistency constraints for STFT spectrograms and their application to phase reconstruction | Jonathan Le Roux {Jonathan Le Roux Dblpdgxefhf}; Nobutaka Ono {Nobutaka Ono Dblpihxdhff}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Data-driven articulatory inversion incorporating articulator priors | Adam C. Lammert {Adam C. Lammert Dblpiaxjccj}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}; Pierre L. Divenyi {Pierre L. Divenyi Dblpdaxjcda}
+Discriminative word-spotting using ordered spectro-temporal patch features | Tony Ezzat {Tony Ezzat Dblpgdxfbbg}; Tomaso A. Poggio {Tomaso A. Poggio Dblpbcxffee}

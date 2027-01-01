@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,ZXIC Speaker Verification System for FFSVC 2022 Challenge,Yuan Lei; Zhou Cao; Dehui Kong; Ke Xu,,,ffsvc2022.txt
+1,2022,paper,Cross-Domain ArcFace:Learnging Robust Speaker Representation Under the Far-Field Speaker Verification,Yuke Lin; Xiaoyi Qin; Ming Li,,,ffsvc2022.txt
+1,2022,paper,The 2022 Far-field Speaker Verification Challenge: Exploring domain mismatch and semi-supervised learning under the far-field scenario,Xiaoyi Qin; Ming Li; Hui Bu; Shrikanth Narayanan; Haizhou Li,,,ffsvc2022.txt
+1,2022,paper,The SpeakIn Speaker Verification System for Far-Field Speaker Verification Challenge 2022,Yu Zheng; Jinghan Peng; Yihao Chen; Yajun Zhang; Jialong Wang; Min Liu; Minqiang Xu,,,ffsvc2022.txt
+1,2022,session,Organizers,,,,ffsvc2022.txt
+1,2022,talk,Organizing committee,Ming Li (organizer),Organizers,,ffsvc2022.txt

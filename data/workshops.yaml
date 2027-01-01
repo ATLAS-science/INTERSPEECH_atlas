@@ -1,0 +1,44 @@
+# The INTERSPEECH conferences: 1987, and every year since 1989. n = the number of the meeting in this atlas.
+# Two series were held in turn: in Europe EUROSPEECH (European Conference on Speech Communication and Technology; 1989, 1991, ... 2003;
+# the first one, in 1987, was called European Conference on Speech Technology), and ICSLP (International Conference on Spoken Language
+# Processing; 1990, 1992, ... 2002). Since 2000 both belong to one yearly conference, INTERSPEECH; since 2004 only the new name is used.
+# Days and places: the ISCA Archive, https://www.isca-archive.org/ (read 2027-01-01).
+- {n: 1, year: 1987, dates: "September 1-4, 1987", place: "Edinburgh, Scotland, UK", web: "https://www.isca-archive.org/ecst_1987/", program: "interspeech1987.txt", checked: true}
+- {n: 2, year: 1989, dates: "September 27-29, 1989", place: "Paris, France", web: "https://www.isca-archive.org/eurospeech_1989/", program: "interspeech1989.txt", checked: true}
+- {n: 3, year: 1990, dates: "November 18-22, 1990", place: "Kobe, Japan", web: "https://www.isca-archive.org/icslp_1990/", program: "interspeech1990.txt", checked: true}
+- {n: 4, year: 1991, dates: "September 24-26, 1991", place: "Genova, Italy", web: "https://www.isca-archive.org/eurospeech_1991/", program: "interspeech1991.txt", checked: true}
+- {n: 5, year: 1992, dates: "October 13-16, 1992", place: "Banff, Alberta, Canada", web: "https://www.isca-archive.org/icslp_1992/", program: "interspeech1992.txt", checked: true}
+- {n: 6, year: 1993, dates: "September 22-25, 1993", place: "Berlin, Germany", web: "https://www.isca-archive.org/eurospeech_1993/", program: "interspeech1993.txt", checked: true}
+- {n: 7, year: 1994, dates: "September 18-22, 1994", place: "Yokohama, Japan", web: "https://www.isca-archive.org/icslp_1994/", program: "interspeech1994.txt", checked: true}
+- {n: 8, year: 1995, dates: "September 18-21, 1995", place: "Madrid, Spain", web: "https://www.isca-archive.org/eurospeech_1995/", program: "interspeech1995.txt", checked: true}
+- {n: 9, year: 1996, dates: "October 3-6, 1996", place: "Philadelphia, PA, USA", web: "https://www.isca-archive.org/icslp_1996/", program: "interspeech1996.txt", checked: true}
+- {n: 10, year: 1997, dates: "September 22-25, 1997", place: "Rhodes, Greece", web: "https://www.isca-archive.org/eurospeech_1997/", program: "interspeech1997.txt", checked: true}
+- {n: 11, year: 1998, dates: "November 30 - December 4, 1998", place: "Sydney, Australia", web: "https://www.isca-archive.org/icslp_1998/", program: "interspeech1998.txt", checked: true}
+- {n: 12, year: 1999, dates: "September 5-9, 1999", place: "Budapest, Hungary", web: "https://www.isca-archive.org/eurospeech_1999/", program: "interspeech1999.txt", checked: true}
+- {n: 13, year: 2000, dates: "October 16-20, 2000", place: "Beijing, China", web: "https://www.isca-archive.org/icslp_2000/", program: "interspeech2000.txt", checked: true}
+- {n: 14, year: 2001, dates: "September 3-7, 2001", place: "Aalborg, Denmark", web: "https://www.isca-archive.org/eurospeech_2001/", program: "interspeech2001.txt", checked: true}
+- {n: 15, year: 2002, dates: "September 16-20, 2002", place: "Denver, Colorado, USA", web: "https://www.isca-archive.org/icslp_2002/", program: "interspeech2002.txt", checked: true}
+- {n: 16, year: 2003, dates: "September 1-4, 2003", place: "Geneva, Switzerland", web: "https://www.isca-archive.org/eurospeech_2003/", program: "interspeech2003.txt", checked: true}
+- {n: 17, year: 2004, dates: "October 4-8, 2004", place: "Jeju Island, Korea", web: "https://www.isca-archive.org/interspeech_2004/", program: "interspeech2004.txt", checked: true}
+- {n: 18, year: 2005, dates: "September 4-8, 2005", place: "Lisbon, Portugal", web: "https://www.isca-archive.org/interspeech_2005/", program: "interspeech2005.txt", checked: true}
+- {n: 19, year: 2006, dates: "September 17-21, 2006", place: "Pittsburgh, PA, USA", web: "https://www.isca-archive.org/interspeech_2006/", program: "interspeech2006.txt", checked: true}
+- {n: 20, year: 2007, dates: "August 27-31, 2007", place: "Antwerp, Belgium", web: "https://www.isca-archive.org/interspeech_2007/", program: "interspeech2007.txt", checked: true}
+- {n: 21, year: 2008, dates: "September 22-26, 2008", place: "Brisbane, Australia", web: "https://www.isca-archive.org/interspeech_2008/", program: "interspeech2008.txt", checked: true}
+- {n: 22, year: 2009, dates: "September 6-10, 2009", place: "Brighton, United Kingdom", web: "https://www.isca-archive.org/interspeech_2009/", program: "interspeech2009.txt", checked: true}
+- {n: 23, year: 2010, dates: "September 26-30, 2010", place: "Makuhari, Chiba, Japan", web: "https://www.isca-archive.org/interspeech_2010/", program: "interspeech2010.txt", checked: true}
+- {n: 24, year: 2011, dates: "August 27-31, 2011", place: "Florence, Italy", web: "https://www.isca-archive.org/interspeech_2011/", program: "interspeech2011.txt", checked: true}
+- {n: 25, year: 2012, dates: "September 9-13, 2012", place: "Portland, OR, USA", web: "https://www.isca-archive.org/interspeech_2012/", program: "interspeech2012.txt", checked: true}
+- {n: 26, year: 2013, dates: "August 25-29, 2013", place: "Lyon, France", web: "https://www.isca-archive.org/interspeech_2013/", program: "interspeech2013.txt", checked: true}
+- {n: 27, year: 2014, dates: "September 14-18, 2014", place: "Singapore", web: "https://www.isca-archive.org/interspeech_2014/", program: "interspeech2014.txt", checked: true}
+- {n: 28, year: 2015, dates: "September 6-10, 2015", place: "Dresden, Germany", web: "https://www.isca-archive.org/interspeech_2015/", program: "interspeech2015.txt", checked: true}
+- {n: 29, year: 2016, dates: "September 8-12, 2016", place: "San Francisco, USA", web: "http://www.interspeech2016.org/", program: "interspeech2016.txt", checked: true}
+- {n: 30, year: 2017, dates: "August 20-24, 2017", place: "Stockholm, Sweden", web: "http://www.interspeech2017.org/", program: "interspeech2017.txt", checked: true}
+- {n: 31, year: 2018, dates: "September 2-6, 2018", place: "Hyderabad, India", web: "http://www.interspeech2018.org/", program: "interspeech2018.txt", checked: true}
+- {n: 32, year: 2019, dates: "September 15-19, 2019", place: "Graz, Austria", web: "http://www.interspeech2019.org/", program: "interspeech2019.txt", checked: true}
+- {n: 33, year: 2020, dates: "October 25-29, 2020", place: "online (planned in Shanghai, China)", web: "http://www.interspeech2020.org/", program: "interspeech2020.txt", checked: true}
+- {n: 34, year: 2021, dates: "August 30 - September 3, 2021", place: "Brno, Czechia, and online", web: "http://www.interspeech2021.org/", program: "interspeech2021.txt", checked: true}
+- {n: 35, year: 2022, dates: "September 18-22, 2022", place: "Incheon, Korea", web: "https://interspeech2022.org/", program: "interspeech2022.txt", checked: true}
+- {n: 36, year: 2023, dates: "August 20-24, 2023", place: "Dublin, Ireland", web: "https://interspeech2023.org/", program: "interspeech2023.txt", checked: true}
+- {n: 37, year: 2024, dates: "September 1-5, 2024", place: "Kos, Greece", web: "https://interspeech2024.org/", program: "interspeech2024.txt", checked: true}
+- {n: 38, year: 2025, dates: "August 17-21, 2025", place: "Rotterdam, The Netherlands", web: "https://www.interspeech2025.org", program: "interspeech2025.txt", checked: true}
+- {n: 39, year: 2026, dates: "September 27 - October 1, 2026", place: "Sydney, Australia", web: "https://www.interspeech2026.org", program: "interspeech2026.txt", checked: true}

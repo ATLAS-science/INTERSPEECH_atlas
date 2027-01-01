@@ -1,0 +1,24 @@
+# ASVspoof 2021, held with INTERSPEECH 2021
+# source: https://www.isca-archive.org/asvspoof_2021/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Session 1 |
+End-to-end spectro-temporal graph attention networks for speaker verification anti-spoofing and speech deepfake detection | Hemlata Tak {Hemlata Tak Dblpccgxbhji}; Jee-weon Jung {Jee-weon Jung Dblpcbcxgedf}; Jose Patino {Jose Patino Dblpcagxiifj}; Madhu Kamble {Madhu Kamble Dblpcahxjfhf}; Massimiliano Todisco {Massimiliano Todisco Dblpijxghdg}; Nicholas Evans {Nicholas Evans Dblpgbxed}
+Multi-task Learning in Utterance-level and Segmental-level Spoof Detection | Lin Zhang {Lin Zhang Dblpdhxbgcjyfe}; Xin Wang {Xin Wang Dblpbaxfgdaydh}; Erica Cooper {Erica Cooper Dblpadxhbie}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}
+The DKU-CMRI System for the ASVspoof 2021 Challenge: Vocoder based Replay Channel Response Estimation | Xingming Wang {Xingming Wang Dblpcfgxaibb}; Xiaoyi Qin {Xiaoyi Qin Dblphaxbagcb}; Tinglong Zhu {Tinglong Zhu Dblpcijxgcgg}; Chao Wang {Chao Wang Dblpbiixhhfj}; Shilei Zhang {Shilei Zhang Dblpbaxdfcd}; Ming Li {Ming Li Dblplxminglicg}
+@session Session 2 |
+Raw Differentiable Architecture Search for Speech Deepfake and Spoofing Detection | Wanying Ge {Wanying Ge Dblpcijxhcid}; Jose Patino {Jose Patino Dblpcagxiifj}; Massimiliano Todisco {Massimiliano Todisco Dblpijxghdg}; Nicholas Evans {Nicholas Evans Dblpgbxed}
+Known-unknown Data Augmentation Strategies for Detection of Logical Access, Physical Access and Speech Deepfake Attacks: ASVspoof 2021 | Rohan Kumar Das {Rohan Kumar Das Dblpbfixebab}
+Multiple-Point Input and Time-Inverted Speech Signal for The ASVspoof 2021 Challenge | Sunghyun Yoon {Sunghyun Yoon Dblpbhxbagai}; Ha-Jin Yu {Ha-Jin Yu Dblpfexfdhe}
+Deep Metric Learning for Replay Attack Detection | Yuan Lei {Yuan Lei Dblpihxbcec}; Xiao Huo {Xiao Huo Dblpbidxedbg}; Yuzong Jiao; Yiu Kei Li {Yiu Kei Li Dblpcbxcccf}
+@session Session 3 |
+ASVspoof 2021: accelerating progress in spoofed and deepfake speech detection | Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Xin Wang {Xin Wang Dblpbaxfgdaydh}; Massimiliano Todisco {Massimiliano Todisco Dblpijxghdg}; Md Sahidullah {Md Sahidullah Dblpjdxjghb}; Jose Patino {Jose Patino Dblpcagxiifj}; Andreas Nautsch {Andreas Nautsch Dblpejxbageh}; Xuechen Liu {Xuechen Liu Dblpbdjxdbaiyb}; Kong Aik Lee {Kong Aik Lee Dblpdfxegcb}; Tomi Kinnunen {Tomi Kinnunen Dblpjexehfe}; Nicholas Evans {Nicholas Evans Dblpgbxed}; Héctor Delgado {Héctor Delgado Dblpcbxbaegc}
+@session Session 4 |
+Speech is Silver, Silence is Golden: What do ASVspoof-trained Models Really Learn? | Nicolas Müller {Nicolas Müller Dblpceixaghj}; Franziska Dieckmann {Franziska Dieckmann Dblpcjfxjigj}; Pavel Czempin {Pavel Czempin Dblpcjfxjfdh}; Roman Canals {Roman Canals Dblpcjfxjhde}; Konstantin Böttinger {Konstantin Böttinger Dblpbccxdfei}; Jennifer Williams {Jennifer Williams Dblpjjxibhyb}
+STC Antispoofing Systems for the ASVspoof2021 Challenge | Anton Tomilov {Anton Tomilov Dblpebcxiiib}; Aleksei Svishchev; Marina Volkova {Marina Volkova Dblpcbdxcigc}; Artem Chirkovskiy {Artem Chirkovskiy Dblpdifxgdbb}; Alexander Kondratev; Galina Lavrentyeva {Galina Lavrentyeva Dblpbggxbfhh}
+The Biometric Vox System for the ASVspoof 2021 Challenge | Joaquín Cáceres {Joaquín Cáceres Dblpecixafdj}; Roberto Font {Roberto Font Dblpeaxiebh}; Teresa Grau {Teresa Grau Dblpcjexghih}; Javier Molina {Javier Molina Dblpcixdige}
+UR Channel-Robust Synthetic Speech Detection System for ASVspoof 2021 | Xinhui Chen {Xinhui Chen Dblpchbxjegf}; You Zhang {You Zhang Dblpcgxdbggyb}; Ge Zhu {Ge Zhu Dblpgixcbgi}; Zhiyao Duan {Zhiyao Duan Dblpaexghbg}
+@session Session 5 |
+Investigation on activation functions for robust end-to-end spoofing attack detection system | Woo Hyun Kang {Woo Hyun Kang Dblpbiaxciaa}; Jahangir Alam {Jahangir Alam Dblphgxbaeabyb}; Abderrahim Fathan {Abderrahim Fathan Dblpcjdxgjgj}
+Pindrop Labs' Submission to the ASVspoof 2021 Challenge | Tianxiang Chen {Tianxiang Chen Dblpbiaxghij}; Elie Khoury {Elie Khoury Dblpafxbbbcyb}; Kedar Phatak {Kedar Phatak Dblpcijxcjce}; Ganesh Sivaraman {Ganesh Sivaraman Dblpfaxfcig}
+LARIHS ASSERT Reassessment for Logical Access ASVspoof 2021 Challenge | Zhor Benhafid {Zhor Benhafid Dblpdaexiiai}; Sid Ahmed Selouani {Sid Ahmed Selouani Dblpfexcii}; Mohammed Sidi Yakoub {Mohammed Sidi Yakoub Dblpegxjbhh}; Abderrahmane Amrouche {Abderrahmane Amrouche Dblpggxiagb}
+CRIM's System Description for the ASVSpoof2021 Challenge | Woo Hyun Kang {Woo Hyun Kang Dblpbiaxciaa}; Jahangir Alam {Jahangir Alam Dblphgxbaeabyb}; Abderrahim Fathan {Abderrahim Fathan Dblpcjdxgjgj}

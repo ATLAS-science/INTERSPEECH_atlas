@@ -1,0 +1,83 @@
+# Intonation 1997, held with INTERSPEECH 1997
+# source: https://www.isca-archive.org/int_1997/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+Intonation: past, present, future | Mario Rossi {Mario Rossi Dblpfgxhbfg}
+Models of intonation - from the Lund horizon | Gösta Bruce {Gösta Bruce Dblpfixhbge}
+Applications of intonation - an overview | Björn Granström {Björn Granström Dblpbexbafh}
+On the specification of sentence initial F0-patterns in German | Kai Alter {Kai Alter Dblphixgjji}; H. Pirker {H. Pirker Dblpdfxfdfi}
+Tonal configurations of prominence in French | C. Astesano; Robert Espesser {Robert Espesser Dblphjxhdei}; Emmanuel Flachaire {Emmanuel Flachaire Dblpegxbfi}; P. Nicolas
+Some experiments about the use of prosodic parameters in a speech recognition system | Katarina Bartkova {Katarina Bartkova Dblpcexchbh}
+Can we tell apart intonation from prosody (if we look at accents and boundaries)? | Anton Batliner {Anton Batliner Dblpiixgbaf}; Andreas Kießling {Andreas Kießling Dblpedxghfd}; Ralf Kompe {Ralf Kompe Dblpbcxdcjf}; Heinrich Niemann {Heinrich Niemann Dblpnxheinrichniemann}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+Accentuation boundaries in dutch, French and Swedish | Frédéric Beaugendre {Frédéric Beaugendre Dblpaexhbfc}; David House {David House Dblpagxcbii}; Dik J. Hermes {Dik J. Hermes Dblpadxhaca}
+Tonal perception of focus in Greek and Swedish | Antonis Botinis {Antonis Botinis Dblpfdxhbfe}; Robert Bannert {Robert Bannert Dblpbbxjcec}
+Evaluation of an intonation model for German spontaneous speech | Christel Brindöpke {Christel Brindöpke Dblpibxjdbj}; Brigitte Schaffranietz {Brigitte Schaffranietz Dblpacxjddb}
+Intonation contours "distorted" by tone patterns of stress groups and word accents | Tom Brondsted {Tom Brondsted Dblpccxcijf}
+Global features in the modelling of intonation in spontaneous Swedish | Gösta Bruce {Gösta Bruce Dblpfixhbge}; Marcus Filipsson {Marcus Filipsson Dblpaaxjddf}; Johan Frid {Johan Frid Dblpjbxjceb}; Björn Granström {Björn Granström Dblpbexbafh}; Kjell Gustafson {Kjell Gustafson Dblpahxjcec}; Merle Horne {Merle Horne Dblpiixjced}; David House {David House Dblpagxcbii}
+From reading to spontaneous dialogue: on the track of an information processing model to explain pitch variations in lexical words | Genevieve Caelen-Haumont {Genevieve Caelen-Haumont Dblpdaxjddf}; Mariette Bessac {Mariette Bessac Dblpfixjddc}
+Stress, prominence, and spectral tilt | Nick Campbell {Nick Campbell Dblpecxih}; Mary Beckman {Mary Beckman Dblpaixhbff}
+Stylisation and symbolic coding of F0: a quantitative model | Estelle Campione {Estelle Campione Dblpegxjdch}; Emmanuel Flachaire {Emmanuel Flachaire Dblpegxbfi}; Daniel Hirst {Daniel Hirst Dblpdfxhacd}; Jean Veronis {Jean Veronis Dblpvxjeanveronis}
+Prosody of sentences with contrastive new information in Spanish | Carme de la Mota Gorriz
+SAMBA: prosody in an airline announcement generation system | Martina Delaney; Alex I. C. Monaghan {Alex I. C. Monaghan Dblpeaxhbgb}
+A metrical model of rhythm and intonation for French text-to-speech synthesis | Albert Di Cristo {Albert Di Cristo Dblpjaxhdej}; Philippe Di Cristo {Philippe Di Cristo Dblpfaxhbfc}; Jean Veronis {Jean Veronis Dblpvxjeanveronis}
+Narrow focus and focal accent in the neapolitan variety of Italian | Mariapaola D'Imperio {Mariapaola D'Imperio Dblpigxhbff}
+Focus, phrasing and boundary phenomena in Italian read speech | Mariapaola D'Imperio {Mariapaola D'Imperio Dblpigxhbff}; Barbara Gili Fivela {Barbara Gili Fivela Dblpfgxjcgh}
+Natural tone contours in a Mandarin Chinese speech synthesizer | H. Ding {H. Ding Dblpagxbfab}; Jörg Helbig {Jörg Helbig Dblpaexghbd}
+Prosody and discourse structure: issues and experiments | Grzegorz Dogil {Grzegorz Dogil Dblpdbxgead}; J. Kuhn {J. Kuhn Dblpdcxechb}; Jörg Mayer {Jörg Mayer Dblpdhxecibyb}; Gregor Möhler {Gregor Möhler Dblpejxeefd}; S. Rapp {S. Rapp Dblpehxdhga}
+Macrostructures in prosody: the case of phonecalls | Ellen Douglas-Cowie {Ellen Douglas-Cowie Dblpcjxebej}; R. Cowie {R. Cowie Dblpjgxddcc}
+Generating F0 contours for speech synthesis using the tilt intonation theory | Kurt Dusterhoff {Kurt Dusterhoff Dblpdexjdbg}; Alan W. Black {Alan W. Black Dblpbxalanwblack}
+Accentuation and subglottal pressure in Swedish | Gunnar Fant {Gunnar Fant Dblpibxhafd}; Anita Kruckenberg {Anita Kruckenberg Dblpbbxhbgc}; S. Hertegard {S. Hertegard Dblpbexjcia}; Johan Liljencrants {Johan Liljencrants Dblpihxjced}
+Prominence patterns in Italian: an analysis of F0 and duration | Edda Farnetani {Edda Farnetani Dblphbxhbgc}; C. Zmarich
+Focus, intonation and phrasing in bengali and English | J. Fitzpatrick-Cole; Aditi Lahiri {Aditi Lahiri Dblpbfixebhb}
+Intonational phrasing, clause order, and concessive interpretation of norwegian conditionals | Thorstein Fretheim {Thorstein Fretheim Dblpacxgbdi}; Wim van Dommelen {Wim van Dommelen Dblpchxfhhg}; Randi Alice Nilsen
+Association, alignment, and meaning: the tonal sequence HL and focus in european portuguese | Sonia Frota {Sonia Frota Dblpbeaxcief}
+Comparison and assessment of models in the study of fundamental frequency contours of speech | Hiroya Fujisaki {Hiroya Fujisaki Dblpcjxeidd}; Sumio Ohno {Sumio Ohno Dblpdaxbdac}
+An analysis of the intonation for a pitch accent variety of the basque language | I. Gaminde; I. Hernaez; B. Etxebarria; P. Etxeberria
+The realisation of focal accent in English and Spanish: similarities and differences | Maria Luisa Garcia Lecumberri {Maria Luisa Garcia Lecumberri Dblpjixiiah}; Mercedes Cabrera Abreu; John A. Maidment {John A. Maidment Dblpdexjcee}
+Tempo effects in Chinese prosodic patterns | Eva Garding {Eva Garding Dblpdfxhbgg}; Jialu Zhang {Jialu Zhang Dblpdixbdjcyf}
+Intonation estimation for romanian language | I. Gavat; M. Zirra; O. Cula
+Deriving prosodic patterns from syntactic structures: the cases of extraposition, clefts and parentheticals | Jean-Philippe Goldman {Jean-Philippe Goldman Dblpcbxjcdg}; Eric Wehrli {Eric Wehrli Dblphexeibg}
+Comparative intonational phonology: English and German | Esther Grabe {Esther Grabe Dblpeaxhbgg}
+The meaning of intonation phrase onsets in dutch | Esther Grabe {Esther Grabe Dblpeaxhbgg}; Carlos Gussenhoven {Carlos Gussenhoven Dblpcgxjceb}; Judith Haan {Judith Haan Dblpibxjddd}; E. Marsi {E. Marsi Dblpehxeehc}; B. Post
+The reliability of labelling word prominence and prosodic boundary strength | C. Grover {C. Grover Dblpcdxjdda}; Barbara Heuft {Barbara Heuft Dblpeixhbff}; Bert Van Coile {Bert Van Coile Dblpcixhbff}
+Empirical evidence for the contrast between l* and h* in dutch rising contours | Carlos Gussenhoven {Carlos Gussenhoven Dblpcgxjceb}; Toni Rietveld {Toni Rietveld Dblpijxiagd}
+Intonational characteristics of declarativity and interrogativity in dutch: a comparison | Judith Haan {Judith Haan Dblpibxjddd}; Vincent J. van Heuven {Vincent J. van Heuven Dblpfgxcffh}; Jos J. A. Pacilly {Jos J. A. Pacilly Dblphexiiai}; Renée van Bezooijen {Renée van Bezooijen Dblpbexbefa}
+Temporal alignment of accentuation boundaries in dutch | Dik J. Hermes {Dik J. Hermes Dblpadxhaca}; Frédéric Beaugendre {Frédéric Beaugendre Dblpaexhbfc}; David House {David House Dblpagxcbii}
+Comparing two methods of developing a rule system for prosody | Barbara Heuft {Barbara Heuft Dblpeixhbff}; Thomas Portele {Thomas Portele Dblpbbxbcjd}
+Analysis of intonation in emotional speech | Keikichi Hirose {Keikichi Hirose Dblpafxdehh}; Hiromichi Kawanami {Hiromichi Kawanami Dblpacxgeda}; Nobuyuki Ihara
+The role of prosody in disambiguating potentially ambiguous utterances in English and Italian | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}; Cinzia Avesani {Cinzia Avesani Dblpidxjceb}
+Intonational structure of lekeitio basque | Sun-Ah Jun {Sun-Ah Jun Dblpgcxhhca}; Gorka Elordieta {Gorka Elordieta Dblphixfjhe}
+F0 declination line: new evidence from infants and children's speech (9-36 months), a preliminary research | Gabrielle Konopczynski; S. Santi; M. Embarki; R. Bertrand
+Working technology for melody investigation and check-up of pitch detection correctness | Serguei Koval {Serguei Koval Dblpifxjdbf}; Michael Khitrov {Michael Khitrov Dblpbddxfdhb}; Andrey Raev {Andrey Raev Dblpejxjddf}
+Intonation patterns characterising three ethnic varieties of English in singapore: observations and implications | Lisa Lint
+Fundamental contours in brazilian portuguese words | Sandra Madureira {Sandra Madureira Dblpgbxjdbi}; Mario A. S. Fontes
+Prosodic phrasing without syntax via part-of-speech amalgamation | Arman Maghbouleh {Arman Maghbouleh Dblpjixjdcj}
+An F0 generation algorithm for the greek language | Christos Malliopoulos {Christos Malliopoulos Dblpiaxjddc}; George Carayannis {George Carayannis Dblpihxhacj}
+Teaching intonation to brazilian learners of English | Marcello Marcelino; Paulina D. A. Rocca
+Sentence intonation in four romance languages | Philippe Martin {Philippe Martin Dblpcbxehccyd}
+Prosodic transcription of glasgow English: an evaluation study of glatobi | Catherine Mayo {Catherine Mayo Dblphjxjcgh}; Matthew Aylett {Matthew Aylett Dblpcixeadd}; D. Robert Ladd {D. Robert Ladd Dblpehxdjaf}
+Coding of large intonational units by linear prediction | Joachim Mersdorf {Joachim Mersdorf Dblpiexhbfa}; Ansgar Rinscheid {Ansgar Rinscheid Dblpgfxjddg}; Marc Brüggen; Kai Uwe Schmidt {Kai Uwe Schmidt Dblpbdxjdbg}
+Production of broad and narrow focus in German a study applying a quantitative model | Hansjörg Mixdorff {Hansjörg Mixdorff Dblpcjxfcij}
+An acoustic investigation of intonation in the speech of a norwegian patient with a left hemisphere lesion | Inger Moen {Inger Moen Dblpjexchaf}; Kjetil Sundet
+Intonation features as a form of dialectal distinction in venezuelan Spanish | Elsa Mora; Daniel Hirst {Daniel Hirst Dblpdfxhacd}; Albert Di Cristo {Albert Di Cristo Dblpjaxhdej}
+Generating the prosody of attitudes | Yann Morlec {Yann Morlec Dblpcfxhbfg}; Gérard Bailly {Gérard Bailly Dblpeixbadg}; Veronique Aubergé {Veronique Aubergé Dblpfexdjhd}
+Bootstrapping on citation form accent assignment | Christine H. Nakatani {Christine H. Nakatani Dblpehxeheg}
+Can 'toBI' transcribe intonational variation in british English? | Francis Nolan {Francis Nolan Dblpgdxfaia}; Esther Grabe {Esther Grabe Dblpeaxhbgg}
+The realization of types of tone in different positions of utterances in MPUR (west papuan phylum): an experimental phonetic analysis | Cecilia Ode {Cecilia Ode Dblpfixfhcb}
+Modelling intonation in Czech: neutral vs. marked TTS F0-patterns | Zdena Palkova {Zdena Palkova Dblpafxhbid}
+Perceptual evidence for accent categories: preliminaries and first results | Thomas Portele {Thomas Portele Dblpbbxbcjd}
+Register shift in Spanish downstepping contours | Pilar Prieto i Vives
+A perceptual study of Arabic intonation | A. Rajouani {A. Rajouani Dblphcxjcee}; M. Loukili; Z. Najim
+Boundary tones pitch and ending movements in argentine Spanish | A. Renato; J. Alvarez {J. Alvarez Dblpcifxifei}; L. Caballero
+Morphosyntax and intonation in WOLOF the coherence of a system | Annie Rialland {Annie Rialland Dblpbhjxigea}; Stephane Robert {Stephane Robert Dblpdbfxeagh}
+Declination in Mandarin | Chilin Shih {Chilin Shih Dblpjfxebji}
+Interactions between intonation and glottal-pulse characteristics | Marc Swerts {Marc Swerts Dblpdixhjf}; Raymond Veldhuis {Raymond Veldhuis Dblpjixfhcg}
+Intonation patterns in unangan (eastern aleut) | Alice Taff {Alice Taff Dblpbjfxgieh}
+Stress and katathesis within spontaneous oral greek narration | Theophilos Tramboulis
+Modeling Finnish microprosody for speech synthesis | M. Vainio {M. Vainio Dblpjexcfbe}; Toomas Altosaar {Toomas Altosaar Dblpbbxibfd}; Marti Karjalainen; R. Aulanko
+Pitch accents, boundary tones, and information structure in spontaneous discourse in dutch | Monique E. van Donzel {Monique E. van Donzel Dblpgbxjddf}; Florien J. Koopmans-van Beinum {Florien J. Koopmans-van Beinum Dblpcixhbgd}
+Perceptual identification of sentence type and the time-distibution of prosodic interrogativity markers in dutch | Vincent J. van Heuven {Vincent J. van Heuven Dblpfgxcffh}; Judith Haan {Judith Haan Dblpibxjddd}; Esther Janse {Esther Janse Dblpddxbeja}; Erik Jan van der Torre
+Modeling pitch accent curves | Jan van Santen {Jan van Santen Dblpbfxgeid}; Bernd Möbius {Bernd Möbius Dblphjxedch}
+Intonational variation across dialects: an intonational phonology approach | Alexandra Vella {Alexandra Vella Dblpcadxfegc}
+Peak displacement and topic structure | Anne Wichmann {Anne Wichmann Dblpeaxjddh}; Jill House {Jill House Dblpibxhbfi}; Toni Rietveld {Toni Rietveld Dblpijxiagd}
+Modelling intonational structure using hidden Markov models | Helen Wright {Helen Wright Dblpefxebbh}; Paul Taylor {Paul Taylor Dblpiexgbicyb}
+What can tone studies tell us about intonation? | Yi Xu; Q. Emily Wang

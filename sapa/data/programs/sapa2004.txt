@@ -1,0 +1,30 @@
+# SAPA 2004, held with INTERSPEECH 2004
+# source: https://www.isca-archive.org/sapa_2004/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Session I |
+Towards single-channel unsupervised source separation of speech mixtures: the layered harmonics/formants separation-tracking model | Manuel Reyes-Gomez {Manuel Reyes-Gomez Dblpiexbbja}; Nebojsa Jojic {Nebojsa Jojic Dblpcaxbjee}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}
+Soft mask estimation for single channel speaker separation | Aarthi M. Reddy {Aarthi M. Reddy Dblpcbxjchj}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}
+Hierarchical clustering applied to overcomplete BSS for convolutive mixtures | Stefan Winter {Stefan Winter Dblpegxbgffyc}; Hiroshi Sawada {Hiroshi Sawada Dblpifxebf}; Shoko Araki {Shoko Araki Dblpgcxbfjf}; Shoji Makino {Shoji Makino Dblpdbxgiab}
+Separation of sound sources by convolutive sparse coding | Tuomas Virtanen {Tuomas Virtanen Dblpihxgihj}
+Sound source localization and separation based on the EM algorithm | Futoshi Asano {Futoshi Asano Dblpbbxdaah}; Hideki Asoh {Hideki Asoh Dblpefxcdcj}
+A sector-based approach for localization of multiple speakers with microphone arrays | Guillaume Lathoud {Guillaume Lathoud Dblpdhxgiab}; Iain McCowan {Iain McCowan Dblpjjxghhh}
+@session Session II |
+Stochastic techniques in deriving perceptual knowledge | Hynek Hermansky {Hynek Hermansky Dblphaxbfi}
+Physical principles driven joint evaluation of multiple f 0 hypotheses | Chunghsin Yeh {Chunghsin Yeh Dblpfbxiafg}; Axel Röbel {Axel Röbel Dblpdexdhac}
+Harmonicity based blind dereverberation with time warping | Tomohiro Nakatani {Tomohiro Nakatani Dblpdixfbhj}; Keisuke Kinoshita {Keisuke Kinoshita Dblpghxfcefyb}; Masato Miyoshi {Masato Miyoshi Dblpfexhd}; Parham Zolfaghari {Parham Zolfaghari Dblpaaxbdcc}
+Auditory segmentation based on event detection | Guoning Hu {Guoning Hu Dblpjaxbgab}; DeLiang Wang {DeLiang Wang Dblpdbxgaif}
+Features for segmenting and classifying long-duration recordings of "personal" audio | Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}; Keansub Lee {Keansub Lee Dblpdfxcabj}
+@session Session III |
+PLP-squared: autoregressive modeling of auditory-like 2-d spectro-temporal patterns | Marios Athineos {Marios Athineos Dblpchxdddb}; Hynek Hermansky {Hynek Hermansky Dblphaxbfi}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}
+Auditory-based automatic speech recognition | Werner Hemmert {Werner Hemmert Dblpajxfjgc}; Marcus Holmberg {Marcus Holmberg Dblpeaxdaje}; David Gelbart {David Gelbart Dblpcexfcae}
+Model-based fusion of bone and air sensors for speech enhancement and robust speech recognition | John R. Hershey {John R. Hershey Dblpgaxehje}; Trausti T. Kristjansson {Trausti T. Kristjansson Dblpadxdbda}; Zhengyou Zhang {Zhengyou Zhang Dblphdxfaed}
+MAP estimation of speech spectral component under GGD a priori | Rajkishore Prasad {Rajkishore Prasad Dblpaaxfbbf}; Hiroshi Saruwatari {Hiroshi Saruwatari Dblpihxgcj}; Kiyohiro Shikano {Kiyohiro Shikano Dblpfaxcbhd}
+Multiple-microphone robust speech recognition using decoder-based channel selection | Yasunari Obuchi {Yasunari Obuchi Dblpfdxii}
+Bayesian networks for error handling through multimodality fusion in spoken dialogues with mobile robots | Plamen J. Prodanov {Plamen J. Prodanov Dblpdbxdbfg}; Andrzej Drygajlo {Andrzej Drygajlo Dblpcjxcecj}
+@session Session IV |
+Representation and classification of the timbre space of a single musical instrument | Hugo Bastos de Paula {Hugo Bastos de Paula Dblphfxdijd}; Hani C. Yehia {Hani C. Yehia Dblpfgxgdgc}; Mauricio Alves Loureiro {Mauricio Alves Loureiro Dblpfhxbjcg}
+Specmurt anasylis: a piano-roll-visualization of polyphonic music signal by deconvolution of log-frequency spectrum | Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}; Keigo Takahashi {Keigo Takahashi Dblpbecxggfj}; Hirokazu Kameoka {Hirokazu Kameoka Dblpjhxjeb}; Takuya Nishimoto {Takuya Nishimoto Dblpebxfjbi}
+Drum sound identification for polyphonic music using template adaptation and matching methods | Kazuyoshi Yoshii {Kazuyoshi Yoshii Dblpiexejjd}; Masataka Goto {Masataka Goto Dblpifxbhfd}; Hiroshi G. Okuno {Hiroshi G. Okuno Dblpajxcccc}
+Modelling of note events for singing transcription | Matti Ryynänen {Matti Ryynänen Dblpccxdeff}; Anssi Klapuri {Anssi Klapuri Dblpkxanssiklapuri}
+Discovering auditory objects through non-negativity constraints | Paris Smaragdis {Paris Smaragdis Dblpadxeaei}

@@ -1,0 +1,11 @@
+# InterSinging 2010, held with INTERSPEECH 2010
+# source: https://www.isca-archive.org/intersinging_2010/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+VOCALOID and Hatsune Miku phenomenon in Japan | Hideki Kenmochi {Hideki Kenmochi Dblphaxjcdb}
+Automatic song composition from Japanese lyrics with singing voice synthesizer | Satoru Fukayama {Satoru Fukayama Dblpdixhcfc}; Kei Nakatsuma {Kei Nakatsuma Dblpefxfgci}; Shinji Sako {Shinji Sako Dblphbxbdac}; Takuya Nishimoto {Takuya Nishimoto Dblpebxfjbi}; Nobutaka Ono {Nobutaka Ono Dblpihxdhff}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+A singing robot realized by a collaboration of VOCALOID and cybernetic human HRP-4C | Makoto Tachibana {Makoto Tachibana Dblpgbxbgfc}; Shin'ichiro Nakaoka {Shin'ichiro Nakaoka Dblpegxibh}; Hideki Kenmochi {Hideki Kenmochi Dblphaxjcdb}
+Vocal fold vibration in vocal expression of sadness: lamenting, speaking and singing | Margarita Mazo; Ken-ichi Sakakibara {Ken-ichi Sakakibara Dblpbbxjcdb}; Hiroshi Imagawa {Hiroshi Imagawa Dblpccxhbgh}; Niro Tayama {Niro Tayama Dblpgaxjcdb}; Donna Erickson {Donna Erickson Dblpcjxdicb}
+Para-linguistic mechanisms of production in human "beatboxing": a real-time magnetic resonance imaging study | Michael I. Proctor {Michael I. Proctor Dblpcexjcdb}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}; Krishna Nayak {Krishna Nayak Dblpiixdefi}
+Ah, how sweet the sound: some acoustic characteristics of emotionally sung /ah/ | Donna Erickson {Donna Erickson Dblpcjxdicb}; Tomoe Suzuki; Kayo Tanosaki; Takeshi Saito {Takeshi Saito Dblpfexbihh}; Eri Haneishi {Eri Haneishi Dblpceixichb}; Kuniyo Yahiro; Hiroko Kishimoto
+Singing voice enhancement for monaural music signals based on multiple time-frequency analysis | Hideyuki Tachibana {Hideyuki Tachibana Dblpcaxiafd}; Nobutaka Ono {Nobutaka Ono Dblpihxdhff}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Resurrecting past singers: non-parallel singing-voice conversion | Fernando Villavicencio {Fernando Villavicencio Dblpgexccig}; Hideki Kenmochi {Hideki Kenmochi Dblphaxjcdb}

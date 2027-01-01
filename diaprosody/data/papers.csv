@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Invited Papers,,,,diaprosody1999.txt
+1,1999,invited,Speaking in time,Herbert H. Clark,Invited Papers,,diaprosody1999.txt
+1,1999,invited,Communication and prosody: Functional aspects of prosody,Julia Hirschberg,Invited Papers,,diaprosody1999.txt
+1,1999,invited,Relating dialogue games to information state,Stephen Pulman,Invited Papers,,diaprosody1999.txt
+1,1999,invited,On the use of prosody in automatic dialogue understanding,Elmar Nöth; Anton Batliner; Volker Warnke; J. Haas; M. Boros; Jan Buckow; Richard Huber; F. Gallwitz; Matthias Nutt; Heinrich Niemann,Invited Papers,,diaprosody1999.txt
+1,1999,session,Oral Session: Intomation,,,,diaprosody1999.txt
+1,1999,paper,"Phonetic correlates of sentence type in Dutch: Statement, question and command",Vincent J. van Heuven; Judith Haan; Robert S. Kirsner,Oral Session: Intomation,,diaprosody1999.txt
+1,1999,paper,Changing emotional tone in dialogue and its prosodic correlates,Roddy Cowie; Ellen Douglas-Cowie; A. Romano,Oral Session: Intomation,,diaprosody1999.txt
+1,1999,paper,Two dimensions of prominence,Petra Wagner; Thomas Portele,Oral Session: Intomation,,diaprosody1999.txt
+1,1999,paper,A framework to allow dialogue systems to generate context-sensitive,Pierre Larrey,Oral Session: Intomation,,diaprosody1999.txt
+1,1999,paper,Speech rate control for dialogue speech synthesis based on the prosodic structures,Hiromichi Kawanami; Keikichi Hirose,Oral Session: Intomation,,diaprosody1999.txt
+1,1999,paper,The use of prosodic features to help users extract information from structured elements in spoken dialogue systems,Jaakko Hakulinen; Markku Turunen; Kari-Jouko Räihä,Oral Session: Intomation,,diaprosody1999.txt
+1,1999,session,Oral Session: Discourse and Dialogue,,,,diaprosody1999.txt
+1,1999,paper,Accentuation of domain-related information in Swedish dialogues,Merle Horne; Petra Hansson; Gösta Bruce; Johan Frid; Arne Jönsson,Oral Session: Discourse and Dialogue,,diaprosody1999.txt
+1,1999,paper,The meaning of melodic elements in Dutch,Johanneke Caspers,Oral Session: Discourse and Dialogue,,diaprosody1999.txt
+1,1999,paper,Low-pitch regions as dialogue signals? Evidence from dialog-act and lexical correlates in natural conversation,Nigel Ward,Oral Session: Discourse and Dialogue,,diaprosody1999.txt
+1,1999,session,Oral Session: Recognition,,,,diaprosody1999.txt
+1,1999,paper,Using high level dialogue information for dialogue act recognition using prosodic features,Helen Wright; Massimo Poesio; Stephen Isard,Oral Session: Recognition,,diaprosody1999.txt
+1,1999,paper,Automatic intonation analysis using acoustic data,Kurt Dusterhoff,Oral Session: Recognition,,diaprosody1999.txt
+1,1999,paper,Using phrase accent information for dialog act recognition in spontaneous German speech,Matthias Nutt; Anton Batliner; Volker Warnke; Elmar Nöth,Oral Session: Recognition,,diaprosody1999.txt
+1,1999,paper,Multi-lingual prosodic processing,Jan Buckow; Richard Huber; Volker Warnke; Anton Batliner; Elmar Nöth; Heinrich Niemann,Oral Session: Recognition,,diaprosody1999.txt
+1,1999,paper,Prosodic information for integrated word-and-boundary recognition,F. Gallwitz; Heinrich Niemann; Elmar Nöth; Volker Warnke,Oral Session: Recognition,,diaprosody1999.txt
+1,1999,session,"Oral Session: Backchanneling, Barge-in, Interruptions",,,,diaprosody1999.txt
+1,1999,paper,Prosodic correlates of disconfirmations,Emiel Krahmer; Marc Swerts; Mariet Theune; Mieke Weegels,"Oral Session: Backchanneling, Barge-in, Interruptions",,diaprosody1999.txt
+1,1999,paper,Measuring the effects of backchanneling in computerized oral reading tutoring,Greg Aist; Jack Mostow,"Oral Session: Backchanneling, Barge-in, Interruptions",,diaprosody1999.txt
+1,1999,paper,"I said ""TWO TI-CKETS"": How to talk to a deaf wizard",Hannes Pirker; Georg Loderer,"Oral Session: Backchanneling, Barge-in, Interruptions",,diaprosody1999.txt
+1,1999,paper,An experimental study on the informational and grounding functions of prosodic features of Japanese echoic responses,Atsushi Shimojima; Yasuhiro Katagiri; Hanae Koiso; Marc Swerts,"Oral Session: Backchanneling, Barge-in, Interruptions",,diaprosody1999.txt
+1,1999,paper,Understanding recognition failures in spoken corrections in human-computer dialogue,Gina-Anne Levow,"Oral Session: Backchanneling, Barge-in, Interruptions",,diaprosody1999.txt
+1,1999,session,Poster Session,,,,diaprosody1999.txt
+1,1999,paper,Syllable-based approach to automatic prosody detection: Applications for dialogue systems,Ivan Kopecek,Poster Session,,diaprosody1999.txt
+1,1999,paper,Prosody and prompt design in a computer dialog system,Gayle Ayers Elam; Sarah C. Wayland,Poster Session,,diaprosody1999.txt
+1,1999,paper,Prosodic correlates of discourse markers in dialogue,Petra Hansson,Poster Session,,diaprosody1999.txt
+1,1999,paper,On the relationship between the melodical structure and discourse functions of the particles NU and VOT in spontaneous Russian,Anne Kuosmanen,Poster Session,,diaprosody1999.txt
+1,1999,paper,The communicative effects of rising and falling pitch accents in British English and Dutch,Toni Rietveld; Carlos Gussenhoven; Anne Wichmann; Esther Grabe,Poster Session,,diaprosody1999.txt
+1,1999,paper,"The role of prosodic cues in ASR, expert knowledge and human perception: A comparison of performance for French word recognition",Christian Lachaud; Geneviève Caelen-Haumont; Joël Pynte; Robert Espesser,Poster Session,,diaprosody1999.txt
+1,1999,paper,Discourse effects on the prosodic properties of repetitions in human-computer interaction,Kerstin Fischer,Poster Session,,diaprosody1999.txt
+1,1999,paper,Prosody conveys information in severely impaired speech,Rupal Patel,Poster Session,,diaprosody1999.txt
+1,1999,paper,Prosodic cues as basis for restructuring,Susanne Jekat,Poster Session,,diaprosody1999.txt

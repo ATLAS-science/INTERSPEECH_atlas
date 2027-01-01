@@ -1,0 +1,30 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: interspeech                # short id, lower case; ids of papers start with it ("interspeech2025:004")
+short: INTERSPEECH (Eurospeech, ICSLP)
+name: "Annual Conference of the International Speech Communication Association (before 2004: EUROSPEECH and ICSLP)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/INTERSPEECH_atlas
+site: https://atlas-science.github.io/INTERSPEECH_atlas/
+kinds:
+  paper: ["Poster", "Industr", "Demo"]   # a session with such a word in its name holds papers of the usual length
+intro: >-
+  Every circle is a person who took part in INTERSPEECH, the largest conference on speech: how people speak and hear,
+  and how machines learn to do the same. It grew out of two series that were held in turn, EUROSPEECH in Europe (since 1987)
+  and ICSLP on the other continents (since 1990); since 2000 they are one yearly conference.
+  The topics are, for example, a telephone that writes down what you say, a program that reads a book aloud in a natural voice,
+  a hearing aid that takes the noise of a street away, or how a baby learns to tell one sound from another.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at INTERSPEECH.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every author an id of their own,
+  so two people with the same name stay two circles; the sessions come from the ISCA Archive, the chairs of the sessions,
+  the survey talks and the tutorials from the printed programmes and the web sites of the conferences.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the session chairs of 1987-2000, 2003-2005, 2007, 2009-2015 and 2020-2022 (the programmes that are open do not name them);
+  the keynotes of 2000; the tutorials of 1987-2001, 2004, 2009, 2012 (only the names of the speakers are open) and 2015, and most tutorials of 2014.
+talks_note: >-
+  Keynotes, survey and other invited talks and tutorials are shown with a label and counted apart from the papers; choose what to see
+  in the list “Show”. Papers shown on a poster are full papers at INTERSPEECH, so they are counted as papers; “Show & Tell” works are demos.

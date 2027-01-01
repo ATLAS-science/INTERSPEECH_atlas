@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Session 1,,,,asvspoof2021.txt
+1,2021,paper,End-to-end spectro-temporal graph attention networks for speaker verification anti-spoofing and speech deepfake detection,Hemlata Tak; Jee-weon Jung; Jose Patino; Madhu Kamble; Massimiliano Todisco; Nicholas Evans,Session 1,,asvspoof2021.txt
+1,2021,paper,Multi-task Learning in Utterance-level and Segmental-level Spoof Detection,Lin Zhang; Xin Wang; Erica Cooper; Junichi Yamagishi,Session 1,,asvspoof2021.txt
+1,2021,paper,The DKU-CMRI System for the ASVspoof 2021 Challenge: Vocoder based Replay Channel Response Estimation,Xingming Wang; Xiaoyi Qin; Tinglong Zhu; Chao Wang; Shilei Zhang; Ming Li,Session 1,,asvspoof2021.txt
+1,2021,session,Session 2,,,,asvspoof2021.txt
+1,2021,paper,Raw Differentiable Architecture Search for Speech Deepfake and Spoofing Detection,Wanying Ge; Jose Patino; Massimiliano Todisco; Nicholas Evans,Session 2,,asvspoof2021.txt
+1,2021,paper,"Known-unknown Data Augmentation Strategies for Detection of Logical Access, Physical Access and Speech Deepfake Attacks: ASVspoof 2021",Rohan Kumar Das,Session 2,,asvspoof2021.txt
+1,2021,paper,Multiple-Point Input and Time-Inverted Speech Signal for The ASVspoof 2021 Challenge,Sunghyun Yoon; Ha-Jin Yu,Session 2,,asvspoof2021.txt
+1,2021,paper,Deep Metric Learning for Replay Attack Detection,Yuan Lei; Xiao Huo; Yuzong Jiao; Yiu Kei Li,Session 2,,asvspoof2021.txt
+1,2021,session,Session 3,,,,asvspoof2021.txt
+1,2021,paper,ASVspoof 2021: accelerating progress in spoofed and deepfake speech detection,Junichi Yamagishi; Xin Wang; Massimiliano Todisco; Md Sahidullah; Jose Patino; Andreas Nautsch; Xuechen Liu; Kong Aik Lee; Tomi Kinnunen; Nicholas Evans; Héctor Delgado,Session 3,,asvspoof2021.txt
+1,2021,session,Session 4,,,,asvspoof2021.txt
+1,2021,paper,"Speech is Silver, Silence is Golden: What do ASVspoof-trained Models Really Learn?",Nicolas Müller; Franziska Dieckmann; Pavel Czempin; Roman Canals; Konstantin Böttinger; Jennifer Williams,Session 4,,asvspoof2021.txt
+1,2021,paper,STC Antispoofing Systems for the ASVspoof2021 Challenge,Anton Tomilov; Aleksei Svishchev; Marina Volkova; Artem Chirkovskiy; Alexander Kondratev; Galina Lavrentyeva,Session 4,,asvspoof2021.txt
+1,2021,paper,The Biometric Vox System for the ASVspoof 2021 Challenge,Joaquín Cáceres; Roberto Font; Teresa Grau; Javier Molina,Session 4,,asvspoof2021.txt
+1,2021,paper,UR Channel-Robust Synthetic Speech Detection System for ASVspoof 2021,Xinhui Chen; You Zhang; Ge Zhu; Zhiyao Duan,Session 4,,asvspoof2021.txt
+1,2021,session,Session 5,,,,asvspoof2021.txt
+1,2021,paper,Investigation on activation functions for robust end-to-end spoofing attack detection system,Woo Hyun Kang; Jahangir Alam; Abderrahim Fathan,Session 5,,asvspoof2021.txt
+1,2021,paper,Pindrop Labs' Submission to the ASVspoof 2021 Challenge,Tianxiang Chen; Elie Khoury; Kedar Phatak; Ganesh Sivaraman,Session 5,,asvspoof2021.txt
+1,2021,paper,LARIHS ASSERT Reassessment for Logical Access ASVspoof 2021 Challenge,Zhor Benhafid; Sid Ahmed Selouani; Mohammed Sidi Yakoub; Abderrahmane Amrouche,Session 5,,asvspoof2021.txt
+1,2021,paper,CRIM's System Description for the ASVSpoof2021 Challenge,Woo Hyun Kang; Jahangir Alam; Abderrahim Fathan,Session 5,,asvspoof2021.txt
+2,2024,session,ASVspoof 5 Challenge Summary,,,,asvspoof2024.txt
+2,2024,paper,"ASVspoof 5: crowdsourced speech data, deepfakes, and adversarial attacks at scale",Xin Wang; Héctor Delgado; Hemlata Tak; Jee-weon Jung; Hye-jin Shim; Massimiliano Todisco; Ivan Kukanov; Xuechen Liu; Md Sahidullah; Tomi Kinnunen; Nicholas Evans; Kong Aik Lee; Junichi Yamagishi,ASVspoof 5 Challenge Summary,,asvspoof2024.txt
+2,2024,session,ASVspoof 5 Site Presentation 1,,,,asvspoof2024.txt
+2,2024,paper,ParallelChain Lab's anti-spoofing systems for ASVspoof 5,Thien Tran; Thanh Duc Bui; Panagiotis Simatis,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,Data augmentations for audio deepfake detection for the ASVspoof5 closed condition,Raphaël Duroselle; Olivier Boeffard; Adrien Courtois; Hubert Nourtel; Champion Pierre; Heiko Agnoli; Jean-François Bonastre,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,BUT systems and analyses for the ASVspoof 5 Challenge,Johan Rohdin; Lin Zhang; Plchot Oldřich; Vojtěch Staněk; David Mihola; Junyi Peng; Themos Stafylakis; Dmitriy Beveraki; Anna Silnova; Jan Brukner; Lukáš Burget,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,Whispeak speech deepfake detection systems for the ASVspoof5 Challenge,Pierre Falez; Tony Marteau,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,The SHADOW team submission to the ASVSpoof 2024 Challenge,Jesus Antonio Villalba; Tiantian Feng; Thomas Thebaud; Jihwan Lee; Shrikanth Narayanan; Najim Dehak,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,IDVoice team system description for ASVSpoof5 Challenge,Anton Okhotnikov; Ivan Yakovlev; Nikita Torgashov; Rostislav Makarov; Esteban Gómez; Pavel Malov; Alexandr Alenin; Andrei Balykin,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,AASIST3: KAN-enhanced AASIST speech deepfake detection using SSL features and additional regularization for the ASVspoof 2024 Challenge,Kirill Borodin; Vasiliy Kudryavtsev; Dmitrii Korzh; Alexey Efimenko; Grach Mkrtchian; Mikhail Gorodnichev; Oleg Y. Rogov,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,Robust audio deepfake detection: exploring front-/back-end combinations and data augmentation strategies for the ASVspoof5 Challenge,Karla Schäfer; Jeong-Eun Choi; Matthias Neu,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,SZU-AFS antispoofing system for the ASVspoof 5 Challenge,Yuxiong Xu; Jiafeng Zhong; Sengui Zheng; Zefeng Liu; Bin Li,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,paper,Exploring WavLM back-ends for speech spoofing and deepfake detection,Théophile Stourbe; Victor Miara; Theo Lepage; Reda Dehak,ASVspoof 5 Site Presentation 1,,asvspoof2024.txt
+2,2024,session,ASVspoof 5 and Beyond,,,,asvspoof2024.txt
+2,2024,paper,Analyzing the impact of splicing artifacts in partially fake speech signals,Viola Negroni; Davide Salvi; Paolo Bestagini; Stefano Tubaro,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,Exploring generalization to unseen audio data for spoofing: insights from SSL models,Atharva Kulkarni; Hoan My Tran; Ajinkya Kulkarni; Sandipana Dowerah; Damien Lolive; Mathew Maginai Doss,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,Malacopula: adversarial automatic speaker verification attacks using a neural-based generalised Hammerstein model,Massimiliano Todisco; Michele Panariello; Xin Wang; Héctor Delgado; Kong Aik Lee; Nicholas Evans,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,Temporal variability and multi-viewed self-supervised representations to tackle the ASVspoof5 Deepfake Challenge,Yuankun Xie; Xiaopeng Wang; Zhiyong Wang; Ruibo Fu; Wen Zhengqi; Haonan Cheng; Long Ye,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,USTC-KXDIGIT system description for ASVspoof5 Challenge,Yihao Chen; Haochen Wu; Nan Jiang; Xiang Xia; Qing Gu; YunQi Hao; Pengfei Cai; Yu Guan; Jialong Wang; Wei-Lin Xie; Lei Fang; Sian Fang; Yan Song; Wu Guo; Lin Liu; Minqiang Xu,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,Learn from real: reality defender's submission to ASVspoof5 Challenge,Yi Zhu; Chirag Goel; Surya Koppisetti; Trang Tran; Ankur Kumar; Gaurav Bharaj,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,A single end-to-end voice anti-spoofing model with graph attention and feature aggregation for ASVspoof 5 Challenge,Weijiang Xia; Haipeng Peng; Lixiang Li; Yeqing Ren,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,paper,A universal deception speech detection based on an innovative progressive training method with improved virtual softmax and data balance,Jian Guo; Xiaoyan Fu,ASVspoof 5 and Beyond,,asvspoof2024.txt
+2,2024,session,ASVspoof 5 Site Presentation 2,,,,asvspoof2024.txt
+2,2024,paper,Spoofing-robust speaker verification using parallel embedding fusion: BTU speech group's approach for ASVspoof5 Challenge,Oğuzhan Kurnaz; Selim Can Demirtaş; Aykut Büker Jagabandhu Mishra; Cemal Hanilçi,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,ASASVIcomtech: the Vicomtech-UGR speech deepfake detection and SASV systems for the ASVspoof5 Challenge,Juan M. Martín-Doñas; Eros Rosello; Angel M. Gomez; Aitor Álvarez; Iván López-Espejo; Antonio M. Peinado,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,Intema system description for the ASVspoof5 Challenge: power weighted score fusion,Ali Aliyev; Alexander Kondratev,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,Enhancing spoofing detection in ASVspoof 5 Workshop 2024: fusion of WavLM-ResNet18-SA for optimal performance against speech deepfakes,Po-Cheng Chan; Wei-Yu Chen; Jia-Ching Wang,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,ASVspoof 5 Challenge: advanced ResNet architectures for robust voice spoofing detection,Anh-Tuan Dao; Mickael Rouvier; Driss Matrouf,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,WavLM model ensemble for audio deepfake detection,David Combei; Adriana Stan; Dan Oneata; Horia Cucu,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,A study of guided masking data augmentation for deepfake speech detection,Duc-Tuan Truong; Yikang Wang; Kong Aik Lee; Ming Li; Hiromitsu Nishizaki; Eng Siong Chng,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,paper,Augmentation through laundering attacks for audio spoof detection,Hashim Ali; Surya Subramani; Hafiz Malik,ASVspoof 5 Site Presentation 2,,asvspoof2024.txt
+2,2024,session,Organizers,,,,asvspoof2024.txt
+2,2024,talk,Organizing committee,Héctor Delgado (organizer); Nicholas Evans (organizer); Jee-weon Jung (organizer); Tomi Kinnunen (organizer); Ivan Kukanov (organizer); Kong Aik Lee (organizer); Xuechen Liu (organizer); Hye-jin Shim (organizer); Md Sahidullah (organizer); Hemlata Tak (organizer); Massimiliano Todisco (organizer); Xin Wang (organizer); Junichi Yamagishi (organizer),Organizers,,asvspoof2024.txt

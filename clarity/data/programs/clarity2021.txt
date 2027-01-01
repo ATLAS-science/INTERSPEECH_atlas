@@ -1,0 +1,22 @@
+# Clarity 2021, held with INTERSPEECH 2021
+# source: https://www.isca-archive.org/clarity_2021/ (read 2027-01-01)
+# source: https://www.isca-archive.org/clarity_2021/ (read 2027-01-01)
+@session Tutorials |
+Tutorial: Hearing loss and hearing-aid signal processing | Karolina Smeds {Karolina Smeds Dblpdehxadah}
+Tutorial: Objective intelligibility and quality measures of hearing-aid processed speech | James M. Kates {James M. Kates Dblpehxjbhh}
+@session Invited Talks |
+@invited An acoustician’s experience of using a hearing aid | Barry M. Gibbs
+@invited Machine listening in dynamic environments | Christine Evers {Christine Evers Dblpfdxhacc}
+@session Oral Session 1 |
+ELO-SPHERES consortium system description for the first Clarity challenge | Alastair H. Moore {Alastair H. Moore Dblpbdjxhefg}; Sina Hafezi {Sina Hafezi Dblpbhdxgjhe}; Rebecca Vos; Mike Brookes {Mike Brookes Dblpebxegbi}; Patrick A. Naylor {Patrick A. Naylor Dblpcexfehc}; Mark Huckvale {Mark Huckvale Dblpjfxgeag}; Stuart Rosen {Stuart Rosen Dblpdixgbed}; Tim Green {Tim Green Dblpfbxbebb}; Gaston Hilkhuysen {Gaston Hilkhuysen Dblpbcexjaih}
+BUT system for the first Clarity enhancement challenge | Kateřina Žmolíková {Kateřina Žmolíková Dblpbiaxcjba}; Jan "Honza" Cernocky {Jan "Honza" Cernocky Dblpjdxcfaj}
+Listening with Googlears: Low-latency neural multiframe beamforming and equalization for hearing aids | Samuel Yang {Samuel Yang Dblpbhbxgicb}; Scott Wisdom {Scott Wisdom Dblpbejxabbj}; Chet Gnegy {Chet Gnegy Dblpbdixdbde}; Richard F. Lyon {Richard F. Lyon Dblpeixdacb}; Sagar Savia
+Combining binaural LCMP beamforming and deep multi-frame filtering for joint dereverberation and interferer reduction in the Clarity-2021 challenge | Marvin Tammen {Marvin Tammen Dblpccgxfggh}; Henri Gode {Henri Gode Dblpcjexfjha}; Hendrik Kayser {Hendrik Kayser Dblphjxbeff}; Eike Nustede; Nils Westhausen {Nils L. Westhausen Dblpcgfxgeha}; Jörn Anemüller {Jörn Anemüller Dblphgxejcg}; Simon Doclo {Simon Doclo Dblpbbxbede}
+@session Oral Session 2 |
+A two-stage end-to-end system for speech-in-noise hearing aid processing | Zehai Tu {Zehai Tu Dblpchhxeabb}; Jisi Zhang {Jisi Zhang Dblpchaxefai}; Ning Ma {Ning Ma Dblpgaxdgdeyc}; Jon Barker {Jon Barker Dblpfaxccbc}
+A cascaded speech enhancement for hearing aids in noisy-reverberant conditions | Xi Chen {Xi Chen Dblpbgxdcid}; Yupeng Shi {Yupeng Shi Dblpceaxhhfi}; Wei Xiao {Wei Xiao Dblpcaxehje}; Meng Wang {Meng Wang Dblpjdxghgf}; Tingzhao Wu {Tingzhao Wu Dblpbfgxagid}; Shi-dong Shang; Nengheng Zheng {Nengheng Zheng Dblpjhxfbfi}; Qinglin Meng {Qinglin Meng Dblpcfxbagbg}
+Binaural speech enhancement based on deep attention layers | Tom Gajecki {Tom Gajecki Dblpbjjxjfef}; Waldo Nogueira {Waldo Nogueira Dblpibxjbhe}
+Hearing aid speech enhancement using U-Net convolutional neural networks | Paul Kendrick {Paul Kendrick Dblpccxgfbf}
+Towards intelligibility oriented audio-visual speech enhancement | Tassadaq Hussain {Tassadaq Hussain Dblpjdxbaiac}; Mandar Gogate {Mandar Gogate Dblpbihxffad}; Kia K. Dashtipour {Kia K. Dashtipour Dblpbiexeaga}; Amir Hussain {Amir Hussain Dblpadxghhc}
+@session Organizers |
+@talk Organizing committee | Michael Akeroyd {Michael Akeroyd Dblpcgixidia} [organizer]; Jon Barker {Jon Barker Dblpfaxccbc} [organizer]; Trevor Cox {Trevor Cox Dblpghxdade} [organizer]; John Culling {John Culling Dblpafxhbgg} [organizer]; Simone Graetzer {Simone Graetzer Dblpbhaxbhde} [organizer]; Graham Naylor {Graham Naylor Dblpdbfxgeha} [organizer]; Eszter Porter {Eszter Porter Dblpdbfxgbhb} [organizer]; Rhoddy Viveros Muñoz {Rhoddy Viveros Muñoz Dblpdbfxgeid} [organizer]

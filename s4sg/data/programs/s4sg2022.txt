@@ -1,0 +1,20 @@
+# S4SG 2022, held with INTERSPEECH 2022
+# source: https://www.isca-archive.org/s4sg_2022/ (read 2027-01-01)
+# source: https://www.isca-archive.org/s4sg_2022/ (read 2027-01-01)
+@session Low-Resource/Multilingual NLP |
+What does it really take to build speech recognition systems for the next billion users? | Pratyush Kumar {Pratyush Kumar Dblpcfxcegi}
+Annotated Speech Corpus for Low Resource Indian Langauges: Awadhi, Bhojpuri, Braj and Magahi | Ritesh Kumar; Siddharth Singh {Siddharth Singh Dblpchxfceb}; Shyam Ratan {Shyam Ratan Dblpdahxdchf}; Mohit Raj {Mohit Raj Dblpdbjxcibe}; Sonal Sinha {Sonal Sinha Dblpdbhxbcfh}; Sumitra Mishra; Bornini Lahiri {Bornini Lahiri Dblpbeixihbg}; Vivek Seshadri {Vivek Seshadri Dblpbbhxafgb}; Kalika Bali {Kalika Bali Dblpbjxfhbh}; Atul Kr. Ojha {Atul Kr. Ojha Dblpcbhxdaef}
+Towards an Automatic Speech Recognizer for the Choctaw language | Jacqueline Brixey {Jacqueline Brixey Dblpbigxejgc}; David Traum {David Traum Dblpeixcjdc}
+Building TTS systems for low resource languages under resource constraints | Perez Ogayo {Perez Ogayo Dblpchgxabgj}; Graham Neubig {Graham Neubig Dblpadxibff}; Alan W Black {Alan W Black Dblpbxalanwblack}
+@session Panel Discussion and Miscellaneous Topics |
+Panel Discussion: Data Collection, Bias, and Ethical Concerns in Speech Processing | Odette Scharenborg {Odette Scharenborg Dblpihxbdgf}; Emily Ahn {Emily Ahn Dblpdijxhfgc}; Gopala Anumanchipalli {Gopala Anumanchipalli Dblpfexhice}; Sakriani Sakti {Sakriani Sakti Dblphbxdhbh}; Alan W Black {Alan W Black Dblpbxalanwblack}
+Can Smartphones be a cost-effective alternative to LENA for Early Childhood Language Intervention? | Satwik Dutta {Satwik Dutta Dblpcgdxjdcd}; Jacob C. Reyna {Jacob C. Reyna Dblpddaxjide}; Jay F. Buzhardt {Jay F. Buzhardt Dblpbiixbeee}; Dwight Irvin {Dwight Irvin Dblpbifxaehc}; John H.L. Hansen {John H.L. Hansen Dblpifxcgjj}
+Comparing data augmentation and training techniques to reduce bias against non-native accents in hybrid speech recognition systems | Yixuan Zhang {Yixuan Zhang Dblpfhxbceayb}; Yuanyuan Zhang {Yuanyuan Zhang Dblpcdxgbif}; Tanvina Patel {Tanvina Patel Dblpccgxcabe}; Odette Scharenborg {Odette Scharenborg Dblpihxbdgf}
+Text Normalization for Speech Systems for All Languages | Athiya Deviyani {Athiya Deviyani Dblpdbjxggeb}; Alan W Black {Alan W Black Dblpbxalanwblack}
+@session Medical Applications |
+Multimodal Dialog Technologies for Neurological and Mental Health | Vikram Ramanarayanan {Vikram Ramanarayanan Dblpddxjcdb}
+Assessing ASR Model Quality on Disordered Speech using BERTScore | Jimmy Tobin {Jimmy Tobin Dblpcjhxfhji}; Qisheng Li {Qisheng Li Dblpbfaxiehg}; Subhashini Venugopalan {Subhashini Venugopalan Dblpcbxbbaee}; Katie Seaver {Katie Seaver Dblpdbfxgcad}; Richard Cave {Richard Cave Dblpcdjxjdde}; Katrin Tomanek {Katrin Tomanek Dblphdxhagd}
+Cross-Teager Cepstral Coefficients For Dysarthric Severity Level Classification | Anand Therattil {Anand Therattil Dblpdchxbdbd}; Aastha Kachhi {Aastha Kachhi Dblpdcbxgjfg}; Hemant Patil {Hemant Patil Dblpbixida}
+Highly Intelligible Speech Synthesis for Spinal Muscular Atrophy Patients Based on Model Adaptation | Takuma Yoshimoto; Ryoichi Takashima {Ryoichi Takashima Dblpccxihfi}; Chiho Sasaki {Chiho Sasaki Dblpdbixgief}; Tetsuya Takiguchi {Tetsuya Takiguchi Dblphjxeeif}
+@session Organizers |
+@talk Organizing committee | Anurag Katakkar {Anurag Katakkar Dblpdaexdegg} [organizer]; Alan W Black {Alan W Black Dblpbxalanwblack} [organizer]

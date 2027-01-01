@@ -1,0 +1,5 @@
+# VoxSRC 2019, held with INTERSPEECH 2019
+# source: http://www.robots.ox.ac.uk/~vgg/data/voxceleb/interspeech2019.html (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Arsha Nagrani {Arsha Nagrani Dblpcacxbjcc} [organizer]; Joon Son Chung {Joon Son Chung Dblpbgaxcgjc} [organizer]; Andrew Zisserman {Andrew Zisserman Dblpzxandrewzisserman} [organizer]; Ernesto Coto {Ernesto Coto Dblpacxejfh} [organizer]; Weidi Xie {Weidi Xie Dblpbjjxbhbi} [organizer]; Mitchell McLaren {Mitchell McLaren Dblpjaxegdj} [organizer]; Douglas A. Reynolds {Douglas A. Reynolds Dblpcbxccfa} [organizer]

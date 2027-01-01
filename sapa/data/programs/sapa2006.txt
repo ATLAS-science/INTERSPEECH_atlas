@@ -1,0 +1,19 @@
+# SAPA 2006, held with INTERSPEECH 2006
+# source: https://www.isca-archive.org/sapa_2006/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Perception and Music |
+A probability model for interaural phase difference | Michael I. Mandel {Michael I. Mandel Dblpigxdije}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}
+Sparseness and speech perception in noise | Guoping Li {Guoping Li Dblpgcxfacc}; Mark E. Lutman {Mark E. Lutman Dblpfexjcgb}
+Frequency component restoration for music sounds using local probabilistic models with maximum entropy learning | Tomonori Izumitani {Tomonori Izumitani Dblpgixeiec}; Kunio Kashino {Kunio Kashino Dblpgixgfb}
+A statistical model of timbre perception | Hiroko Terasawa {Hiroko Terasawa Dblphgxjcgi}; Malcolm Slaney {Malcolm Slaney Dblphfxgidh}; Jonathan Berger {Jonathan Berger Dblphcxgbae}
+@session Source Separation |
+The Iroquois model: using temporal dynamics to separate speakers | Steven J. Rennie {Steven J. Rennie Dblpefxcehd}; Peder A. Olsen {Peder A. Olsen Dblpbdxfjhi}; John R. Hershey {John R. Hershey Dblpgaxehje}; Trausti T. Kristjansson {Trausti T. Kristjansson Dblpadxdbda}
+Estimating single-channel source separation masks: relevance vector machine classifiers vs. pitch-based masking | Ron J. Weiss {Ron J. Weiss Dblpadxiafc}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}
+Structuring time domain blind source separation algorithms for CASA integration | Björn Schölling {Björn Schölling Dblpcixheg}; Martin Heckmann {Martin Heckmann Dblpcgxeibi}; Frank Joublin {Frank Joublin Dblpjhxdeef}; Christian Goerick {Christian Goerick Dblpdjxfdcj}
+Leak energy based missing feature mask generation for ICA and GSS and its evaluation with simultaneous speech recognition | Shun'ichi Yamamoto {Shun'ichi Yamamoto Dblpaixdjbe}; Ryu Takeda {Ryu Takeda Dblpghxcagg}; Kazuhiro Nakadai {Kazuhiro Nakadai Dblpdixfef}; Mikio Nakano {Mikio Nakano Dblpfdxbcgj}; Hiroshi Tsujino {Hiroshi Tsujino Dblpgjxbadg}; Jean-Marc Valin {Jean-Marc Valin Dblpihxgchb}; Kazunori Komatani {Kazunori Komatani Dblpcbxgegi}; Tetsuya Ogata {Tetsuya Ogata Dblpdixbgfi}; Hiroshi G. Okuno {Hiroshi G. Okuno Dblpajxcccc}
+@session Speech Analysis, Recognition, and Synthesis |
+Improving the noise-robustness of mel-frequency cepstral coefficients for speech processing | Sourabh Ravindran {Sourabh Ravindran Dblpfbxdjcd}; David V. Anderson {David V. Anderson Dblphjxghhe}; Malcolm Slaney {Malcolm Slaney Dblphfxgidh}
+Speech recognition for a robot under its motor noises by selective application of missing feature theory and MLLR | Yoshitaka Nishimura {Yoshitaka Nishimura Dblpdfxfgcd}; Mikio Nakano {Mikio Nakano Dblpfdxbcgj}; Kazuhiro Nakadai {Kazuhiro Nakadai Dblpdixfef}; Hiroshi Tsujino {Hiroshi Tsujino Dblpgjxbadg}; Mitsuru Ishizuka {Mitsuru Ishizuka Dblpixmishizuka}
+LSM-based feature extraction for concatenative speech synthesis | Jerome R. Bellegarda {Jerome R. Bellegarda Dblpaexdgfh}
+Study of noise robust voice activity detection based on periodic component to aperiodic component ratio | Kentaro Ishizuka {Kentaro Ishizuka Dblpjfxgae}; Tomohiro Nakatani {Tomohiro Nakatani Dblpdixfbhj}

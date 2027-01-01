@@ -1,0 +1,110 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Keynote speech,,,,smm2018.txt
+1,2018,keynote,State of Mind Sensing from Speech: State of Matters and What Matters,Björn W. Schuller,Keynote speech,,smm2018.txt
+1,2018,keynote,Distinctive and overlapping neural correlates of music and speech,Shantala Hegde,Keynote speech,,smm2018.txt
+1,2018,session,Chair's address,,,,smm2018.txt
+1,2018,paper,New directions in psychophysiology: A multidisciplinary perspective,Mayuri Duggirala,Chair's address,,smm2018.txt
+1,2018,paper,Acoustic cues of prosodic stability in the perceptual distinction between speech and singing,João Cabral,Chair's address,,smm2018.txt
+1,2018,session,Detecting mental states from speech,,,,smm2018.txt
+1,2018,paper,Discriminating between High-Arousal and Low-Arousal Emotional States of Mind using Acoustic Analysis,Esther Ramdinmawii; Vinay Kumar Mittal,Detecting mental states from speech,,smm2018.txt
+1,2018,paper,Emotional Speech Classifier Systems: For Sensitive Assistance to support Disabled Individuals,Vishnu Vidyadhara Raju Vegesna; Priyam Jain; Krishna Gurugubelli; Anil Kumar Vuppala,Detecting mental states from speech,,smm2018.txt
+1,2018,paper,Analysis of Speech Emotions in Realistic Environments,Biswajit Dev Sarma; Rohan Kumar Das; Abhishek Dey; Risto Haukioja,Detecting mental states from speech,,smm2018.txt
+1,2018,paper,Time-frequency spectral error for analysis of high arousal speech,Gangamohan Paidi; Suryakanth V. Gangashetty; B. Yegnanarayana,Detecting mental states from speech,,smm2018.txt
+1,2018,paper,CNN+LSTM Architecture for Speech Emotion Recognition with Data Augmentation,Caroline Etienne; Guillaume Fidanza; Andrei Petrovskii; Laurence Devillers; Benoit Schmauch,Detecting mental states from speech,,smm2018.txt
+1,2018,session,Effect of music and audio on mental states,,,,smm2018.txt
+1,2018,paper,Task-Independent EEG based Subject Identification using Auditory Stimulus,Vinothkumar D.; Mari Ganesh Kumar; Abhishek Kumar; Hitesh Gupta; M. S. Saranya; Mriganka Sur; Hema A. Murthy,Effect of music and audio on mental states,,smm2018.txt
+1,2018,paper,A component-based approach to study the effect of Indian music on emotions,Venkata Subramanian Viraraghavan; Arpan Pal; Hema A. Murthy; R. Aravind,Effect of music and audio on mental states,,smm2018.txt
+1,2018,session,Organizers,,,,smm2018.txt
+1,2018,talk,Organizing committee,Venkata Subramanian Viraraghavan (organizer); Suryakanth V. Gangashetty (organizer); Balamuralidhar P (organizer); Sunil Kumar Kopparapu (organizer),Organizers,,smm2018.txt
+2,2019,session,Forenoon keynote speech,,,,smm2019.txt
+2,2019,keynote,Understanding affective expressions and experiences through behavioral machine intelligence,Shrikanth Narayanan,Forenoon keynote speech,,smm2019.txt
+2,2019,session,Detecting mental states from speech,,,,smm2019.txt
+2,2019,paper,Prosodic and voice quality analyses of loud speech: differences of hot anger and far-directed speech,Carlos Toshinori Ishi; Takayuki Kanda,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,A protocol for collecting speech data with varying degrees of trust,Lara Gauder; Agustín Gravano; Luciana Ferrer; Pablo Riera; Silvina Brussino,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,No Sample Left Behind: Towards a Comprehensive Evaluation of Speech Emotion Recognition Systems,Pablo Riera; Luciana Ferrer; Agustín Gravano; Lara Gauder,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,Towards Feature-space Emotional Speech Adaptation for TDNN based Telugu ASR systems,Vishnu Vidyadhara Raju Vegesna; Krishna Gurugubelli; Mirishkar Sai Ganesh; Anil Kumar Vuppala,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,Detection of emotional states of OCD patients in an exposure-response prevention therapy scenario,Kaajal Gupta; Anzar Zulfiqar; Pushpa Ramu; Tilak Purohit; V. Ramasubramanian,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,New Features for Speech Activity Detection,A. K. Punnoose,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,Transformation of voice quality in singing using glottal source features,João P Cabral; Alexsandro R. Meireles,Detecting mental states from speech,,smm2019.txt
+2,2019,paper,A Successive Difference Feature for Detecting Emotional Valence from Speech,Gauri Deshpande; Venkata Subramanian Viraraghavan; Rahul Gavas,Detecting mental states from speech,,smm2019.txt
+2,2019,session,Afternoon keynote speech,,,,smm2019.txt
+2,2019,keynote,Everyday Features for Everyday Listening,John Ashley Burgoyne,Afternoon keynote speech,,smm2019.txt
+2,2019,session,Effect of music and audio on mental states,,,,smm2019.txt
+2,2019,paper,Visualizing Carnatic music as projectile motion in a uniform gravitational field,Venkata Subramanian Viraraghavan; Rahul Gavas; Hema A. Murthy; R. Aravind,Effect of music and audio on mental states,,smm2019.txt
+2,2019,paper,Using Shared Vector Representations of Words and Chords in Music for Genre Classification,Timothy Greer; Shrikanth Narayanan,Effect of music and audio on mental states,,smm2019.txt
+2,2019,paper,MAD-EEG: an EEG dataset for decoding auditory attention to a target instrument in polyphonic music,Giorgia Cantisani; Gabriel Trégoat; Slim Essid; Gaël Richard,Effect of music and audio on mental states,,smm2019.txt
+2,2019,paper,Mining Mental States using Music Associations,Rajat Agarwal; Ravinder Singh; Suvi Saarikallio; Katrina McFerran; Vinoo Alluri,Effect of music and audio on mental states,,smm2019.txt
+2,2019,paper,Synaesthesia: How can it be used to enhance the audio-visual perception of music and multisensory design in digitally enhanced environments?,Svetlana Rudenko; João P Cabral,Effect of music and audio on mental states,,smm2019.txt
+2,2019,session,Organizers,,,,smm2019.txt
+2,2019,talk,Organizing committee,Venkata Subramanian Viraraghavan (organizer); Alexander Schindler (organizer); João P Cabral (organizer); Sachin Patel (organizer); Mayuri Duggirala (organizer); Gauri Deshpande (organizer); Balamuralidhar P (organizer); Arpan Pal (organizer); Ramesh K. Ramakrishnan (organizer); Sunil Kumar Kopparapu (organizer),Organizers,,smm2019.txt
+3,2020,session,Keynote speech A,,,,smm2020.txt
+3,2020,keynote,Cognitive mechanism of auditory emotion and inspiration for emotion recognition,Haifeng Li,Keynote speech A,,smm2020.txt
+3,2020,session,Session A: Effect of music and audio on mental states,,,,smm2020.txt
+3,2020,paper,Static and Dynamic Measures of Active Music Listening as Indicators of Depression Risk,Aayush Surana; Yash Goyal; Vinoo Alluri,Session A: Effect of music and audio on mental states,,smm2020.txt
+3,2020,paper,Grammar-constrained music generation for unconstrained doodling,Venkata Subramanian Viraraghavan; Vasundhara Agrawal; Rahul Gavas; Tince Varghese; Varnika Naik; Mayuri Duggirala; Ramesh K. Ramakrishnan,Session A: Effect of music and audio on mental states,,smm2020.txt
+3,2020,session,Keynote speech B,,,,smm2020.txt
+3,2020,keynote,Multimodal emotion recognition: Understanding the production process before modeling multimodal behaviors,Carlos Busso,Keynote speech B,,smm2020.txt
+3,2020,session,Session B: Detecting mental states from speech,,,,smm2020.txt
+3,2020,paper,"Studies on Paralinguistic Sounds, Emotional Speech and Expressive Voices",Devi Bhavani Kadali; Vinay Kumar Mittal,Session B: Detecting mental states from speech,,smm2020.txt
+3,2020,paper,Ranking Contact Center Conversations using Dynamic Programming based Pattern Matching,Meghna A Pandharipande; Upasana Tiwari; Rupayan Chakraborty; Sunil Kumar Kopparapu,Session B: Detecting mental states from speech,,smm2020.txt
+3,2020,paper,Correlation based Multi-phasal models for improved imagined speech EEG recognition,Rini A. Sharon; Hema A. Murthy,Session B: Detecting mental states from speech,,smm2020.txt
+3,2020,paper,Role of emotion words in detecting emotional valence from speech,Venkata Subramanian Viraraghavan; Rahul Gavas; Ramesh K. Ramakrishnan,Session B: Detecting mental states from speech,,smm2020.txt
+3,2020,session,Organizers,,,,smm2020.txt
+3,2020,talk,Organizing committee,Venkata Subramanian Viraraghavan (organizer); Saho Xi (organizer); Alexander Schindler (organizer); João P Cabral (organizer); Gauri Deshpande (organizer); Sachin Patel (organizer),Organizers,,smm2020.txt
+4,2021,session,Keynote speech A,,,,smm2021.txt
+4,2021,keynote,My Music and I: The interplay between music and individual differences,Vinoo Alluri,Keynote speech A,,smm2021.txt
+4,2021,session,Session A: Influencing mental states,,,,smm2021.txt
+4,2021,paper,How Much do Lyrics Matter? Analysing Lyrical Simplicity Preferences for Individuals At Risk of Depression,Jaidev Shriram; Sreeharsha Paruchuri; Vinoo Alluri,Session A: Influencing mental states,,smm2021.txt
+4,2021,paper,Distance Metrics to Aid Rāga-selection in Subjective Studies,Venkata Subramanian Viraraghavan; Arpan Pal; R. Aravind; Hema A. Murthy,Session A: Influencing mental states,,smm2021.txt
+4,2021,session,Keynote speech B,,,,smm2021.txt
+4,2021,keynote,"Music of Speech, and Speech of Depression",Sageev Oore,Keynote speech B,,smm2021.txt
+4,2021,session,Session B: Detecting mental states,,,,smm2021.txt
+4,2021,paper,Sine-Wave Speech and Privacy-Preserving Depression Detection,Sri Harsha Dumpala; Rudolf Uher; Stan Matwin; Michael Kiefte; Sageev Oore,Session B: Detecting mental states,,smm2021.txt
+4,2021,paper,"Contribution of F0 Contour Level, F0 Contour Shape and Durations Towards Perception of Lombard Speech",Kishore Kumar Botsa; Gangamohan Paidi; Suryakanth V. Gangashetty,Session B: Detecting mental states,,smm2021.txt
+4,2021,paper,Analysis of Glottal Activity of High Arousal and Falsetto Voice,Gangamohan Paidi; Kishore Kumar Botsa; Suryakanth V. Gangashetty,Session B: Detecting mental states,,smm2021.txt
+4,2021,session,Organizers,,,,smm2021.txt
+4,2021,talk,Organizing committee,Meghna A Pandharipande (organizer); Pavel Matejka (organizer); Venkata Subramanian Viraraghavan (organizer); João P Cabral (organizer); Alexander Schindler (organizer),Organizers,,smm2021.txt
+5,2022,session,Keynote speech A,,,,smm2022.txt
+5,2022,keynote,The Potential of smartphones voice recordings to monitor depression severity,Nicholas Cummins,Keynote speech A,,smm2022.txt
+5,2022,session,Session A,,,,smm2022.txt
+5,2022,paper,Detecting Anxiety and Depression from Phone Conversations using x-vectors,Namhee Kwon; Shahruk Hossain; Nate Blaylock; Henry O'Connell; Naomi Hachen; Joseph Gwin,Session A,,smm2022.txt
+5,2022,paper,Automatic detection of short-term sleepiness state. Sequence-to-Sequence modelling with global attention mechanism,Edward L. Campbell; Laura Docío Fernández; Carmen García-Mateo; André Wittenborn; Jarek Krajewski; Nicholas Cummins,Session A,,smm2022.txt
+5,2022,session,Keynote speech B,,,,smm2022.txt
+5,2022,keynote,Exploring the correspondence between singers' gestures and melody with deep learning,Preeti Rao,Keynote speech B,,smm2022.txt
+5,2022,session,Session B,,,,smm2022.txt
+5,2022,paper,Mental Health Monitoring from Speech and Language,Irune Zubiaga; Ignacio Menchaca; Mikel de Velasco; Raquel Justo,Session B,,smm2022.txt
+5,2022,paper,Multi-task learning from Unlabelled Data to Improve Cross Language Speech Emotion Recognition,Hafiz Shehbaz Ali; Siddique Latif,Session B,,smm2022.txt
+5,2022,session,Organizers,,,,smm2022.txt
+5,2022,talk,Organizing committee,Meghna A Pandharipande (organizer); Alexander Schindler (organizer); Venkata Subramanian Viraraghavan (organizer); João P Cabral (organizer),Organizers,,smm2022.txt
+6,2023,session,Keynote speech 1,,,,smm2023.txt
+6,2023,keynote,Into the prosodic dimension: Finding meaning in the non-lexical aspects of speech,Catherine Lai,Keynote speech 1,,smm2023.txt
+6,2023,session,Session 1: Influencing and assessing human productivity through audio signals,,,,smm2023.txt
+6,2023,paper,Teamwork Quality Prediction Using Speech-Based Features,Martín Meza; Lara Gauder; Lautaro Estienne; Ricardo Barchi; Agustín Gravano; Pablo Riera; Luciana Ferrer,Session 1: Influencing and assessing human productivity through audio signals,,smm2023.txt
+6,2023,paper,Coding Music For No Stress Learning,Jasmina Maric; Lekshmi Murali Rani,Session 1: Influencing and assessing human productivity through audio signals,,smm2023.txt
+6,2023,session,Session 2: Speech Production,,,,smm2023.txt
+6,2023,paper,Voice source correlates of acted male speech emotions,João P Cabral; D. Govind,Session 2: Speech Production,,smm2023.txt
+6,2023,paper,Comparison of acoustic-to-articulatory and brain-to-articulatory mapping during speech production using ultrasound tongue imaging and EEG,Tamás Gábor Csapó; Frigyes Viktor Arthur; Péter Nagy; Ádám Boncz,Session 2: Speech Production,,smm2023.txt
+6,2023,session,Keynote speech 2,,,,smm2023.txt
+6,2023,keynote,Investigating auditory cognition with natural speech and music,Giovanni M. Di Liberto,Keynote speech 2,,smm2023.txt
+6,2023,session,Session 3: Assessment of personality traits and mental states through speech,,,,smm2023.txt
+6,2023,paper,Apparent personality prediction from speech using expert features and wav2vec 2.0,Germán Barchi; Leonardo Pepino; Lara Gauder; Lautaro Estienne; Martín Meza; Pablo Riera; Luciana Ferrer,Session 3: Assessment of personality traits and mental states through speech,,smm2023.txt
+6,2023,paper,Harnessing Speech Technology for Mental Health Assessment and Detection,Chitralekha Bhat; Sunil Kumar Kopparapu,Session 3: Assessment of personality traits and mental states through speech,,smm2023.txt
+6,2023,paper,Voice Technology to Identify Fatigue from Japanese Speech,Raymond Brueckner; Misa Takegami; Namhee Kwon; Nate Blaylock; Vinod Subramanian; Eri Kiyoshige; Soshiro Ogata; Yuriko Nakaoku; Henry O'Connell; Kunihiro Nishimura,Session 3: Assessment of personality traits and mental states through speech,,smm2023.txt
+6,2023,session,Organizers,,,,smm2023.txt
+6,2023,talk,Organizing committee,Meghna A Pandharipande (organizer); João P Cabral (organizer); Venkata Subramanian Viraraghavan (organizer); Subhrojyoti Chaudhuri (organizer),Organizers,,smm2023.txt
+7,2024,session,Keynote speech 1,,,,smm2024.txt
+7,2024,keynote,The Music of Minds and Machines,Vinod Vidwans,Keynote speech 1,,smm2024.txt
+7,2024,session,Session 1: Speech and Music,,,,smm2024.txt
+7,2024,paper,Detecting Mild Cognitive Impairment using Vocal Biomarkers from Spontaneous Speech,Vinod Subramanian; Namhee Kwon; Raymond Brueckner; Nate Blaylock; Henry O'Connell,Session 1: Speech and Music,,smm2024.txt
+7,2024,paper,Ingressiveness on Glottal Closure Instants : An Empirical Study,Gauri Deshpande; Björn W. Schuller,Session 1: Speech and Music,,smm2024.txt
+7,2024,paper,An Explainable AI Approach to Speech-Based Alzheimer's Dementia Screening,Faiza Iqbal; Zafi Sherhan Syed; Muhammad Shehram Shah Syed; Abbas Shah Syed,Session 1: Speech and Music,,smm2024.txt
+7,2024,paper,Pilot Study on Tailored Music Recommendations for Individuals with Autism Spectrum Disorder: A GOAL-Driven Approach,Sharon Varghese; Vinoo Alluri,Session 1: Speech and Music,,smm2024.txt
+7,2024,session,Industrial talk,,,,smm2024.txt
+7,2024,paper,Music Through Technology,Soumini Paul,Industrial talk,,smm2024.txt
+7,2024,session,Session 2: Emotions,,,,smm2024.txt
+7,2024,paper,Domain mismatch and data augmentation in speech emotion recognition,Dimitra Emmanouilidou; Hannes Gamper; Midia Yousefi,Session 2: Emotions,,smm2024.txt
+7,2024,paper,Spotting Traces of Depression in a Verbal Fluency Test,Yarin Vassover; Ido Bekerman; Tehilla Copperman; Yonatan Schwartz; Moni Shahar; Vered Silber-Varod; Sharon Naparstek,Session 2: Emotions,,smm2024.txt
+7,2024,session,Keynote speech 2,,,,smm2024.txt
+7,2024,keynote,Music as Expression and Management of Emotion and Mental States,Suvi Saarikallio,Keynote speech 2,,smm2024.txt
+7,2024,session,Organizers,,,,smm2024.txt
+7,2024,talk,Organizing committee,Meghna A Pandharipande (organizer); Vinoo Alluri (organizer); Subhrojyoti Chaudhuri (organizer); Venkata Subramanian Viraraghavan (organizer),Organizers,,smm2024.txt

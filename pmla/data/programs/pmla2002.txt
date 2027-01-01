@@ -1,0 +1,30 @@
+# PMLA 2002, held with INTERSPEECH 2002
+# source: https://www.isca-archive.org/pmla_2002/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Papers |
+@invited Pronunciation issues in text-to-speech synthesis | Paul Taylor {Paul Taylor Dblpiexgbicyb}
+@invited Factors affecting the pronunciation of a second language | James Flege
+@invited Implicit pronunciation modelling in ASR | Thomas Hain {Thomas Hain Dblpegxbhji}
+@session Regular Papers |
+Which predictability measures affect content word durations? | Alan Bell {Alan Bell Dblpjbxdagg}; Michelle L. Gregory {Michelle L. Gregory Dblpfcxdfad}; Jason M. Brenier {Jason M. Brenier Dblpgfxfhjg}; Daniel Jurafsky {Dan Jurafsky Dblpdbxjif}; Ayako Ikeno {Ayako Ikeno Dblpaaxjcag}; Cynthia Girand {Cynthia Girand Dblpbcxjcgi}
+Automatic alignment of map task dialogs using WFSTs | Diamantino Caseiro {Diamantino Caseiro Dblpefxdihc}; F. M. Silva {F. M. Silva Dblpedxcbaa}; Isabel Trancoso {Isabel Trancoso Dblphcxgicj}; C. Viana {C. Viana Dblpihxdcde}
+Modeling pronunciation variation for Cantonese speech recognition | Patgi Kam {Patgi Kam Dblpdhxjcie}; Tan Lee {Tan Lee Dblpfhxface}
+Modeling pronunciation variation for ASR: Comparing criteria for rule selection | J. M. Kessens {J. M. Kessens Dblpcjxgjde}; Helmer Strik {Helmer Strik Dblpgixbajd}; Catia Cucchiarini {Catia Cucchiarini Dblpcixbcif}
+Symbolic speaker adaptation for pronunciation modeling | Kyung-Tak Lee {Kyung-Tak Lee Dblpijxjced}; Lynette Melnar {Lynette Melnar Dblpjexibga}; Jim Talley {Jim Talley Dblpejxbafjd}
+A syllable based approach for improved recognition of spoken names | Abhinav Sethy {Abhinav Sethy Dblpbcxcied}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}; S. Parthasarthy
+Unsupervised pronunciation adaptation for off-line transcription of Japanese lecture speeches | Daniel Willett {Daniel Willett Dblpgaxbbga}; Erik McDermott {Erik McDermott Dblpfgxdifb}; Shigeru Katagiri {Shigeru Katagiri Dblpibxccfb}
+Modeling pronunciation variation in conversational speech using prosody | Mari Ostendorf {Mari Ostendorf Dblpifxcbij}; Rebecca Bates {Rebecca Bates Dblphdxdjbd}
+Pinpointing pronunciation errors in children's speech: examining the role of the speech recognizer | Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}; Gary Pelton {Gary Pelton Dblpbedxjcgc}
+On the road to improved lexical confusability metrics | Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}; Ingunn Amdal {Ingunn Amdal Dblpiexedie}; Hong-Kwang Jeff Kuo {Hong-Kwang Jeff Kuo Dblpicxfbbh}
+Modelling pronunciation variability for ASR tasks | Serguei Koval {Serguei Koval Dblpifxjdbf}; Natalia Smirnova {Natalia Smirnova Dblpjaxjdbh}; Mikhail Khitrov {Mikhail Khitrov Dblpggxjdbj}
+Pronunciation variation modelling in a model of human word recognition | Odette Scharenborg {Odette Scharenborg Dblpihxbdgf}; Lou Boves {Lou Boves Dblpbxlouboves}
+Modelling phonological rules through linguistic hierarchies | Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}; Chao Wang {Chao Wang Dblpbiixhhfj}
+Improved pronunciation modeling by properly integrating better approaches for baseform generation, ranking and pruning | Ming-yi Tsai {Ming-yi Tsai Dblpacxifge}; Fu-chiang Chou {Fu-chiang Chou Dblpeexhbgb}; Lin-shan Lee {Lin-shan Lee Dblpeaxbhg}
+Lexicon adaptation for LVCSR: Speaker idiosyncracies, non-native speakers, and pronunciation choice | Wayne Ward {Wayne Ward Dblpjgxbjef}; Holly Krech; Xiuyang Yu {Xiuyang Yu Dblpabxjced}; Keith Herold {Keith Herold Dblpbdjxjfic}; George Figgs; Ayako Ikeno {Ayako Ikeno Dblpaaxjcag}; Dan Jurafsky {Dan Jurafsky Dblpdbxjif}; William Byrne {William Byrne Dblpbxwilliamjbyrne}
+Investigating syllabic structure and its variation in speech from French radio interviews | Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}; Philippe Boula de Mareüil {Philippe Boula de Mareüil Dblpiexdejb}; Gilles Adda {Gilles Adda Dblpbgxgbcf}; Lori Lamel {Lori Lamel Dblpbexcdad}
+A novel approach to unsupervised grapheme-to-phoneme conversion | Jerome R. Bellegarda {Jerome R. Bellegarda Dblpaexdgfh}
+Pronunciation modeling using a finite-state transducer representation | Timothy J. Hazen {Timothy J. Hazen Dblpgjxfbgc}; I. Lee Hetherington {I. Lee Hetherington Dblpbbxbeeg}; Han Shu {Han Shu Dblpdaxeaec}; Karen Livescu {Karen Livescu Dblpfbxcege}
+Discriminative optimization of the lexical model | Hauke Schramm {Hauke Schramm Dblpeexhbh}; Peter Beyerlein {Peter Beyerlein Dblpiixgahe}
+Pronunciation modeling and lexical adaptation using small training sets | Louis ten Bosch {Louis ten Bosch Dblpaexfggh}; Nick Cremelie {Nick Cremelie Dblpgaxhbfe}
+Measuring the quality of pronunciation dictionaries | Matthias Wolff {Matthias Wolff Dblpagxfjahyb}; Matthias Eichner {Matthias Eichner Dblpdfxfdfe}; Rüdiger Hoffmann {Rüdiger Hoffmann Dblphaxdae}
+Pronunciation variation modeling for asr: large improvements are possible but small ones are likely | Qian Yang {Qian Yang Dblpbfxdbjj}; Jean-Pierre Martens {Jean-Pierre Martens Dblpecxeggd}; Pieter-Jan Ghesquiere {Pieter-Jan Ghesquiere Dblpdcxbbefd}; Dirk Van Compernolle {Dirk Van Compernolle Dblpajxceeg}

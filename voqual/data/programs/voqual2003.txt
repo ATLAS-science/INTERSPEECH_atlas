@@ -1,0 +1,41 @@
+# VOQUAL 2003, held with INTERSPEECH 2003
+# source: https://www.isca-archive.org/voqual_2003/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Tutorial 1 - Phonetics and Measurements of Voice Quality |
+Phonetics and measurements of voice quality | Adrian Fourcin {Adrian Fourcin Dblpjfxjddg}
+@session Session 1 - Source Modeling and Parameter Analysis |
+The voice source as a causal/anticausal linear filter | Boris Doval {Boris Doval Dblpbixddgg}; Christophe d'Alessandro {Christophe d'Alessandro Dblpdaxfffc}; Nathalie Henrich {Nathalie Henrich Dblpbhdxgeje}
+Mixed-phase speech modeling and formant estimation, using differential phase spectrums | Baris Bozkurt {Baris Bozkurt Dblpcixbeff}; Thierry Dutoit {Thierry Dutoit Dblphjxcfgj}
+MR and area function study of throaty voice quality | Eva Björkner {Eva Björkner Dblphcxjcgj}; Johan Sundberg {Johan Sundberg Dblpaexhbgg}
+Glottal source parameterization: a comparative study | Ixone Arroabarren {Ixone Arroabarren Dblpbbxddfb}; Alfonso Carlosena {Alfonso Carlosena Dblpiaxeggf}
+An investigation of the parameters derived from the inverse filtering of flow and microphone signals | Rosemary Orr {Rosemary Orr Dblpffxgbgg}; Bert Cranen {Bert Cranen Dblpbfxgfhc}; Felix I. C. R. S. de Jong {Felix I. C. R. S. de Jong Dblpdbxjdbc}
+Variation of glottal LF parameters across F0, vowels, and phonetic environment | Michelle Tooher {Michelle Tooher Dblpcdxddbe}; John G. McKenna {John G. McKenna Dblphixjchi}
+On the relationship between input parameters in the two-mass vocal-fold model with acoustical coupling and signal parameters of the glottal flow | Annemie van Hirtum {Annemie van Hirtum Dblpcixfigg}; Ines Lopez {Ines Lopez Dblpihxjdef}; Mico Hirschberg {Mico Hirschberg Dblpbedxjjdj}; Xavier Pelorson {Xavier Pelorson Dblpigxgjca}
+@session Tutorial 2 - Voice Quality and the Singing Voice |
+Voice quality and the singing voice | Janice Chapman Aua
+@session Session 2 - Pathological Voice Quality and Medical Applications |
+Jitter, shimmer, and noise in pathological voice quality perception | Jody Kreiman {Jody Kreiman Dblpebxhbfb}; Bruce R. Gerratt {Bruce R. Gerratt Dblpfixhbfd}
+Improvement in hoarse voice denoising for real-time DSP implementation | Claudia Manfredi {Claudia Manfredi Dblpbaxfahe}; Fabrizio Dori {Fabrizio Dori Dblpabxjcia}; Ernesto Iadanza {Ernesto Iadanza Dblpcdxjcia}
+Assessment of vocal noise via bi-directional long-term linear prediction of running speech | Frédéric Bettens {Frédéric Bettens Dblpdexjchj}; Francis Grenez {Francis Grenez Dblpgdxbiac}; Jean Schoentgen {Jean Schoentgen Dblpcjxdjeh}
+Impact of abnormal acoustic properties on the perceived quality of electrolaryngeal speech | Geoffrey S. Meltzner {Geoffrey S. Meltzner Dblpejxiafg}; Robert E. Hillman {Robert E. Hillman Dblpbbjxcicc}
+@session Tutorial 3 - Signal Processing for Voice Quality Processing |
+Parameterisation Methods of the Glottal Flow Estimated by Inverse Filtering | Paavo Alku {Paavo Alku Dblpjjxchcg}
+@session Session 3 - Classification/Recognition of Voice Quality |
+Entropy and dynamism criteria for voice quality classification applications | Peter D. Kukharchik {Peter D. Kukharchik Dblpdexcgj}; Igor E. Kheidorov {Igor E. Kheidorov Dblpaaxgagc}; Hanna M. Lukashevich {Hanna M. Lukashevich Dblpfbxfebb}; Denis L. Mitrofanov {Denis L. Mitrofanov Dblpjbxcce}
+Voice characteristics of MARSEC speakers | Eric Keller {Eric Keller Dblpihxciic}
+Analysis of parameter importance in speaker identity | Juana M. Gutiérrez-Arriola {Juana M. Gutiérrez-Arriola Dblpcjxjcee}; Juan Manuel Montero {Juan Manuel Montero Dblpdexhag}; Ricardo Córdoba {Ricardo Córdoba Dblpabxdjbf}; José Manuel Pardo {José Manuel Pardo Dblpgjxjcdd}
+@session Session 4 - Synthesis/Modification of Voice Quality |
+Exemplar-based voice quality analysis and control using a high quality auditory morphing procedure based on STRAIGHT | Hideki Kawahara {Hideki Kawahara Dblpiexdcej}
+Defining and measuring voice quality | Jody Kreiman {Jody Kreiman Dblpebxhbfb}; Diana Vanlancker-Sidtis; Bruce R. Gerratt {Bruce R. Gerratt Dblpfixhbfd}
+On the representation of voice source aperiodicities in the MBE speech coding model | Preeti Rao {Preeti Rao Dblpfexhja}; Pushkar Patwardhan {Pushkar Patwardhan Dblpiaxdhgi}
+Emotions and voice quality: experiments with sinusoidal modeling | Carlo Drioli {Carlo Drioli Dblpbcxcige}; Graziano Tisato {Graziano Tisato Dblpebxceha}; Piero Cosi {Piero Cosi Dblpbgxbacj}; Fabio Tesser {Fabio Tesser Dblpjixgbbb}
+Principal components of glottal waveforms: towards parameterisation and manipulation of laryngeal voice quality | Parham Mokhtari {Parham Mokhtari Dblpdjxfice}; Hartmut R. Pfitzinger {Hartmut R. Pfitzinger Dblpggxbcbb}; Carlos Toshinori Ishi {Carlos Toshinori Ishi Dblpifxccc}
+@session Tutorial 4 - Physical Modeling of Voice and Voice Quality |
+Physical modeling of voice and voice quality | Brad H. Story {Brad H. Story Dblpdexhbfg}
+@session Session 5 - Perception of Voice Quality in Expressive Speech |
+Amplitude-Based Source Parameters for Measuring Voice Quality | Christer Gobl {Christer Gobl Dblpaaxegfh}; Ailbhe Ní Chasaide {Ailbhe Ní Chasaide Dblpggxifc}
+The contribution of voice quality to politeness in Japanese | Mika Ito {Mika Ito Dblpcjhxafgj}
+Aging female voices: an acoustic and perceptive analysis | Markus Brückl {Markus Brückl Dblpbcexjaef}; Walter Sendlmeier {Walter Sendlmeier Dblpgjxbfea}
+A study of perceived vocal features in emotional speech | Tanja Bänziger {Tanja Bänziger Dblphcxcehf}; Klaus R. Scherer {Klaus R. Scherer Dblpjaxebj}
+Annotation of expressive speech | Olga I. Dioubina {Olga I. Dioubina Dblpfdxjcjg}
+Voice quality after using speech recognition software: perceptual results and reliability | Christel G. de Bruijn {Christel G. de Bruijn Dblpbdxjdda}; Sandra P. Whiteside {Sandra P. Whiteside Dblphdxcj}

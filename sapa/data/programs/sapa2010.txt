@@ -1,0 +1,16 @@
+# SAPA 2010, held with INTERSPEECH 2010
+# source: https://www.isca-archive.org/sapa_2010/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Features and Representation |
+Supervised vs. unsupervised learning of spectro temporal speech features | Martin Heckmann {Martin Heckmann Dblpcgxeibi}
+Musical instrument identification based on harmonic temporal timbre features | Jun Wu {Jun Wu Dblpcaxdije}; Yu Kitano {Yu Kitano Dblpjexidib}; Stanislaw Andrzej Raczynski {Stanislaw Andrzej Raczynski Dblpdbxjihg}; Shigeki Miyabe {Shigeki Miyabe Dblpggxfbej}; Takuya Nishimoto {Takuya Nishimoto Dblpebxfjbi}; Nobutaka Ono {Nobutaka Ono Dblpihxdhff}; Shigeki Sagayama {Shigeki Sagayama Dblphgxfdei}
+Multiple-F0 estimation of piano sounds exploiting spectral structure and temporal evolution | Emmanouil Benetos {Emmanouil Benetos Dblpcdxffed}; Simon Dixon {Simon Dixon Dblpbbxhabd}
+@session Source Separation |
+Distant microphone speech recognition in a noisy indoor environment: combining soft missing data and speech fragment decoding | Ning Ma {Ning Ma Dblpgaxdgdeyc}; Jon Barker {Jon Barker Dblpfaxccbc}; Heidi Christensen {Heidi Christensen Dblpacxcecj}; Phil D. Green {Phil D. Green Dblphjxjcdc}
+Online speech source separation in meeting scene with time-varying weights of noise covariance matrices | Masahito Togami {Masahito Togami Dblpjixddhg}; Koichi Hori {Koichi Hori Dblpbdxgaig}
+Informed source separation of orchestra and soloist using masking and unmasking | Yushen Han {Yushen Han Dblpagxjjff}; Christopher Raphael {Christopher Raphael Dblpgbxfbgc}
+@session Statistics and Learning |
+Detection of polyphonic music note onsets by application of the Bayesian theory of surprise | Piotr Holonowicz {Piotr Holonowicz Dblpefxdeij}; Perfecto Herrera {Perfecto Herrera Dblpifxdbdj}
+A statistical model of speech F0 contours | Hirokazu Kameoka {Hirokazu Kameoka Dblpjhxjeb}; Jonathan Le Roux {Jonathan Le Roux Dblpdgxefhf}; Yasunori Ohishi {Yasunori Ohishi Dblpgexjcdc}
+Machine learning for learning how the brain recognizes speech and language | Janet M. Baker {Janet M. Baker Dblpaaxcech}; Alexander M. Chan {Alexander M. Chan Dblpggxjihj}; Ksenija Marinkovic {Ksenija Marinkovic Dblpdfxjihf}; Eric Halgren {Eric Halgren Dblpijxhcci}; Sydney S. Cash {Sydney S. Cash Dblpcaxihfb}

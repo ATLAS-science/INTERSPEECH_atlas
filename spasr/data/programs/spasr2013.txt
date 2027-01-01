@@ -1,0 +1,21 @@
+# SPASR 2013, held with INTERSPEECH 2013
+# source: https://www.isca-archive.org/spasr_2013/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Talks |
+@invited Measuring and using speech production information | Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+@invited The invariant property of gestures | Carol Espy-Wilson {Carol Espy-Wilson Dblpbcxbfje}
+@invited Completing the noisy circuit - systems of feedback in models of dysarthria | Frank Rudzicz {Frank Rudzicz Dblpdgxgfaf}
+@invited On measuring and estimating speech articulation | Korin Richmond {Korin Richmond Dblphjxbagc}
+@invited Down with sound - the story of silent speech | Bruce Denby {Bruce Denby Dblpcixgbbh}
+@session Poster Session |
+The challenge of manner classification in conversational speech | Barbara Schuppler {Barbara Schuppler Dblpjjxjccj}; Joost van Doremalen {Joost van Doremalen Dblpbgxjcag}; Odette Scharenborg {Odette Scharenborg Dblpihxbdgf}; Bert Cranen {Bert Cranen Dblpbfxgfhc}; Lou Boves {Lou Boves Dblpbxlouboves}
+On the nature of data-driven primitive representations of speech articulation | Vikram Ramanarayanan {Vikram Ramanarayanan Dblpddxjcdb}; Maarten Van Segbroeck {Maarten Van Segbroeck Dblpjfxhhbj}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+On using articulatory features in posterior-based ASR system: representation, estimation and integration | Mathew Magimai-Doss {Mathew Magimai-Doss Dblphgxdhci}; Ramya Rasipuram {Ramya Rasipuram Dblpagxjhdh}
+Experiments on context awareness and phone error propagation in human and machine speech recognition | Amit Juneja {Amit Juneja Dblpcfxjcfa}; Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}
+Cross-corpus and cross-linguistic evaluation of a speaker-dependent DNN-HMM ASR system using EMA data | Claudia Canevari {Claudia Canevari Dblpbcfxhefc}; Leonardo Badino {Leonardo Badino Dblpfixjcdg}; Luciano Fadiga {Luciano Fadiga Dblpddxihjh}; Giorgio Metta {Giorgio Metta Dblpddxfdec}
+Automatic classification of palatal and pharyngealwall shape categories from speech acoustics and inverted articulatory signals | Ming Li {Ming Li Dblplxminglicg}; Adam Lammert {Adam Lammert Dblpiaxjccj}; Jangwon Kim {Jangwon Kim Dblpejxihgb}; Prasanta Kumar Ghosh {Prasanta Kumar Ghosh Dblphdxggde}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+Toward automatic vocal tract area function estimation from accelerated three-dimensional magnetic resonance imaging | Yoon-Chul Kim {Yoon-Chul Kim Dblpbgxiafd}; Jangwon Kim {Jangwon Kim Dblpejxihgb}; Michael Proctor {Michael Proctor Dblpcexjcdb}; Asterios Toutios {Asterios Toutios Dblpjbxceie}; Krishna Nayak {Krishna Nayak Dblpiixdefi}; Sungbok Lee {Sungbok Lee Dblpfexbaic}; Shrikanth S. Narayanan {Shrikanth S. Narayanan Dblpbjxdijj}
+Multimodal silent speech interface based on video, depth, surface electromyography and ultrasonic Doppler: data collection and first recognition results | João Freitas {João Freitas Dblpjaxhcfj}; António Teixeira {António Teixeira Dblpfbxcgbj}; Miguel Sales Dias {Miguel Sales Dias Dblpabxdcjh}
+Virtual infant’s online acquisition of vowel categories and their mapping between dissimilar bodies | Heikki Rasilo {Heikki Rasilo Dblpcexjcda}; Okko Räsänen {Okko Räsänen Dblpdfxjcda}; Bart de Boer {Bart de Boer Dblphexffbg}
+Using articulatory measurements to learn better acoustic features | Galen Andrew {Galen Andrew Dblpdbxbjhb}; Raman Arora {Raman Arora Dblpfexdcac}; Sujeeth Bharadwaj {Sujeeth Bharadwaj Dblpbdgxfdbf}; Jeff Bilmes {Jeff Bilmes Dblpbxjeffabilmes}; Mark Hasegawa-Johnson {Mark Hasegawa-Johnson Dblphaxdbig}; Karen Livescu {Karen Livescu Dblpfbxcege}
+Discriminative learning with latent articulatory variables | Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}; Preethi Jyothi {Preethi Jyothi Dblpabxjabe}; Joseph Keshet {Joseph Keshet Dblpefxeefb}; Karen Livescu {Karen Livescu Dblpfbxcege}; Rohit Prabhavalkar {Rohit Prabhavalkar Dblpihxihfi}; Hao Tang {Hao Tang Dblpahxfhfbyc}

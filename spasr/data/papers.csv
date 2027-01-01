@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Invited Talks,,,,spasr2013.txt
+1,2013,invited,Measuring and using speech production information,Shrikanth S. Narayanan,Invited Talks,,spasr2013.txt
+1,2013,invited,The invariant property of gestures,Carol Espy-Wilson,Invited Talks,,spasr2013.txt
+1,2013,invited,Completing the noisy circuit - systems of feedback in models of dysarthria,Frank Rudzicz,Invited Talks,,spasr2013.txt
+1,2013,invited,On measuring and estimating speech articulation,Korin Richmond,Invited Talks,,spasr2013.txt
+1,2013,invited,Down with sound - the story of silent speech,Bruce Denby,Invited Talks,,spasr2013.txt
+1,2013,session,Poster Session,,,,spasr2013.txt
+1,2013,paper,The challenge of manner classification in conversational speech,Barbara Schuppler; Joost van Doremalen; Odette Scharenborg; Bert Cranen; Lou Boves,Poster Session,,spasr2013.txt
+1,2013,paper,On the nature of data-driven primitive representations of speech articulation,Vikram Ramanarayanan; Maarten Van Segbroeck; Shrikanth S. Narayanan,Poster Session,,spasr2013.txt
+1,2013,paper,"On using articulatory features in posterior-based ASR system: representation, estimation and integration",Mathew Magimai-Doss; Ramya Rasipuram,Poster Session,,spasr2013.txt
+1,2013,paper,Experiments on context awareness and phone error propagation in human and machine speech recognition,Amit Juneja; Mark Hasegawa-Johnson,Poster Session,,spasr2013.txt
+1,2013,paper,Cross-corpus and cross-linguistic evaluation of a speaker-dependent DNN-HMM ASR system using EMA data,Claudia Canevari; Leonardo Badino; Luciano Fadiga; Giorgio Metta,Poster Session,,spasr2013.txt
+1,2013,paper,Automatic classification of palatal and pharyngealwall shape categories from speech acoustics and inverted articulatory signals,Ming Li; Adam Lammert; Jangwon Kim; Prasanta Kumar Ghosh; Shrikanth S. Narayanan,Poster Session,,spasr2013.txt
+1,2013,paper,Toward automatic vocal tract area function estimation from accelerated three-dimensional magnetic resonance imaging,Yoon-Chul Kim; Jangwon Kim; Michael Proctor; Asterios Toutios; Krishna Nayak; Sungbok Lee; Shrikanth S. Narayanan,Poster Session,,spasr2013.txt
+1,2013,paper,"Multimodal silent speech interface based on video, depth, surface electromyography and ultrasonic Doppler: data collection and first recognition results",João Freitas; António Teixeira; Miguel Sales Dias,Poster Session,,spasr2013.txt
+1,2013,paper,Virtual infant’s online acquisition of vowel categories and their mapping between dissimilar bodies,Heikki Rasilo; Okko Räsänen; Bart de Boer,Poster Session,,spasr2013.txt
+1,2013,paper,Using articulatory measurements to learn better acoustic features,Galen Andrew; Raman Arora; Sujeeth Bharadwaj; Jeff Bilmes; Mark Hasegawa-Johnson; Karen Livescu,Poster Session,,spasr2013.txt
+1,2013,paper,Discriminative learning with latent articulatory variables,Eric Fosler-Lussier; Preethi Jyothi; Joseph Keshet; Karen Livescu; Rohit Prabhavalkar; Hao Tang,Poster Session,,spasr2013.txt

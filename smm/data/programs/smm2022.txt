@@ -1,0 +1,16 @@
+# SMM 2022, held with INTERSPEECH 2022
+# source: https://www.isca-archive.org/smm_2022/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2022/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Keynote speech A |
+@keynote The Potential of smartphones voice recordings to monitor depression severity | Nicholas Cummins {Nicholas Cummins Dblphjxbagei}
+@session Session A |
+Detecting Anxiety and Depression from Phone Conversations using x-vectors | Namhee Kwon {Namhee Kwon Dblpcjxefda}; Shahruk Hossain {Shahruk Hossain Dblpceaxfhcd}; Nate Blaylock {Nate Blaylock Dblpcfxcabi}; Henry O'Connell {Henry O'Connell Dblpcfbxfgif}; Naomi Hachen {Naomi Hachen Dblpdifxfdih}; Joseph Gwin {Joseph Gwin Dblpbebxjffg}
+Automatic detection of short-term sleepiness state. Sequence-to-Sequence modelling with global attention mechanism | Edward L. Campbell {Edward L. Campbell Dblpcchxgchb}; Laura Docío Fernández {Laura Docío Fernández Dblpbfxbfid}; Carmen García-Mateo {Carmen García-Mateo Dblphdxjda}; André Wittenborn {André Wittenborn Dblpdacxaahc}; Jarek Krajewski {Jarek Krajewski Dblpdhxbbj}; Nicholas Cummins {Nicholas Cummins Dblphjxbagei}
+@session Keynote speech B |
+@keynote Exploring the correspondence between singers' gestures and melody with deep learning | Preeti Rao {Preeti Rao Dblpfexhja}
+@session Session B |
+Mental Health Monitoring from Speech and Language | Irune Zubiaga {Irune Zubiaga Dblpdbjxdhjg}; Ignacio Menchaca {Ignacio Menchaca Dblpdifxehbe}; Mikel de Velasco {Mikel de Velasco Dblpcabxbjfa}; Raquel Justo {Raquel Justo Dblpejxcjhb}
+Multi-task learning from Unlabelled Data to Improve Cross Language Speech Emotion Recognition | Hafiz Shehbaz Ali {Hafiz Shehbaz Ali Dblpcidxejfe}; Siddique Latif {Siddique Latif Dblpbjfxffic}
+@session Organizers |
+@talk Organizing committee | Meghna A Pandharipande {Meghna A Pandharipande Dblpdbxjceg} [organizer]; Alexander Schindler {Alexander Schindler Dblpgixbahad} [organizer]; Venkata S Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]; João P Cabral {João P Cabral Dblpfjxjcdf} [organizer]

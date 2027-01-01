@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,session,Tutorial 1 - Phonetics and Measurements of Voice Quality,,,,voqual2003.txt
+1,2003,paper,Phonetics and measurements of voice quality,Adrian Fourcin,Tutorial 1 - Phonetics and Measurements of Voice Quality,,voqual2003.txt
+1,2003,session,Session 1 - Source Modeling and Parameter Analysis,,,,voqual2003.txt
+1,2003,paper,The voice source as a causal/anticausal linear filter,Boris Doval; Christophe d'Alessandro; Nathalie Henrich,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,paper,"Mixed-phase speech modeling and formant estimation, using differential phase spectrums",Baris Bozkurt; Thierry Dutoit,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,paper,MR and area function study of throaty voice quality,Eva Björkner; Johan Sundberg,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,paper,Glottal source parameterization: a comparative study,Ixone Arroabarren; Alfonso Carlosena,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,paper,An investigation of the parameters derived from the inverse filtering of flow and microphone signals,Rosemary Orr; Bert Cranen; Felix I. C. R. S. de Jong,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,paper,"Variation of glottal LF parameters across F0, vowels, and phonetic environment",Michelle Tooher; John G. McKenna,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,paper,On the relationship between input parameters in the two-mass vocal-fold model with acoustical coupling and signal parameters of the glottal flow,Annemie van Hirtum; Ines Lopez; Mico Hirschberg; Xavier Pelorson,Session 1 - Source Modeling and Parameter Analysis,,voqual2003.txt
+1,2003,session,Tutorial 2 - Voice Quality and the Singing Voice,,,,voqual2003.txt
+1,2003,paper,Voice quality and the singing voice,Janice Chapman Aua,Tutorial 2 - Voice Quality and the Singing Voice,,voqual2003.txt
+1,2003,session,Session 2 - Pathological Voice Quality and Medical Applications,,,,voqual2003.txt
+1,2003,paper,"Jitter, shimmer, and noise in pathological voice quality perception",Jody Kreiman; Bruce R. Gerratt,Session 2 - Pathological Voice Quality and Medical Applications,,voqual2003.txt
+1,2003,paper,Improvement in hoarse voice denoising for real-time DSP implementation,Claudia Manfredi; Fabrizio Dori; Ernesto Iadanza,Session 2 - Pathological Voice Quality and Medical Applications,,voqual2003.txt
+1,2003,paper,Assessment of vocal noise via bi-directional long-term linear prediction of running speech,Frédéric Bettens; Francis Grenez; Jean Schoentgen,Session 2 - Pathological Voice Quality and Medical Applications,,voqual2003.txt
+1,2003,paper,Impact of abnormal acoustic properties on the perceived quality of electrolaryngeal speech,Geoffrey S. Meltzner; Robert E. Hillman,Session 2 - Pathological Voice Quality and Medical Applications,,voqual2003.txt
+1,2003,session,Tutorial 3 - Signal Processing for Voice Quality Processing,,,,voqual2003.txt
+1,2003,paper,Parameterisation Methods of the Glottal Flow Estimated by Inverse Filtering,Paavo Alku,Tutorial 3 - Signal Processing for Voice Quality Processing,,voqual2003.txt
+1,2003,session,Session 3 - Classification/Recognition of Voice Quality,,,,voqual2003.txt
+1,2003,paper,Entropy and dynamism criteria for voice quality classification applications,Peter D. Kukharchik; Igor E. Kheidorov; Hanna M. Lukashevich; Denis L. Mitrofanov,Session 3 - Classification/Recognition of Voice Quality,,voqual2003.txt
+1,2003,paper,Voice characteristics of MARSEC speakers,Eric Keller,Session 3 - Classification/Recognition of Voice Quality,,voqual2003.txt
+1,2003,paper,Analysis of parameter importance in speaker identity,Juana M. Gutiérrez-Arriola; Juan Manuel Montero; Ricardo Córdoba; José Manuel Pardo,Session 3 - Classification/Recognition of Voice Quality,,voqual2003.txt
+1,2003,session,Session 4 - Synthesis/Modification of Voice Quality,,,,voqual2003.txt
+1,2003,paper,Exemplar-based voice quality analysis and control using a high quality auditory morphing procedure based on STRAIGHT,Hideki Kawahara,Session 4 - Synthesis/Modification of Voice Quality,,voqual2003.txt
+1,2003,paper,Defining and measuring voice quality,Jody Kreiman; Diana Vanlancker-Sidtis; Bruce R. Gerratt,Session 4 - Synthesis/Modification of Voice Quality,,voqual2003.txt
+1,2003,paper,On the representation of voice source aperiodicities in the MBE speech coding model,Preeti Rao; Pushkar Patwardhan,Session 4 - Synthesis/Modification of Voice Quality,,voqual2003.txt
+1,2003,paper,Emotions and voice quality: experiments with sinusoidal modeling,Carlo Drioli; Graziano Tisato; Piero Cosi; Fabio Tesser,Session 4 - Synthesis/Modification of Voice Quality,,voqual2003.txt
+1,2003,paper,Principal components of glottal waveforms: towards parameterisation and manipulation of laryngeal voice quality,Parham Mokhtari; Hartmut R. Pfitzinger; Carlos Toshinori Ishi,Session 4 - Synthesis/Modification of Voice Quality,,voqual2003.txt
+1,2003,session,Tutorial 4 - Physical Modeling of Voice and Voice Quality,,,,voqual2003.txt
+1,2003,paper,Physical modeling of voice and voice quality,Brad H. Story,Tutorial 4 - Physical Modeling of Voice and Voice Quality,,voqual2003.txt
+1,2003,session,Session 5 - Perception of Voice Quality in Expressive Speech,,,,voqual2003.txt
+1,2003,paper,Amplitude-Based Source Parameters for Measuring Voice Quality,Christer Gobl; Ailbhe Ní Chasaide,Session 5 - Perception of Voice Quality in Expressive Speech,,voqual2003.txt
+1,2003,paper,The contribution of voice quality to politeness in Japanese,Mika Ito,Session 5 - Perception of Voice Quality in Expressive Speech,,voqual2003.txt
+1,2003,paper,Aging female voices: an acoustic and perceptive analysis,Markus Brückl; Walter Sendlmeier,Session 5 - Perception of Voice Quality in Expressive Speech,,voqual2003.txt
+1,2003,paper,A study of perceived vocal features in emotional speech,Tanja Bänziger; Klaus R. Scherer,Session 5 - Perception of Voice Quality in Expressive Speech,,voqual2003.txt
+1,2003,paper,Annotation of expressive speech,Olga I. Dioubina,Session 5 - Perception of Voice Quality in Expressive Speech,,voqual2003.txt
+1,2003,paper,Voice quality after using speech recognition software: perceptual results and reliability,Christel G. de Bruijn; Sandra P. Whiteside,Session 5 - Perception of Voice Quality in Expressive Speech,,voqual2003.txt

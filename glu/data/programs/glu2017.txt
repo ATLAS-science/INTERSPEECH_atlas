@@ -1,0 +1,28 @@
+# GLU 2017, held with INTERSPEECH 2017
+# source: https://www.isca-archive.org/glu_2017/ (read 2027-01-01)
+# source: https://www.isca-archive.org/glu_2017/ (read 2027-01-01)
+@session Keynotes |
+@keynote Binding through assemblies in the human brain: Recent data and models | Robert Legenstein {Robert Legenstein Dblpfexgid}
+@keynote Recursion all the way: in Language, Action and Semantic Association | Katerina Pastra {Katerina Pastra Dblpcjxfdd}
+@keynote Towards Autonomous Language Learning | Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga}
+@session Regular papers |
+Communication with Speech and Gestures: Applications of Recurrent Neural Networks to Robot Language Learning | Alexandre Antunes {Alexandre Antunes Dblpbhfxbadj}; Gabriella Pizzuto {Gabriella Pizzuto Dblpcejxibbi}; Angelo Cangelosi {Angelo Cangelosi Dblphjxeeea}
+Towards a Knowledge Graph based Speech Interface | Ashwini Jaya Kumar {Ashwini Jaya Kumar Dblpbhdxgehf}; Sören Auer {Sören Auer Dblpafxgeag}; Christoph Schmidt {Christoph Schmidt Dblpcixcija}; Joachim Köhler {Joachim Köhler Dblpahxdghc}
+Relational Symbol Grounding through Affordance Learning: An Overview of the ReGround Project | Laura Antanas {Laura Antanas Dblpigxeac}; Jesse Davis {Jesse Davis Dblpdxjessedavis}; Luc De Raedt {Luc De Raedt Dblprxlucderaedt}; Amy Loutfi {Amy Loutfi Dblpegxegdf}; Andreas Persson {Andreas Persson Dblpafxhfcj}; Alessandro Saffiotti {Alessandro Saffiotti Dblpcjxbjcj}; Deniz Yuret {Deniz Yuret Dblpiexebga}; Ozan Arkan Can {Ozan Arkan Can Dblpbjbxgaic}; Emre Unal; Pedro Zuidberg Dos Martires {Pedro Zuidberg Dos Martires Dblpccdxecjc}
+Building a Multimodal Lexicon: Lessons from Infants' Learning of Body Part Words | Rana Abu-Zhaya {Rana Abu-Zhaya Dblpcdjxhdgh}; Amanda Seidl {Amanda Seidl Dblpbfixebda}; Ruth Tincoff; Alejandrina Cristia {Alejandrina Cristia Dblpbcixcbga}
+Sparse Autoencoder Based Semi-Supervised Learning for Phone Classification with Limited Annotations | Akash Kumar Dhaka {Akash Kumar Dhaka Dblpbicxccfg}; Giampiero Salvi {Giampiero Salvi Dblpdjxefef}
+Partitioning of Posteriorgrams Using Siamese Models for Unsupervised Acoustic Modelling | Arvid Fahlström Myrman {Arvid Fahlström Myrman Dblpcebxgcig}; Giampiero Salvi {Giampiero Salvi Dblpdjxefef}
+Comparison of Effect of Speaker's Eye Gaze on Selection of Next Speaker between Native- and Second-Language Conversations | Koki Ijuin {Koki Ijuin Dblpbdhxibdh}; Takato Yamashita; Tsuneo Kato {Tsuneo Kato Dblpbdxcghc}; Seiichi Yamamoto {Seiichi Yamamoto Dblphjxcbaf}
+Language is Not About Language: Towards Formalizing the Role of Extra-Linguistic Factors in Human and Machine Language Acquisition and Communication | Okko Räsänen {Okko Räsänen Dblpdfxjcda}
+SPEECH-COCO: 600k Visually Grounded Spoken Captions Aligned to MSCOCO Data Set | William Havard {William Havard Dblpcadxiige}; Laurent Besacier {Laurent Besacier Dblpghxdiib}; Olivier Rosec {Olivier Rosec Dblpbbxgebh}
+Vision-based Active Speaker Detection in Multiparty Interaction | Kalin Stefanov {Kalin Stefanov Dblpbcaxebbg}; Jonas Beskow {Jonas Beskow Dblphjxgbej}; Giampiero Salvi {Giampiero Salvi Dblpdjxefef}
+Automatic Speaker's Role Classification With a Bottom-up Acoustic Feature Selection | Vered Silber-Varod {Vered Silber-Varod Dblphjxibff}; Anat Lerner {Anat Lerner Dblpjcxdbcd}; Oliver Jokisch {Oliver Jokisch Dblpbfxccaj}
+Analysis of Audio-Visual Features for Unsupervised Speech Recognition | Jennifer Drexler {Jennifer Drexler Dblpdbexhcjc}; James Glass {James Glass Dblpdhxgfia}
+Visually Grounded Word Embeddings and Richer Visual Features for Improving Multimodal Neural Machine Translation | Jean-Benoit Delbrouck {Jean-Benoit Delbrouck Dblpbjixbedc}; Stéphane Dupont {Stéphane Dupont Dblpdfxgjb}; Omar Seddati {Omar Seddati Dblpbfgxbgbg}
+Proposal of a Generative Model of Event-based Representations for Grounded Language Understanding | Simon Brodeur {Simon Brodeur Dblpbbixibhd}; Luca Celotti {Luca Celotti Dblpcbaxcgea}; Jean Rouat {Jean Rouat Dblpcgxfjhh}
+Finding Regions of Interest from Multimodal Human-Robot Interactions | Pablo Azagra {Pablo Azagra Dblpbfixfhgg}; Javier Civera; Ana C. Murillo {Ana C. Murillo Dblpfixejhh}
+Enhancing Reference Resolution in Dialogue Using Participant Feedback | Todd Shore {Todd Shore Dblpbcexjbdb}; Gabriel Skantze {Gabriel Skantze Dblpfexdibc}
+Interactive Robot Learning of Gestures, Language and Affordances | Giovanni Saponaro {Giovanni Saponaro Dblphixjcfe}; Lorenzo Jamone {Lorenzo Jamone Dblpgexhjja}; Alexandre Bernardino {Alexandre Bernardino Dblpfdxfdag}; Giampiero Salvi {Giampiero Salvi Dblpdjxefef}
+Grounding Imperatives to Actions is Not Enough: A Challenge for Grounded NLU for Robots from Human-Human data | Julian Hough {Julian Hough Dblpifxbaeij}; Sina Zarriess {Sina Zarriess Dblpejxibff}; David Schlangen {David Schlangen Dblpbbxbbij}
+@session Organizers |
+@talk Organizing committee | Giampiero Salvi {Giampiero Salvi Dblpdjxefef} [organizer]; Jean Rouat {Jean Rouat Dblpcgxfjhh} [organizer]; Stéphane Dupont {Stéphane Dupont Dblpdfxgjb} [organizer]

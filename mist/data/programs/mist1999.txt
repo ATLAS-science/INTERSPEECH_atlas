@@ -1,0 +1,21 @@
+# MIST 1999, held with INTERSPEECH 1999
+# source: https://www.isca-archive.org/mist_1999/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Non-native Speech and Accents |
+Speech recognition by goats, wolves, sheep and ... non-natives | Dirk van Compernolle {Dirk van Compernolle Dblpajxceeg}
+Acoustic-phonetic modeling of non-native speech for language identification | R. Wanneroy; E. Bilinski; C. Barras {C. Barras Dblpajxeccc}; Martine Adda-Decker {Martine Adda-Decker Dblpedxcbda}; Edouard Geoffrois {Edouard Geoffrois Dblpjbxdahc}
+Speech recognition of non-native speechusing native and non-native acoustic models | David A. van Leeuwen {David A. van Leeuwen Dblpfhxdiab}; Rosemary Orr {Rosemary Orr Dblpffxgbgg}
+@session Human Perception and Assessment |
+A platform for multilingual research in spoken dialogue systems | Ronald A. Cole {Ronald A. Cole Dblpafxjcig}; Ben Serridge {Ben Serridge Dblpfhxjgb}; John-Paul Hosom {John-Paul Hosom Dblphgxgih}; Andrew Cronk {Andrew Cronk Dblpjaxjceb}; Ed Kaiser
+Auditory features underlying cross-language human capabilitiesin stop consonant discrimination | Eduardo Sá Marta {Eduardo Sá Marta Dblpdjxjdbj}; Luis Vieira de Sá {Luis Vieira de Sá Dblpgfxjdbf}
+Uses of the diagnostic rhyme test (English version)for evaluating multilingual operability inaviation communications: An exploratory investigation | William D. Voiers {William D. Voiers Dblpbebxebdh}
+Speech intelligibility of native and non-native speech | Sander J. van Wijngaarden {Sander J. van Wijngaarden Dblpegxhbfg}
+@session Cross-Language Studies |
+Multilingual vocabularies in automatic speech recognition | Giorgio Micca {Giorgio Micca Dblpgexcbcc}; Enrico Palme; Alessandra Frasca {Alessandra Frasca Dblpbbgxabbe}
+Speech recognition in 7 languages | Ulla Uebler {Ulla Uebler Dblpgbxfeae}
+Comparing three methods to create multilingual phone models forvocabulary independent speech recognition tasks | Joachim Köhler {Joachim Köhler Dblpahxdghc}
+@session Identification |
+Automatic Language Identification | Marc A. Zissman {Marc A. Zissman Dblpgcxbjg}; Kay M. Berkling {Kay Berkling Dblpgexbhjd}
+Multilingual text-independent speaker identification | Geoffrey Durou {Geoffrey Durou Dblpfhxhaab}
+Vowel system modeling: A complement to phoneticmodeling in language identification | François Pellegrino {François Pellegrino Dblpdhxcadb}; Jérôme Farinas {Jérôme Farinas Dblpbfxefif}; Régine André-Obrecht {Régine André-Obrecht Dblpbdxfdhc}
+SCoPE, syllable core and periphery evaluation: automaticsyllabification and application to foreign accentidentification | Kay Berkling {Kay Berkling Dblpgexbhjd}; Julie Vonwiller {Julie Vonwiller Dblpadxfacb}; Chris Cleirigh

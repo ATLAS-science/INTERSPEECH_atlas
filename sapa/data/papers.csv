@@ -1,0 +1,87 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,session,Session I,,,,sapa2004.txt
+1,2004,paper,Towards single-channel unsupervised source separation of speech mixtures: the layered harmonics/formants separation-tracking model,Manuel Reyes-Gomez; Nebojsa Jojic; Daniel P. W. Ellis,Session I,,sapa2004.txt
+1,2004,paper,Soft mask estimation for single channel speaker separation,Aarthi M. Reddy; Bhiksha Raj,Session I,,sapa2004.txt
+1,2004,paper,Hierarchical clustering applied to overcomplete BSS for convolutive mixtures,Stefan Winter; Hiroshi Sawada; Shoko Araki; Shoji Makino,Session I,,sapa2004.txt
+1,2004,paper,Separation of sound sources by convolutive sparse coding,Tuomas Virtanen,Session I,,sapa2004.txt
+1,2004,paper,Sound source localization and separation based on the EM algorithm,Futoshi Asano; Hideki Asoh,Session I,,sapa2004.txt
+1,2004,paper,A sector-based approach for localization of multiple speakers with microphone arrays,Guillaume Lathoud; Iain McCowan,Session I,,sapa2004.txt
+1,2004,session,Session II,,,,sapa2004.txt
+1,2004,paper,Stochastic techniques in deriving perceptual knowledge,Hynek Hermansky,Session II,,sapa2004.txt
+1,2004,paper,Physical principles driven joint evaluation of multiple f 0 hypotheses,Chunghsin Yeh; Axel Röbel,Session II,,sapa2004.txt
+1,2004,paper,Harmonicity based blind dereverberation with time warping,Tomohiro Nakatani; Keisuke Kinoshita; Masato Miyoshi; Parham Zolfaghari,Session II,,sapa2004.txt
+1,2004,paper,Auditory segmentation based on event detection,Guoning Hu; DeLiang Wang,Session II,,sapa2004.txt
+1,2004,paper,"Features for segmenting and classifying long-duration recordings of ""personal"" audio",Daniel P. W. Ellis; Keansub Lee,Session II,,sapa2004.txt
+1,2004,session,Session III,,,,sapa2004.txt
+1,2004,paper,PLP-squared: autoregressive modeling of auditory-like 2-d spectro-temporal patterns,Marios Athineos; Hynek Hermansky; Daniel P. W. Ellis,Session III,,sapa2004.txt
+1,2004,paper,Auditory-based automatic speech recognition,Werner Hemmert; Marcus Holmberg; David Gelbart,Session III,,sapa2004.txt
+1,2004,paper,Model-based fusion of bone and air sensors for speech enhancement and robust speech recognition,John R. Hershey; Trausti T. Kristjansson; Zhengyou Zhang,Session III,,sapa2004.txt
+1,2004,paper,MAP estimation of speech spectral component under GGD a priori,Rajkishore Prasad; Hiroshi Saruwatari; Kiyohiro Shikano,Session III,,sapa2004.txt
+1,2004,paper,Multiple-microphone robust speech recognition using decoder-based channel selection,Yasunari Obuchi,Session III,,sapa2004.txt
+1,2004,paper,Bayesian networks for error handling through multimodality fusion in spoken dialogues with mobile robots,Plamen J. Prodanov; Andrzej Drygajlo,Session III,,sapa2004.txt
+1,2004,session,Session IV,,,,sapa2004.txt
+1,2004,paper,Representation and classification of the timbre space of a single musical instrument,Hugo Bastos de Paula; Hani C. Yehia; Mauricio Alves Loureiro,Session IV,,sapa2004.txt
+1,2004,paper,Specmurt anasylis: a piano-roll-visualization of polyphonic music signal by deconvolution of log-frequency spectrum,Shigeki Sagayama; Keigo Takahashi; Hirokazu Kameoka; Takuya Nishimoto,Session IV,,sapa2004.txt
+1,2004,paper,Drum sound identification for polyphonic music using template adaptation and matching methods,Kazuyoshi Yoshii; Masataka Goto; Hiroshi G. Okuno,Session IV,,sapa2004.txt
+1,2004,paper,Modelling of note events for singing transcription,Matti Ryynänen; Anssi Klapuri,Session IV,,sapa2004.txt
+1,2004,paper,Discovering auditory objects through non-negativity constraints,Paris Smaragdis,Session IV,,sapa2004.txt
+2,2006,session,Perception and Music,,,,sapa2006.txt
+2,2006,paper,A probability model for interaural phase difference,Michael I. Mandel; Daniel P. W. Ellis,Perception and Music,,sapa2006.txt
+2,2006,paper,Sparseness and speech perception in noise,Guoping Li; Mark E. Lutman,Perception and Music,,sapa2006.txt
+2,2006,paper,Frequency component restoration for music sounds using local probabilistic models with maximum entropy learning,Tomonori Izumitani; Kunio Kashino,Perception and Music,,sapa2006.txt
+2,2006,paper,A statistical model of timbre perception,Hiroko Terasawa; Malcolm Slaney; Jonathan Berger,Perception and Music,,sapa2006.txt
+2,2006,session,Source Separation,,,,sapa2006.txt
+2,2006,paper,The Iroquois model: using temporal dynamics to separate speakers,Steven J. Rennie; Peder A. Olsen; John R. Hershey; Trausti T. Kristjansson,Source Separation,,sapa2006.txt
+2,2006,paper,Estimating single-channel source separation masks: relevance vector machine classifiers vs. pitch-based masking,Ron J. Weiss; Daniel P. W. Ellis,Source Separation,,sapa2006.txt
+2,2006,paper,Structuring time domain blind source separation algorithms for CASA integration,Björn Schölling; Martin Heckmann; Frank Joublin; Christian Goerick,Source Separation,,sapa2006.txt
+2,2006,paper,Leak energy based missing feature mask generation for ICA and GSS and its evaluation with simultaneous speech recognition,Shun'ichi Yamamoto; Ryu Takeda; Kazuhiro Nakadai; Mikio Nakano; Hiroshi Tsujino; Jean-Marc Valin; Kazunori Komatani; Tetsuya Ogata; Hiroshi G. Okuno,Source Separation,,sapa2006.txt
+2,2006,session,"Speech Analysis, Recognition, and Synthesis",,,,sapa2006.txt
+2,2006,paper,Improving the noise-robustness of mel-frequency cepstral coefficients for speech processing,Sourabh Ravindran; David V. Anderson; Malcolm Slaney,"Speech Analysis, Recognition, and Synthesis",,sapa2006.txt
+2,2006,paper,Speech recognition for a robot under its motor noises by selective application of missing feature theory and MLLR,Yoshitaka Nishimura; Mikio Nakano; Kazuhiro Nakadai; Hiroshi Tsujino; Mitsuru Ishizuka,"Speech Analysis, Recognition, and Synthesis",,sapa2006.txt
+2,2006,paper,LSM-based feature extraction for concatenative speech synthesis,Jerome R. Bellegarda,"Speech Analysis, Recognition, and Synthesis",,sapa2006.txt
+2,2006,paper,Study of noise robust voice activity detection based on periodic component to aperiodic component ratio,Kentaro Ishizuka; Tomohiro Nakatani,"Speech Analysis, Recognition, and Synthesis",,sapa2006.txt
+3,2008,session,Perception,,,,sapa2008.txt
+3,2008,paper,Computational auditory induction by missing-data non-negative matrix factorization,Jonathan Le Roux; Hirokazu Kameoka; Nobutaka Ono; Alain de Cheveigné; Shigeki Sagayama,Perception,,sapa2008.txt
+3,2008,paper,Singing voice detection using modulation frequency feature,Maria E. Markaki; Andre Holzapfel; Yannis Stylianou,Perception,,sapa2008.txt
+3,2008,paper,Preliminary intelligibility tests of a monaural speech segregation system,Ke Hu; Pierre L. Divenyi; Daniel P. W. Ellis; Zhaozhang Jin; Barbara G. Shinn-Cunningham; DeLiang Wang,Perception,,sapa2008.txt
+3,2008,session,Statistics,,,,sapa2008.txt
+3,2008,paper,Combining pitch-based inference and non-negative spectrogram factorization in separating vocals from polyphonic music,Tuomas Virtanen; Annamaria Mesaros; Matti Ryynänen,Statistics,,sapa2008.txt
+3,2008,paper,Explicit consistency constraints for STFT spectrograms and their application to phase reconstruction,Jonathan Le Roux; Nobutaka Ono; Shigeki Sagayama,Statistics,,sapa2008.txt
+3,2008,paper,Data-driven articulatory inversion incorporating articulator priors,Adam C. Lammert; Daniel P. W. Ellis; Pierre L. Divenyi,Statistics,,sapa2008.txt
+3,2008,paper,Discriminative word-spotting using ordered spectro-temporal patch features,Tony Ezzat; Tomaso A. Poggio,Statistics,,sapa2008.txt
+4,2010,session,Features and Representation,,,,sapa2010.txt
+4,2010,paper,Supervised vs. unsupervised learning of spectro temporal speech features,Martin Heckmann,Features and Representation,,sapa2010.txt
+4,2010,paper,Musical instrument identification based on harmonic temporal timbre features,Jun Wu; Yu Kitano; Stanislaw Andrzej Raczynski; Shigeki Miyabe; Takuya Nishimoto; Nobutaka Ono; Shigeki Sagayama,Features and Representation,,sapa2010.txt
+4,2010,paper,Multiple-F0 estimation of piano sounds exploiting spectral structure and temporal evolution,Emmanouil Benetos; Simon Dixon,Features and Representation,,sapa2010.txt
+4,2010,session,Source Separation,,,,sapa2010.txt
+4,2010,paper,Distant microphone speech recognition in a noisy indoor environment: combining soft missing data and speech fragment decoding,Ning Ma; Jon Barker; Heidi Christensen; Phil D. Green,Source Separation,,sapa2010.txt
+4,2010,paper,Online speech source separation in meeting scene with time-varying weights of noise covariance matrices,Masahito Togami; Koichi Hori,Source Separation,,sapa2010.txt
+4,2010,paper,Informed source separation of orchestra and soloist using masking and unmasking,Yushen Han; Christopher Raphael,Source Separation,,sapa2010.txt
+4,2010,session,Statistics and Learning,,,,sapa2010.txt
+4,2010,paper,Detection of polyphonic music note onsets by application of the Bayesian theory of surprise,Piotr Holonowicz; Perfecto Herrera,Statistics and Learning,,sapa2010.txt
+4,2010,paper,A statistical model of speech F0 contours,Hirokazu Kameoka; Jonathan Le Roux; Yasunori Ohishi,Statistics and Learning,,sapa2010.txt
+4,2010,paper,Machine learning for learning how the brain recognizes speech and language,Janet M. Baker; Alexander M. Chan; Ksenija Marinkovic; Eric Halgren; Sydney S. Cash,Statistics and Learning,,sapa2010.txt
+5,2012,session,Keynote Paper,,,,sapa2012.txt
+5,2012,keynote,Human sound perception - what can we learn from it when developing audio analysis algorithms?,Tuomas Virtanen,Keynote Paper,,sapa2012.txt
+5,2012,session,Contributed Papers,,,,sapa2012.txt
+5,2012,paper,Pitch estimation using mutual information,Majid Mirbagheri; Yanbo Xu; Shihab A. Shamma,Contributed Papers,,sapa2012.txt
+5,2012,paper,Establishing some principles of human speech production through two-dimensional computational models,Mauro Nicolao; Roger K. Moore,Contributed Papers,,sapa2012.txt
+5,2012,paper,A spectral envelope estimation method based on F0-adaptive multi-frame integration analysis,Tomoyasu Nakano; Masataka Goto,Contributed Papers,,sapa2012.txt
+5,2012,paper,Cochlear implant-like processing of speech signal for speaker verification,Cong-Thanh Do; Claude Barras,Contributed Papers,,sapa2012.txt
+5,2012,paper,Evaluating speech intelligibility enhancement for HMM-based synthetic speech in noise,Cassia Valentini-Botinhao; Junichi Yamagishi; Simon King,Contributed Papers,,sapa2012.txt
+5,2012,paper,A generalized Stein’s estimation approach for speech enhancement based on perceptual criteria,Sunder Ram Krishnan; Chandra Sekhar Seelamantula,Contributed Papers,,sapa2012.txt
+5,2012,paper,Non-stationary signal processing and its application in speech recognition,Zoltán Tüske; Friedhelm R. Drepper; Ralf Schlüter,Contributed Papers,,sapa2012.txt
+5,2012,paper,Joint uncertainty decoding with unscented transform for noise robust subspace Gaussian mixture models,Liang Lu; Arnab Ghoshal; Steve Renals,Contributed Papers,,sapa2012.txt
+5,2012,paper,Hierarchical hybrid language models for open vocabulary continuous speech recognition using WFST,M. Ali Basha Shaik; David Rybach; Stefan Hahn; Ralf Schlüter; Hermann Ney,Contributed Papers,,sapa2012.txt
+5,2012,paper,Template-based ASR using posterior features and synthetic references: comparing different TTS systems,Serena Soldo; Mathew Magimai-Doss; Hervé Bourlard,Contributed Papers,,sapa2012.txt
+5,2012,paper,Explicit duration modelling in HMM-based speech synthesis using a hybrid hidden Markov model-multilayer perceptron,Kalu U. Ogbureke; João P. Cabral; Julie Carson-Berndsen,Contributed Papers,,sapa2012.txt
+5,2012,paper,Dimensionality reduction of large TDOA vectors for speaker diarization,Deepu Vijayasenan; Fabio Valente,Contributed Papers,,sapa2012.txt
+5,2012,paper,Joint detection and localization of multiple speakers using a probabilistic interpretation of the steered response power,Youssef Oualil; Mathew Magimai-Doss; Friedrich Faubel; Dietrich Klakow,Contributed Papers,,sapa2012.txt
+5,2012,paper,Structured sparse coding for microphone array location calibration,Afsaneh Asaei; Bhiksha Raj; Hervé Bourlard; Volkan Cevher,Contributed Papers,,sapa2012.txt
+5,2012,paper,Log-normal matrix factorization with application to speech-music separation,Takuya Yoshioka; Daichi Sakaue,Contributed Papers,,sapa2012.txt
+5,2012,paper,Multi-channel speech separation with soft time-frequency masking,Rahil Mahdian Toroghi; Friedrich Faubel; Dietrich Klakow,Contributed Papers,,sapa2012.txt
+5,2012,paper,Smoothing speech trajectories by regularization,Heyun Huang; Louis ten Bosch; Bert Cranen; Lou Boves,Contributed Papers,,sapa2012.txt
+5,2012,paper,Data-driven speech representations for NMF-based word learning,Joris Driesen; Jort F. Gemmeke; Hugo Van hamme,Contributed Papers,,sapa2012.txt
+5,2012,paper,Spectro-temporal features with distribution equalization,Samuel K. Ngouoko M; Martin Heckmann; Britta Wrede,Contributed Papers,,sapa2012.txt
+5,2012,paper,Language identification using spectro-temporal patch features,Kamal Sahni; Pranay Dighe; Rita Singh; Bhiksha Raj,Contributed Papers,,sapa2012.txt
+5,2012,paper,Inharmonic speech: a tool for the study of speech perception and separation,Josh H. McDermott; Daniel P. W. Ellis; Hideki Kawahara,Contributed Papers,,sapa2012.txt

@@ -1,0 +1,30 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Keynote Papers,,,,fbid2012.txt
+1,2012,keynote,When do we say ‘mhmm’?: backchannel feedback in dialogue,Julia Hirschberg,Keynote Papers,,fbid2012.txt
+1,2012,keynote,Machines don't listen (but neither do people),Graham D. Bodie,Keynote Papers,,fbid2012.txt
+1,2012,session,Regular Papers,,,,fbid2012.txt
+1,2012,paper,Feedback in adaptive interactive storytelling,Timo Baumann,Regular Papers,,fbid2012.txt
+1,2012,paper,Beyond back-channels: a three-step model of grounding in face-to-face dialogue,Janet Beavin Bavelas; Peter De Jong; Harry Korman; Sara Smock Jordan,Regular Papers,,fbid2012.txt
+1,2012,paper,Adapting language production to listener feedback behaviour,Hendrik Buschmeier; Stefan Kopp,Regular Papers,,fbid2012.txt
+1,2012,paper,Effect of linguistic contents on human estimation of internal state of dialog system users,Yuya Chiba; Masashi Ito; Akinori Ito,Regular Papers,,fbid2012.txt
+1,2012,paper,A survey on evaluation metrics for backchannel prediction models,Iwan de Kok; Dirk Heylen,Regular Papers,,fbid2012.txt
+1,2012,paper,3 rd party observer gaze during backchannels,Jens Edlund; Mattias Heldner; Anna Hjalmarsson,Regular Papers,,fbid2012.txt
+1,2012,paper,Feedback and activity in dialogue: signals or symptoms?,Andrew Gargett,Regular Papers,,fbid2012.txt
+1,2012,paper,Listener's responses during storytelling in French conversation,Mathilde Guardiola; Roxane Bertrand; Robert Espesser; Stéphane Rauzy,Regular Papers,,fbid2012.txt
+1,2012,paper,Crowdsourcing backchannel feedback: understanding the individual variability from the crowds,Lixing Huang; Jonathan Gratch,Regular Papers,,fbid2012.txt
+1,2012,paper,Can we predict who in the audience will ask what kind of questions with their feedback behaviors in poster conversation?,Tatsuya Kawahara; Takuma Iwatate; Takanori Tsuchiya; Katsuya Takanashi,Regular Papers,,fbid2012.txt
+1,2012,paper,Evaluating a minimally invasive laboratory architecture for recording multimodal conversational data,Spyros Kousidis; Thies Pfeiffer; Zofia Malisz; Petra Wagner; David Schlangen,Regular Papers,,fbid2012.txt
+1,2012,paper,The temporal relationship between feedback and pauses: a pilot study,Kristina Lundholm Fors,Regular Papers,,fbid2012.txt
+1,2012,paper,Cues to perceived functions of acted and spontaneous feedback expressions,Daniel Neiberg; Joakim Gustafson,Regular Papers,,fbid2012.txt
+1,2012,paper,Exploring the implications for feedback of a neurocognitive theory of overlapped speech,Daniel Neiberg; Joakim Gustafson,Regular Papers,,fbid2012.txt
+1,2012,paper,Paralinguistic behaviors in dialog as a continuous process,David G. Novick,Regular Papers,,fbid2012.txt
+1,2012,paper,Empathy and feedback in conversations about felt experience,Nicola Plant; Patrick G. T. Healey,Regular Papers,,fbid2012.txt
+1,2012,paper,"Cofee - toward a multidimensional analysis of conversational feedback, the case of French language",Laurent Prévot; Roxane Bertrand,Regular Papers,,fbid2012.txt
+1,2012,paper,Investigating the influence of pause fillers for automatic backchannel prediction,Stefan Scherer; Derya Ozkan; Louis-Philippe Morency,Regular Papers,,fbid2012.txt
+1,2012,paper,A testbed for examining the timing of feedback using a map task,Gabriel Skantze,Regular Papers,,fbid2012.txt
+1,2012,paper,Clarification questions with feedback,Svetlana Stoyanchev; Alex Liu; Julia Hirschberg,Regular Papers,,fbid2012.txt
+1,2012,paper,"Acoustic, morphological, and functional aspects of “yeah/ja” in Dutch, English and German",Jürgen Trouvain; Khiet P. Truong,Regular Papers,,fbid2012.txt
+1,2012,paper,Possible lexical cues for backchannel responses,Nigel G. Ward,Regular Papers,,fbid2012.txt
+1,2012,paper,Visualizations supporting the discovery of prosodic contours related to turn-taking,Nigel G. Ward; Joshua L. McCartney,Regular Papers,,fbid2012.txt
+1,2012,paper,Where in dialog space does uh-huh occur?,Nigel G. Ward; David G. Novick; Alejandro Vega,Regular Papers,,fbid2012.txt
+1,2012,paper,Listener head gestures and verbal feedback expressions in a distraction task,Marcin Włodarczak; Hendrik Buschmeier; Zofia Malisz; Stefan Kopp; Petra Wagner,Regular Papers,,fbid2012.txt

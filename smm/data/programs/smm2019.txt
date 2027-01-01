@@ -1,0 +1,25 @@
+# SMM 2019, held with INTERSPEECH 2019
+# source: https://www.isca-archive.org/smm_2019/ (read 2027-01-01)
+# source: https://www.isca-archive.org/smm_2019/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+@session Forenoon keynote speech |
+@keynote Understanding affective expressions and experiences through behavioral machine intelligence | Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}
+@session Detecting mental states from speech |
+Prosodic and voice quality analyses of loud speech: differences of hot anger and far-directed speech | Carlos Toshinori Ishi {Carlos Toshinori Ishi Dblpifxccc}; Takayuki Kanda {Takayuki Kanda Dblpdixddgb}
+A protocol for collecting speech data with varying degrees of trust | Lara Gauder {Lara Gauder Dblpcghxccda}; Agustín Gravano {Agustín Gravano Dblpijxghha}; Luciana Ferrer {Luciana Ferrer Dblpgdxdbdc}; Pablo Riera {Pablo Riera Dblpcghxcddg}; Silvina Brussino {Silvina Brussino Dblpcghxccga}
+No Sample Left Behind: Towards a Comprehensive Evaluation of Speech Emotion Recognition Systems | Pablo Riera {Pablo Riera Dblpcghxcddg}; Luciana Ferrer {Luciana Ferrer Dblpgdxdbdc}; Agustín Gravano {Agustín Gravano Dblpijxghha}; Lara Gauder {Lara Gauder Dblpcghxccda}
+Towards Feature-space Emotional Speech Adaptation for TDNN based Telugu ASR systems | Vishnu Vidyadhara Raju Vegesna {Vishnu Vidyadhara Raju Vegesna Dblpcbaxddgi}; Krishna Gurugubelli {Krishna Gurugubelli Dblpcbaxddff}; Mirishkar Sai Ganesh {Mirishkar Sai Ganesh Dblpcijxddch}; Anil Kumar Vuppala {Anil Kumar Vuppala Dblpbfxiegi}
+Detection of emotional states of OCD patients in an exposure-response prevention therapy scenario | Kaajal Gupta {Kaajal Gupta Dblpdifxedei}; Anzar Zulfiqar {Anzar Zulfiqar Dblpdifxejbg}; Pushpa Ramu {Pushpa Ramu Dblpdifxfjgb}; Tilak Purohit {Tilak Purohit Dblpchexfdcd}; V. Ramasubramanian {V. Ramasubramanian Dblpfgxcfjyb}
+New Features for Speech Activity Detection | A. K. Punnoose {A. K. Punnoose Dblpcgdxebdh}
+Transformation of voice quality in singing using glottal source features | João P. Cabral {João P Cabral Dblpfjxjcdf}; Alexsandro R. Meireles {Alexsandro R. Meireles Dblpghxjcdj}
+A Successive Difference Feature for Detecting Emotional Valence from Speech | Gauri Deshpande {Gauri Deshpande Dblpbhhxcdii}; Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac}; Rahul Gavas {Rahul Gavas Dblpbhdxbefb}
+@session Afternoon keynote speech |
+@keynote Everyday Features for Everyday Listening | John Ashley Burgoyne {John Ashley Burgoyne Dblpjbxeigg}
+@session Effect of music and audio on mental states |
+Visualizing Carnatic music as projectile motion in a uniform gravitational field | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac}; Rahul Gavas {Rahul Gavas Dblpbhdxbefb}; Hema A. Murthy {Hema A. Murthy Dblpdixffac}; R. Aravind {R. Aravind Dblpaexcdge}
+Using Shared Vector Representations of Words and Chords in Music for Genre Classification | Timothy Greer {Timothy Greer Dblpcabxhcdf}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}
+MAD-EEG: an EEG dataset for decoding auditory attention to a target instrument in polyphonic music | Giorgia Cantisani {Giorgia Cantisani Dblpbhbxicgb}; Gabriel Trégoat {Gabriel Trégoat Dblpdifxedfc}; Slim Essid {Slim Essid Dblpfdxgjae}; Gaël Richard {Gaël Richard Dblpdexbdba}
+Mining Mental States using Music Associations | Rajat Agarwal {Rajat Agarwal Dblpjbxebbi}; Ravinder Singh {Ravinder Singh Dblpgjxchaa}; Suvi Saarikallio {Suvi Saarikallio Dblpchbxbaeg}; Katrina McFerran {Katrina McFerran Dblpdifxfaii}; Vinoo Alluri {Vinoo Alluri Dblpejxbahee}
+Synaesthesia: How can it be used to enhance the audio-visual perception of music and multisensory design in digitally enhanced environments? | Svetlana Rudenko {Svetlana Rudenko Dblpddfxbefh}; João P. Cabral {João P Cabral Dblpfjxjcdf}
+@session Organizers |
+@talk Organizing committee | Venkata Subramanian Viraraghavan {Venkata Subramanian Viraraghavan Dblpcaixbaac} [organizer]; Alexander Schindler {Alexander Schindler Dblpgixbahad} [organizer]; João P. Cabral {João P Cabral Dblpfjxjcdf} [organizer]; Sachin Patel {Sachin Patel Dblpiexihgg} [organizer]; Mayuri Duggirala {Mayuri Duggirala Dblpcexbbdgi} [organizer]; Gauri Deshpande {Gauri Deshpande Dblpbhhxcdii} [organizer]; Balamuralidhar P {Balamuralidhar P Dblpbbxibf} [organizer]; Arpan Pal {Arpan Pal Dblpbdxbgaf} [organizer]; Ramesh Kumar Ramakrishnan {Ramesh K. Ramakrishnan Dblpcfaxhffi} [organizer]; Sunil Kumar Kopparapu {Sunil Kumar Kopparapu Dblpejxgcdj} [organizer]

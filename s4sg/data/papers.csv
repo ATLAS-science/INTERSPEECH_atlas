@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Low-Resource/Multilingual NLP,,,,s4sg2022.txt
+1,2022,paper,What does it really take to build speech recognition systems for the next billion users?,Pratyush Kumar,Low-Resource/Multilingual NLP,,s4sg2022.txt
+1,2022,paper,"Annotated Speech Corpus for Low Resource Indian Langauges: Awadhi, Bhojpuri, Braj and Magahi",Ritesh Kumar; Siddharth Singh; Shyam Ratan; Mohit Raj; Sonal Sinha; Sumitra Mishra; Bornini Lahiri; Vivek Seshadri; Kalika Bali; Atul Kr. Ojha,Low-Resource/Multilingual NLP,,s4sg2022.txt
+1,2022,paper,Towards an Automatic Speech Recognizer for the Choctaw language,Jacqueline Brixey; David Traum,Low-Resource/Multilingual NLP,,s4sg2022.txt
+1,2022,paper,Building TTS systems for low resource languages under resource constraints,Perez Ogayo; Graham Neubig; Alan W Black,Low-Resource/Multilingual NLP,,s4sg2022.txt
+1,2022,session,Panel Discussion and Miscellaneous Topics,,,,s4sg2022.txt
+1,2022,paper,"Panel Discussion: Data Collection, Bias, and Ethical Concerns in Speech Processing",Odette Scharenborg; Emily Ahn; Gopala Anumanchipalli; Sakriani Sakti; Alan W Black,Panel Discussion and Miscellaneous Topics,,s4sg2022.txt
+1,2022,paper,Can Smartphones be a cost-effective alternative to LENA for Early Childhood Language Intervention?,Satwik Dutta; Jacob C. Reyna; Jay F. Buzhardt; Dwight Irvin; John H.L. Hansen,Panel Discussion and Miscellaneous Topics,,s4sg2022.txt
+1,2022,paper,Comparing data augmentation and training techniques to reduce bias against non-native accents in hybrid speech recognition systems,Yixuan Zhang; Yuanyuan Zhang; Tanvina Patel; Odette Scharenborg,Panel Discussion and Miscellaneous Topics,,s4sg2022.txt
+1,2022,paper,Text Normalization for Speech Systems for All Languages,Athiya Deviyani; Alan W Black,Panel Discussion and Miscellaneous Topics,,s4sg2022.txt
+1,2022,session,Medical Applications,,,,s4sg2022.txt
+1,2022,paper,Multimodal Dialog Technologies for Neurological and Mental Health,Vikram Ramanarayanan,Medical Applications,,s4sg2022.txt
+1,2022,paper,Assessing ASR Model Quality on Disordered Speech using BERTScore,Jimmy Tobin; Qisheng Li; Subhashini Venugopalan; Katie Seaver; Richard Cave; Katrin Tomanek,Medical Applications,,s4sg2022.txt
+1,2022,paper,Cross-Teager Cepstral Coefficients For Dysarthric Severity Level Classification,Anand Therattil; Aastha Kachhi; Hemant Patil,Medical Applications,,s4sg2022.txt
+1,2022,paper,Highly Intelligible Speech Synthesis for Spinal Muscular Atrophy Patients Based on Model Adaptation,Takuma Yoshimoto; Ryoichi Takashima; Chiho Sasaki; Tetsuya Takiguchi,Medical Applications,,s4sg2022.txt
+1,2022,session,Organizers,,,,s4sg2022.txt
+1,2022,talk,Organizing committee,Anurag Katakkar (organizer); Alan W Black (organizer),Organizers,,s4sg2022.txt

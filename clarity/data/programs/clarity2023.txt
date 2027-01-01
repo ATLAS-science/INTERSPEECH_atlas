@@ -1,0 +1,17 @@
+# Clarity 2023, held with INTERSPEECH 2023
+# source: https://www.isca-archive.org/clarity_2023/ (read 2027-01-01)
+# source: https://www.isca-archive.org/clarity_2023/ (read 2027-01-01)
+@session Keynote 1 - Fei Chen |
+@keynote Objective speech intelligibility prediction: Insights from human speech perception | Fei Chen {Fei Chen Dblpibxedefybb}
+@session Oral Session |
+A Non-Intrusive Speech Intelligibility Prediction Using Binaural Cues and Time-Series Model with One-Hot Listener Embedding | Candy Olivia Mawalim {Candy Olivia Mawalim Dblpccfxhfba}; Xiajie Zhou {Xiajie Zhou Dblpcijxeajf}; Shogo Okada {Shogo Okada Dblpafxjfg}; Masashi Unoki {Masashi Unoki Dblphdxbfia}
+Deep Learning-based Speech Intelligibility Prediction Model by Incorporating Whisper for Hearing Aids | Ryandhimas E Zezario {Ryandhimas E Zezario Dblpbjjxhgfc}; Chiou-Shann Fuh {Chiou-Shann Fuh Dblpjfxcdbj}; Hsin-Min Wang {Hsin-Min Wang Dblpcixfabj}; Yu Tsao {Yu Tsao Dblpggxhbegyb}
+Prediction of Behavioral Speech Intelligibility using a Computational Model of the Auditory System | Nursadul Mamun {Nursadul Mamun Dblpbgaxjcac}; Sabbir Ahmed {Sabbir Ahmed Dblpdjxfajg}; John H.L. Hansen {John H.L. Hansen Dblpifxcgjj}
+Combining Acoustic, Phonetic, Linguistic and Audiometric data in an Intrusive Intelligibility Metric for Hearing-Impaired Listeners | Mark Huckvale {Mark Huckvale Dblpjfxgeag}; Gaston Hilkhuysen {Gaston Hilkhuysen Dblpbcexjaih}
+A Non-intrusive Binaural Speech Intelligibility Prediction for Clarity-2023 | Katsuhiko Yamamoto {Katsuhiko Yamamoto Dblpbcxdaih}
+Pre-Trained Intermediate ASR Features and Human Memory Simulation for Non-Intrusive Speech Intelligibility Prediction in the Clarity Prediction Challenge 2 | Rhiannon Mogridge {Rhiannon Mogridge Dblpdghxebbh}; George Close {George Close Dblpdbhxbdgh}; Robert Sutherland {Robert Sutherland Dblpdghxdhcd}; Stefan Goetze {Stefan Goetze Dblpgdxfjcd}; Anton Ragni {Anton Ragni Dblpgixjihi}
+Temporal-hierarchical features from noise-robust speech foundation models for non-intrusive intelligibility prediction | Santiago Cuervo {Santiago Cuervo Dblpcghxjcdd}; Ricard Marxer {Ricard Marxer Dblpfcxhded}
+@session Keynote 2 - DeLiang Wang |
+@keynote Neural Spectrospatial Filtering | DeLiang Wang {DeLiang Wang Dblpdbxgaif}
+@session Organizers |
+@talk Organizing committee | Michael Akeroyd {Michael Akeroyd Dblpcgixidia} [organizer]; Will Bailey {Will Bailey Dblpdfjxhgei} [organizer]; Jon Barker {Jon Barker Dblpfaxccbc} [organizer]; Fei Chen {Fei Chen Dblpibxedefybb} [organizer]; Trevor Cox {Trevor Cox Dblpghxdade} [organizer]; John Culling {John Culling Dblpafxhbgg} [organizer]; Simone Graetzer {Simone Graetzer Dblpbhaxbhde} [organizer]; Andrew Hines {Andrew Hines Dblpedxigje} [organizer]; Graham Naylor {Graham Naylor Dblpdbfxgeha} [organizer]

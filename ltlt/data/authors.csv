@@ -1,0 +1,25 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:kay-berkling-dblpgexbhjd,Kay Berkling,,1,0,0,0,0,1,0,2015,2016,2015 2016,2,4,high,one spelling of the name
+name:alessia-battisti-dblpbhixgaeg,Alessia Battisti,,1,0,0,0,0,0,0,2015,2015,2015,1,5,high,one spelling of the name
+name:beata-beigman-klebanov-dblpkxbeatabeigmanklebanov,Beata Beigman Klebanov,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:elsabe-taljard-dblpbhixgaei,Elsabé Taljard,,1,0,0,0,0,0,0,2015,2015,2015,2,2,high,one spelling of the name
+name:febe-de-wet-dblpjdxdeec,Febe de Wet,,1,0,0,0,0,0,0,2015,2015,2015,2,2,high,one spelling of the name
+name:federico-sangati-dblphcxcdgd,Federico Sangati,,1,0,0,0,0,0,0,2015,2015,2015,2,3,high,one spelling of the name
+name:giovanni-moretti-dblpbcgxiiha,Giovanni Moretti,,1,0,0,0,0,0,0,2015,2015,2015,2,3,high,one spelling of the name
+name:hillary-molloy-dblpcadxjcef,Hillary Molloy,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:ilana-wilken-dblpbhixgafg,Ilana Wilken,,1,0,0,0,0,0,0,2015,2015,2015,2,2,high,one spelling of the name
+name:jill-burstein-dblpbixgbgj,Jill Burstein,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:jinsong-zhang-dblpfgxhciyb,Jinsong Zhang,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:nicolas-loerbroks-dblpdibxjghf,Nicolas Loerbroks,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:norbert-elliot-dblpbcgxcffa,Norbert Elliot,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:rodolfo-delmonte-dblphcxcdbg,Rodolfo Delmonte,,1,0,0,0,0,0,0,2015,2015,2015,1,5,high,one spelling of the name
+name:ronja-laarmann-quante-dblpbifxjhgj,Ronja Laarmann-Quante,,1,0,0,0,0,0,0,2016,2016,2016,0,7,high,one spelling of the name
+name:remi-lavalley-dblphgxhbdg,Rémi Lavalley,,1,0,0,0,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:sebastian-stuker-dblpbfxbiah,Sebastian Stüker,,1,0,0,0,0,0,0,2015,2015,2015,2,4,high,one spelling of the name
+name:stefano-merlo-dblpbhixgaee,Stefano Merlo,,1,0,0,0,0,0,0,2015,2015,2015,2,3,high,one spelling of the name
+name:xinzheng-wan-dblpcahxjgag,Xinzheng Wan,,1,0,0,0,0,0,0,2016,2016,2016,1,6,high,one spelling of the name
+name:yasuko-nagano-madsen-dblpaixjddg,Yasuko Nagano-Madsen,,1,0,0,0,0,0,0,2016,2016,2016,1,6,high,one spelling of the name
+name:yoshinori-sagisaka-dblpcbxbcci,Yoshinori Sagisaka,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:yue-sun-dblpgjxecei,Yue Sun,,1,0,0,0,0,0,0,2016,2016,2016,3,1,high,one spelling of the name
+name:david-suendermann-oeft-dblpjcxfaid,David Suendermann-Oeft,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:keelan-evanini-dblphcxiaff,Keelan Evanini,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"

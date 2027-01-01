@@ -1,0 +1,9 @@
+# FFSVC 2022, held with INTERSPEECH 2022
+# source: https://www.isca-archive.org/ffsvc_2022/ (read 2027-01-01)
+# source: https://www.isca-archive.org/ffsvc_2022/ (read 2027-01-01)
+ZXIC Speaker Verification System for FFSVC 2022 Challenge | Yuan Lei {Yuan Lei Dblpihxbcec}; Zhou Cao {Zhou Cao Dblpdbaxcffg}; Dehui Kong; Ke Xu {Ke Xu Dblpbibxcgcgybi}
+Cross-Domain ArcFace:Learnging Robust Speaker Representation Under the Far-Field Speaker Verification | Yuke Lin {Yuke Lin Dblpddbxaidc}; Xiaoyi Qin {Xiaoyi Qin Dblphaxbagcb}; Ming Li {Ming Li Dblplxminglicg}
+The 2022 Far-field Speaker Verification Challenge: Exploring domain mismatch and semi-supervised learning under the far-field scenario | Xiaoyi Qin {Xiaoyi Qin Dblphaxbagcb}; Ming Li {Ming Li Dblplxminglicg}; Hui Bu {Hui Bu Dblpbfbxijba}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}; Haizhou Li {Haizhou Li Dblpdgxebbi}
+The SpeakIn Speaker Verification System for Far-Field Speaker Verification Challenge 2022 | Yu Zheng; Jinghan Peng {Jinghan Peng Dblpdcjxgbai}; Yihao Chen {Yihao Chen Dblpcafxeadb}; Yajun Zhang {Yajun Zhang Dblpcixgiji}; Jialong Wang; Min Liu {Min Liu Dblpjjxhg}; Minqiang Xu {Minqiang Xu Dblpigxfgji}
+@session Organizers |
+@talk Organizing committee | Ming Li {Ming Li Dblplxminglicg} [organizer]

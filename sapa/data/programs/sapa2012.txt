@@ -1,0 +1,28 @@
+# SAPA 2012, held with INTERSPEECH 2012
+# source: https://www.isca-archive.org/sapa_2012/ (read 2027-01-01)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Keynote Paper |
+@keynote Human sound perception - what can we learn from it when developing audio analysis algorithms? | Tuomas Virtanen {Tuomas Virtanen Dblpihxgihj}
+@session Contributed Papers |
+Pitch estimation using mutual information | Majid Mirbagheri {Majid Mirbagheri Dblpfcxihgb}; Yanbo Xu {Yanbo Xu Dblpcfxgjhi}; Shihab A. Shamma {Shihab A. Shamma Dblpacxedeh}
+Establishing some principles of human speech production through two-dimensional computational models | Mauro Nicolao {Mauro Nicolao Dblpahxjcgb}; Roger K. Moore {Roger K. Moore Dblpcfxghi}
+A spectral envelope estimation method based on F0-adaptive multi-frame integration analysis | Tomoyasu Nakano {Tomoyasu Nakano Dblpejxfcca}; Masataka Goto {Masataka Goto Dblpifxbhfd}
+Cochlear implant-like processing of speech signal for speaker verification | Cong-Thanh Do {Cong-Thanh Do Dblpbfxiiai}; Claude Barras {Claude Barras Dblpajxeccc}
+Evaluating speech intelligibility enhancement for HMM-based synthetic speech in noise | Cassia Valentini-Botinhao {Cassia Valentini-Botinhao Dblphdxjihi}; Junichi Yamagishi {Junichi Yamagishi Dblpihxdjhj}; Simon King {Simon King Dblpgixcaaf}
+A generalized Stein’s estimation approach for speech enhancement based on perceptual criteria | Sunder Ram Krishnan {Sunder Ram Krishnan Dblpbcdxfgji}; Chandra Sekhar Seelamantula {Chandra Sekhar Seelamantula Dblpbfxfgdh}
+Non-stationary signal processing and its application in speech recognition | Zoltán Tüske {Zoltán Tüske Dblphjxejdd}; Friedhelm R. Drepper {Friedhelm R. Drepper Dblpjjxddgg}; Ralf Schlüter {Ralf Schlüter Dblpedxcjci}
+Joint uncertainty decoding with unscented transform for noise robust subspace Gaussian mixture models | Liang Lu {Liang Lu Dblpccxbbidyb}; Arnab Ghoshal {Arnab Ghoshal Dblpibxcjfi}; Steve Renals {Steve Renals Dblpddxdhjc}
+Hierarchical hybrid language models for open vocabulary continuous speech recognition using WFST | M. Ali Basha Shaik {M. Ali Basha Shaik Dblpjixjihh}; David Rybach {David Rybach Dblpeexbiig}; Stefan Hahn {Stefan Hahn Dblpiixibgc}; Ralf Schlüter {Ralf Schlüter Dblpedxcjci}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Template-based ASR using posterior features and synthetic references: comparing different TTS systems | Serena Soldo {Serena Soldo Dblpiixjihf}; Mathew Magimai-Doss {Mathew Magimai-Doss Dblphgxdhci}; Hervé Bourlard {Hervé Bourlard Dblpbcxghaf}
+Explicit duration modelling in HMM-based speech synthesis using a hybrid hidden Markov model-multilayer perceptron | Kalu U. Ogbureke {Kalu U. Ogbureke Dblpghxihfj}; João P. Cabral {João P. Cabral Dblpfjxjcdf}; Julie Carson-Berndsen {Julie Carson-Berndsen Dblpibxcgei}
+Dimensionality reduction of large TDOA vectors for speaker diarization | Deepu Vijayasenan {Deepu Vijayasenan Dblpjaxhfde}; Fabio Valente {Fabio Valente Dblpgjxhabg}
+Joint detection and localization of multiple speakers using a probabilistic interpretation of the steered response power | Youssef Oualil {Youssef Oualil Dblpbcjxhjji}; Mathew Magimai-Doss {Mathew Magimai-Doss Dblphgxdhci}; Friedrich Faubel {Friedrich Faubel Dblpcdxiafe}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+Structured sparse coding for microphone array location calibration | Afsaneh Asaei {Afsaneh Asaei Dblpegxbdai}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}; Hervé Bourlard {Hervé Bourlard Dblpbcxghaf}; Volkan Cevher {Volkan Cevher Dblphaxfdab}
+Log-normal matrix factorization with application to speech-music separation | Takuya Yoshioka {Takuya Yoshioka Dblpaixgcb}; Daichi Sakaue {Daichi Sakaue Dblpbcaxdidi}
+Multi-channel speech separation with soft time-frequency masking | Rahil Mahdian Toroghi {Rahil Mahdian Toroghi Dblpbfexecha}; Friedrich Faubel {Friedrich Faubel Dblpcdxiafe}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+Smoothing speech trajectories by regularization | Heyun Huang {Heyun Huang Dblpdjxhhca}; Louis ten Bosch {Louis ten Bosch Dblpaexfggh}; Bert Cranen {Bert Cranen Dblpbfxgfhc}; Lou Boves {Lou Boves Dblpbxlouboves}
+Data-driven speech representations for NMF-based word learning | Joris Driesen {Joris Driesen Dblpcexhcei}; Jort F. Gemmeke {Jort F. Gemmeke Dblpbcxcfda}; Hugo Van hamme {Hugo Van hamme Dblphhxgfbj}
+Spectro-temporal features with distribution equalization | Samuel K. Ngouoko M {Samuel K. Ngouoko M Dblpbedxbgab}; Martin Heckmann {Martin Heckmann Dblpcgxeibi}; Britta Wrede {Britta Wrede Dblpcfxgaie}
+Language identification using spectro-temporal patch features | Kamal Sahni {Kamal Sahni Dblpbcaxhbjh}; Pranay Dighe {Pranay Dighe Dblpbcaxgjfa}; Rita Singh {Rita Singh Dblpgdxegd}; Bhiksha Raj {Bhiksha Raj Dblpgaxdjjg}
+Inharmonic speech: a tool for the study of speech perception and separation | Josh H. McDermott {Josh H. McDermott Dblpfjxjihg}; Daniel P. W. Ellis {Daniel P. W. Ellis Dblpjfxgccf}; Hideki Kawahara {Hideki Kawahara Dblpiexdcej}

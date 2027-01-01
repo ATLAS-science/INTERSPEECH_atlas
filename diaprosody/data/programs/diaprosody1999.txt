@@ -1,0 +1,41 @@
+# Dialogue & Prosody 1999, held with INTERSPEECH 1999
+# source: https://www.isca-archive.org/diapro_1999/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+@session Invited Papers |
+@invited Speaking in time | Herbert H. Clark {Herbert H. Clark Dblpeaxdhgf}
+@invited Communication and prosody: Functional aspects of prosody | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+@invited Relating dialogue games to information state | Stephen Pulman {Stephen Pulman Dblpigxfjhi}
+@invited On the use of prosody in automatic dialogue understanding | Elmar Nöth {Elmar Nöth Dblpdaxbcii}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Volker Warnke {Volker Warnke Dblpdcxebba}; J. Haas {J. Haas Dblpgjxdci}; M. Boros {M. Boros Dblpdixihf}; J. Buckow {J. Buckow Dblpfbxccbh}; R. Huber {R. Huber Dblpaexdcba}; F. Gallwitz {F. Gallwitz Dblpjjxfbhh}; Matthias Nutt {Matthias Nutt Dblpicxhbfg}; Heinrich Niemann {Heinrich Niemann Dblpnxheinrichniemann}
+@session Oral Session: Intomation |
+Phonetic correlates of sentence type in Dutch: Statement, question and command | Vincent J. van Heuven {Vincent J. van Heuven Dblpfgxcffh}; Judith Haan {Judith Haan Dblpibxjddd}; Robert S. Kirsner
+Changing emotional tone in dialogue and its prosodic correlates | Roddy Cowie {Roddy Cowie Dblpjgxddcc}; Ellen Douglas-Cowie {Ellen Douglas-Cowie Dblpcjxebej}; A. Romano
+Two dimensions of prominence | Petra Wagner {Petra Wagner Dblpecxjcdi}; Thomas Portele {Thomas Portele Dblpbbxbcjd}
+A framework to allow dialogue systems to generate context-sensitive | Pierre Larrey
+Speech rate control for dialogue speech synthesis based on the prosodic structures | Hiromichi Kawanami {Hiromichi Kawanami Dblpacxgeda}; Keikichi Hirose {Keikichi Hirose Dblpafxdehh}
+The use of prosodic features to help users extract information from structured elements in spoken dialogue systems | Jaakko Hakulinen {Jaakko Hakulinen Dblpcfxejci}; Markku Turunen {Markku Turunen Dblpfixcchj}; Kari-Jouko Räihä {Kari-Jouko Räihä Dblpjhxbbja}
+@session Oral Session: Discourse and Dialogue |
+Accentuation of domain-related information in Swedish dialogues | Merle Horne {Merle Horne Dblpiixjced}; Petra Hansson {Petra Hansson Dblpbhxjcjf}; Gösta Bruce {Gösta Bruce Dblpfixhbge}; Johan Frid {Johan Frid Dblpjbxjceb}; Arne Jönsson {Arne Jönsson Dblpijxddfh}
+The meaning of melodic elements in Dutch | Johanneke Caspers {Johanneke Caspers Dblpcbxjceb}
+Low-pitch regions as dialogue signals? Evidence from dialog-act and lexical correlates in natural conversation | Nigel Ward {Nigel Ward Dblphfxcbda}
+@session Oral Session: Recognition |
+Using high level dialogue information for dialogue act recognition using prosodic features | Helen Wright {Helen Wright Dblpefxebbh}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}; Stephen Isard {Stephen Isard Dblpgdxdcdc}
+Automatic intonation analysis using acoustic data | Kurt Dusterhoff {Kurt Dusterhoff Dblpdexjdbg}
+Using phrase accent information for dialog act recognition in spontaneous German speech | Matthias Nutt {Matthias Nutt Dblpicxhbfg}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Volker Warnke {Volker Warnke Dblpdcxebba}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}
+Multi-lingual prosodic processing | Jan Buckow {J. Buckow Dblpfbxccbh}; Richard Huber {R. Huber Dblpaexdcba}; Volker Warnke {Volker Warnke Dblpdcxebba}; Anton Batliner {Anton Batliner Dblpiixgbaf}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}; Heinrich Niemann {Heinrich Niemann Dblpnxheinrichniemann}
+Prosodic information for integrated word-and-boundary recognition | F. Gallwitz {F. Gallwitz Dblpjjxfbhh}; Heinrich Niemann {Heinrich Niemann Dblpnxheinrichniemann}; Elmar Nöth {Elmar Nöth Dblpdaxbcii}; Volker Warnke {Volker Warnke Dblpdcxebba}
+@session Oral Session: Backchanneling, Barge-in, Interruptions |
+Prosodic correlates of disconfirmations | Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Marc Swerts {Marc Swerts Dblpdixhjf}; Mariet Theune {Mariet Theune Dblpabxegdf}; Mieke Weegels {Mieke Weegels Dblpeaxhbff}
+Measuring the effects of backchanneling in computerized oral reading tutoring | Greg Aist {Greg Aist Dblpchxefha}; Jack Mostow {Jack Mostow Dblpmxjackmostow}
+I said "TWO TI-CKETS": How to talk to a deaf wizard | Hannes Pirker {Hannes Pirker Dblpdfxfdfi}; Georg Loderer {Georg Loderer Dblpgexjdbj}
+An experimental study on the informational and grounding functions of prosodic features of Japanese echoic responses | Atsushi Shimojima {Atsushi Shimojima Dblpjhxgiii}; Yasuhiro Katagiri {Yasuhiro Katagiri Dblpdgxbefa}; Hanae Koiso {Hanae Koiso Dblpdjxhbfe}; Marc Swerts {Marc Swerts Dblpdixhjf}
+Understanding recognition failures in spoken corrections in human-computer dialogue | Gina-Anne Levow {Gina-Anne Levow Dblphexbbij}
+@session Poster Session |
+Syllable-based approach to automatic prosody detection: Applications for dialogue systems | Ivan Kopecek {Ivan Kopecek Dblpijxbdic}
+Prosody and prompt design in a computer dialog system | Gayle Ayers Elam; Sarah C. Wayland {Sarah C. Wayland Dblphixibfg}
+Prosodic correlates of discourse markers in dialogue | Petra Hansson {Petra Hansson Dblpbhxjcjf}
+On the relationship between the melodical structure and discourse functions of the particles NU and VOT in spontaneous Russian | Anne Kuosmanen
+The communicative effects of rising and falling pitch accents in British English and Dutch | Toni Rietveld {Toni Rietveld Dblpijxiagd}; Carlos Gussenhoven {Carlos Gussenhoven Dblpcgxjceb}; Anne Wichmann {Anne Wichmann Dblpeaxjddh}; Esther Grabe {Esther Grabe Dblpeaxhbgg}
+The role of prosodic cues in ASR, expert knowledge and human perception: A comparison of performance for French word recognition | Christian Lachaud; Geneviève Caelen-Haumont {Geneviève Caelen-Haumont Dblpdaxjddf}; Joël Pynte; Robert Espesser {Robert Espesser Dblphjxhdei}
+Discourse effects on the prosodic properties of repetitions in human-computer interaction | Kerstin Fischer {Kerstin Fischer Dblpfdxghh}
+Prosody conveys information in severely impaired speech | Rupal Patel {Rupal Patel Dblphixfbjj}
+Prosodic cues as basis for restructuring | Susanne Jekat {Susanne Jekat Dblpjaxjdbc}

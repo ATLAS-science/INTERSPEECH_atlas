@@ -1,0 +1,5 @@
+# PLCL_ASR 2019, held with INTERSPEECH 2019
+# source: http://www.pluricentriclanguages.org/ndv-interspeech-workshop-graz-2019/ (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Rudolf Muhr {Rudolf Muhr Dblpgjxibgd} [organizer]; Barbara Schuppler {Barbara Schuppler Dblpjjxjccj} [organizer]; Tania Habib {Tania Habib Dblpbixjcdb} [organizer]; Sarmad Hussain {Sarmad Hussain Dblpgaxfddf} [organizer]

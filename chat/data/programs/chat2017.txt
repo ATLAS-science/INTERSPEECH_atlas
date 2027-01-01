@@ -1,0 +1,5 @@
+# CHAT 2017, held with INTERSPEECH 2017
+# source: http://spandh.dcs.shef.ac.uk/chat2017 (read 2027-01-01)
+# GAP: the page of the workshop names no papers.
+@session Organizers |
+@talk Organizing committee | Jon Barker {Jon Barker Dblpfaxccbc} [organizer]; John Culling {John Culling Dblpafxhbgg} [organizer]; John H. L. Hansen {John H. L. Hansen Dblpifxcgjj} [organizer]; Amir Hussain {Amir Hussain Dblpadxghhc} [organizer]; Peter Nordqvist {Peter Nordqvist Dblpbixjcde} [organizer]

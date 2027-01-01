@@ -1,0 +1,7 @@
+# LTLT 2015, held with INTERSPEECH 2015
+# source: https://www.isca-archive.org/ltlt_2015/ (read 2027-01-01)
+# GAP: the ISCA Archive does not name the organizers.
+GI-tutor: grammar-checking for (Italian) students of German | Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}; Alessia Battisti {Alessia Battisti Dblpbhixgaeg}
+Preparing children's writing database for automated processing | Rémi Lavalley {Rémi Lavalley Dblphgxhbdg}; Kay Berkling {Kay Berkling Dblpgexbhjd}; Sebastian Stüker {Sebastian Stüker Dblpbfxbiah}
+School-tagging: interactive language exercises in classrooms | Federico Sangati {Federico Sangati Dblphcxcdgd}; Stefano Merlo {Stefano Merlo Dblpbhixgaee}; Giovanni Moretti {Giovanni Moretti Dblpbcgxiiha}
+A mobile vocabulary acquisition application for health science students: a proposed study | Ilana Wilken {Ilana Wilken Dblpbhixgafg}; Febe de Wet {Febe de Wet Dblpjdxdeec}; Elsabé Taljard {Elsabé Taljard Dblpbhixgaei}
